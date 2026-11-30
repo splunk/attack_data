@@ -13,3 +13,11 @@ datasets:
   path: /datasets/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Security
+- name: windows-security_wineventlog
+  path: /datasets/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security_wineventlog.log
+  sourcetype: WinEventLog
+  source: WinEventLog:Directory Service
+- name: windows-security_aurora_alerts
+  path: /datasets/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security_aurora_alerts.json
+  sourcetype: aurora-edr
+  source: aurora-edr
