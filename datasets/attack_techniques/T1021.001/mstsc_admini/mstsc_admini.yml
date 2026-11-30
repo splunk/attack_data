@@ -8,7 +8,7 @@ mitre_technique:
 - T1021.001
 datasets:
 - name: windows-sysmon
-  path: /datasets/attack_techniques/T1021.001/mstsc_admini/windows-sysmon.log
+  path: /datasets/attack_techniques/T1021.001/mstsc_admini/mstsc_admin.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: cisco_evm
