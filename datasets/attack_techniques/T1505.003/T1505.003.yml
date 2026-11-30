@@ -41,7 +41,7 @@ datasets:
   sourcetype: iis
   source: iis
 - name: wsus-suricata
-  path: /datasets/attack_techniques/T1505.003/wsus-suricata.log
+  path: /datasets/attack_techniques/T1505.003/suricata.log
   sourcetype: suricata
   source: suricata
 - name: wsus-7053-windows-application

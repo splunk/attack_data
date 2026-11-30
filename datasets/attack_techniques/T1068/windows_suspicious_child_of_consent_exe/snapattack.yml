@@ -11,4 +11,4 @@ datasets:
 -   name: snapattack
     sourcetype: XmlWinEventLog
     source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-    path: /datasets/attack_techniques/T1068/windows_suspicious_child_of_consent.exe/snapattack_windows.log
+    path: /datasets/attack_techniques/T1068/windows_suspicious_child_of_consent_exe/snapattack_windows.log
