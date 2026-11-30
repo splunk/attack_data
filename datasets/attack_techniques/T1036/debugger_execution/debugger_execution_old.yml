@@ -3,9 +3,17 @@ id: 0d71182a-24c0-11ef-984e-acde48001122
 date: '2024-06-07'
 description: Generated datasets for debugger execution in attack range.
 environment: attack_range
-dataset:
-- https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1036/debugger_execution/debugger.log
-sourcetypes:
-- 'XmlWinEventLog:Microsoft-Windows-Sysmon/Operational'
 references:
 - https://www.splunk.com/en_us/blog/security/enter-the-gates-an-analysis-of-the-darkgate-autoit-loader.html
+directory: debugger_execution
+mitre_technique:
+- T1036
+datasets:
+- name: debugger
+  path: /datasets/attack_techniques/T1036/debugger_execution/debugger.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: cisco_evm
+  path: /datasets/attack_techniques/T1036/debugger_execution/cisco_evm.log
+  sourcetype: cisco:evm:process_activity
+  source: not_applicable

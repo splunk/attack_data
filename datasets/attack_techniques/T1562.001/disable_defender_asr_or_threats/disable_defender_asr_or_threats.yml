@@ -11,3 +11,7 @@ datasets:
   path: /datasets/attack_techniques/T1562.001/disable_defender_asr_or_threats/disable_defender_asr_or_threats.log
   sourcetype: XmlWinEventLog
   source: 'XmlWinEventLog:Microsoft-Windows-Sysmon/Operational'
+- name: cisco_evm
+  path: /datasets/attack_techniques/T1562.001/disable_defender_asr_or_threats/cisco_evm.log
+  sourcetype: cisco:evm:process_activity
+  source: not_applicable

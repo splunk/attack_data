@@ -15,3 +15,7 @@ datasets:
   path: /datasets/attack_techniques/T1185/chrome_load_extensions/cisco_evm.log
   sourcetype: cisco:evm:process_activity
   source: not_applicable
+- name: cisco_evm_windows_chrome_enable_extension_loading_via_command_line
+  path: /datasets/attack_techniques/T1185/chrome_load_extensions/cisco_evm_windows_chrome_enable_extension_loading_via_command_line.log
+  sourcetype: cisco:evm:process_activity
+  source: not_applicable

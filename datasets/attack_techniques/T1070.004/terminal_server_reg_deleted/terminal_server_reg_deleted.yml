@@ -11,3 +11,11 @@ datasets:
   path: /datasets/attack_techniques/T1070.004/terminal_server_reg_deleted/windows-sysmon.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: terminal_server_client_reg_deleted
+  path: /datasets/attack_techniques/T1070.004/terminal_server_reg_deleted/terminal_server_client_reg_deleted.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: cisco_evm
+  path: /datasets/attack_techniques/T1070.004/terminal_server_reg_deleted/cisco_evm.log
+  sourcetype: cisco:evm:registry_value_activity
+  source: not_applicable

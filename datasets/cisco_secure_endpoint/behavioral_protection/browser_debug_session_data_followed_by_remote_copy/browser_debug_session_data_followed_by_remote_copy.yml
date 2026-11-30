@@ -1,11 +1,11 @@
 author: Nasreddine Bencherchali, Splunk
 id: d521d0ea-e95d-45f0-ad80-93078ca52e2e
-date: '2026-11-27'
-description: Live Cisco Secure Endpoint BP alerts from an ordered Edge remote-debugging launch and forced
-  shutdown, followed 33 seconds later by rclone copying session_cookie.json to a controlled SMB sink.
-  An actual loopback HTTP response seeded a synthetic cookie, CDP Storage.getCookies exported it as the
-  133-byte JSON file, and independent sink SHA256 matched the source. Edge 158 required interactive edge://inspect
-  approval for default-profile CDP access.
+date: '2026-11-30'
+description: Live Cisco Secure Endpoint BP alerts from an interactive Edge remote-debugging launch and
+  forced shutdown, followed two seconds later by rclone copying the Administrator profile's actual
+  Network\Cookies database to a controlled lab Linux SFTP host. The rclone process completed and
+  the destination contained the Cookies file. The two alerts and correlation match the same endpoint
+  and actor in audit mode; the alerts alone do not prove cookie use or session compromise.
 environment: Windows Server 2022 lab with Cisco Secure Endpoint 8.6.4 and Cisco Security Cloud TA 4.2.0
 directory: cisco_secure_endpoint/behavioral_protection/browser_debug_session_data_followed_by_remote_copy
 mitre_technique:
