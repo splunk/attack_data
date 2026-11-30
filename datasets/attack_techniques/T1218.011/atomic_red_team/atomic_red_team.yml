@@ -36,3 +36,7 @@ datasets:
   path: /datasets/attack_techniques/T1218.011/atomic_red_team/cisco_evm_suspicious_rundll32_dllregisterserver.log
   sourcetype: cisco:evm:process_activity
   source: not_applicable
+- name: cisco_evm_windows_application_whitelisting_bypass_attempt_via_rundll32
+  path: /datasets/attack_techniques/T1218.011/atomic_red_team/cisco_evm_windows_application_whitelisting_bypass_attempt_via_rundll32.log
+  sourcetype: cisco:evm:process_activity
+  source: not_applicable
