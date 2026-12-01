@@ -10,4 +10,4 @@ datasets:
 - name: modify_reg_risk
   path: /datasets/attack_techniques/T1112/windows_mod_reg_risk_behavior/modify_reg_risk.log
   sourcetype: stash
-  source: not_applicable
+  source: mod_reg

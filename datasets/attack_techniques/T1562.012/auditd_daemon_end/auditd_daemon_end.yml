@@ -10,4 +10,4 @@ datasets:
 - name: linux_daemon_end
   path: /datasets/attack_techniques/T1562.012/auditd_daemon_end/linux_daemon_end.log
   sourcetype: auditd
-  source: not_applicable
+  source: auditd

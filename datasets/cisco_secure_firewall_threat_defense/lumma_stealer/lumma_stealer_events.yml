@@ -7,6 +7,10 @@ environment: NA
 # - https://malpedia.caad.fkie.fraunhofer.de/details/win.lumma
 directory: lumma_stealer
 datasets:
+- name: lumma_stealer_events
+  path: /datasets/cisco_secure_firewall_threat_defense/lumma_stealer/lumma_stealer_events.log
+  sourcetype: cisco:sfw:estreamer
+  source: not_applicable
 - name: intrusion_events
   path: /datasets/cisco_secure_firewall_threat_defense/intrusion_event/intrusion_events.log
   sourcetype: cisco:sfw:estreamer

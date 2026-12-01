@@ -10,4 +10,4 @@ datasets:
 - name: audittrail
   path: /datasets/attack_techniques/T1078/splunkd_auth/audittrail.log
   sourcetype: audittrail
-  source: not_applicable
+  source: audittrail

@@ -10,4 +10,4 @@ datasets:
 - name: cloudtrail
   path: /datasets/attack_techniques/T1485/aws_delete_knowledge_base/cloudtrail.json
   sourcetype: aws:cloudtrail
-  source: not_applicable
+  source: aws_cloudtrail

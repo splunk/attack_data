@@ -202,8 +202,8 @@ def compare_references(
         ):
             descriptor_entries = tuple(
                 sorted(
-                    f"{descriptor}: source={source!r}, sourcetype={sourcetype!r}"
-                    for source, sourcetype, descriptor in entries
+                    f"source={source!r}, sourcetype={sourcetype!r}"
+                    for source, sourcetype, _ in entries
                 )
             )
             findings.append(
@@ -371,24 +371,28 @@ def print_metadata_mismatch_table(findings: list[Finding]) -> None:
         (
             finding.path,
             f"{finding.source} / {finding.sourcetype}",
-            f"{len(finding.descriptor_entries)} YAML entry/entries",
+            "; ".join(finding.descriptor_entries),
             f"{len(finding.detections)} detection(s)",
         )
         for finding in findings
     ]
     print_table(
         "Metadata mismatches",
-        ("Data path", "Security Content expects", "Attack Data has", "Used by"),
+        ("Data path", "Security Content expects", "Attack Data YAML entries", "Used by"),
         rows,
     )
-    for number, finding in enumerate(findings, start=1):
-        print(f"\n[{number}] {finding.path}")
-        print("    Current Attack Data entries:")
-        for entry in finding.descriptor_entries:
-            print(f"      - {entry}")
-        print("    Detected in:")
-        for detection in finding.detections:
-            print(f"      - {detection}")
+
+
+def print_error_table(errors: list[str]) -> None:
+    print_table("YAML and metadata errors", ("Details",), [(error,) for error in errors])
+
+
+def print_fix_table(fixed: list[str], skipped: list[str]) -> None:
+    rows = [("Added YAML entry", item) for item in fixed]
+    rows.extend(("Skipped", item) for item in skipped)
+    if not rows:
+        rows = [("No changes needed", "All unambiguous missing entries were already present.")]
+    print_table("Fix results", ("Result", "Details"), rows)
 
 
 def main() -> int:
@@ -440,41 +444,34 @@ def main() -> int:
                 findings = compare_references(references, attack_data_index)
     all_errors = attack_data_errors + detection_errors
 
-    print("Security Content test data cross-check")
-    print("=" * 39)
-    print(f"Active detections scanned: {detection_count}")
-    print(f"Unique test data references: {len(references)}")
-    print(f"Missing YAML entries: {sum(item.kind == 'MISSING YAML ENTRY' for item in findings)}")
-    print(f"Metadata mismatches: {sum(item.kind == 'METADATA MISMATCH' for item in findings)}")
-    print(f"YAML or metadata errors: {len(all_errors)}")
-
     missing_entries = [item for item in findings if item.kind == "MISSING YAML ENTRY"]
     metadata_mismatches = [item for item in findings if item.kind == "METADATA MISMATCH"]
     if missing_entries:
+        print(
+            "These active Security Content tests use data paths that do not have "
+            "a matching dataset entry in Attack Data. Rerun with --fix to add "
+            "entries when the payload exists and the target YAML is unambiguous."
+        )
         print_missing_entry_table(missing_entries)
     if metadata_mismatches:
+        print(
+            "These rows show data paths present in both repositories where the "
+            "Security Content source or sourcetype differs from the Attack Data YAML."
+        )
         print_metadata_mismatch_table(metadata_mismatches)
     if all_errors:
-        print("\nRead/metadata errors\n=====================")
-        for error in all_errors:
-            print(f"  - {error}")
+        print("These rows describe YAML files or Security Content test data the checker could not read or interpret.")
+        print_error_table(all_errors)
 
-    if fixed:
-        print(f"\nAuto-fix applied {len(fixed)} dataset entr{'y' if len(fixed) == 1 else 'ies'}:")
-        for item in fixed:
-            print(f"  - {item}")
-    if skipped_fixes:
-        print("\nAuto-fix skipped:")
-        for item in skipped_fixes:
-            print(f"  - {item}")
-    if missing_entries and not args.fix:
-        print("\nTip: rerun with --fix to add missing entries when the payload and target descriptor are unambiguous.")
-    elif missing_entries and args.fix:
-        print("\nTip: review the remaining missing entries above; auto-fix only changed safe, unambiguous cases.")
+    if args.fix:
+        print("This table summarizes dataset entries added automatically and any entries that need manual review.")
+        print_fix_table(fixed, skipped_fixes)
 
     if findings or all_errors:
         return 1
-    print("Result: all active Security Content test data matches Attack Data YAML entries")
+    if not args.fix:
+        print("This table shows the Security Content reference check result.")
+        print_table("Validation result", ("Status",), [("All references match",)])
     return 0
 
 

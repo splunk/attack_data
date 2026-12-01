@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: kubernetes_audit_pull_image-json
   path: /datasets/attack_techniques/T1526/kubernetes_audit_pull_image/kubernetes_audit_pull_image.json
-  sourcetype: __json
+  sourcetype: _json
   source: kubernetes

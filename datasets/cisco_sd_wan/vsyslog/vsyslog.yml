@@ -7,6 +7,6 @@ mitre_technique:
 - T1190
 datasets:
 - name: cisco-sd-wan-logs
-  sourcetype: cisco:sdwan:syslog
+  sourcetype: cisco:sdwan:custom
   source: /var/log/vsyslog
   path: /datasets/cisco_sd_wan/vsyslog/vsyslog.log

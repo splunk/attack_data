@@ -10,4 +10,4 @@ datasets:
 - name: risk_recon
   path: /datasets/attack_techniques/T1059/risk_behavior/abused_commandline/risk_recon.log
   sourcetype: stash
-  source: not_applicable
+  source: risk

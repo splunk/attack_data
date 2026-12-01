@@ -9,5 +9,5 @@ directory: powershell_log_process_tree
 datasets:
 - name: powershell_logoff
   path: /datasets/attack_techniques/T1531/powershell_log_process_tree/powershell_logoff.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

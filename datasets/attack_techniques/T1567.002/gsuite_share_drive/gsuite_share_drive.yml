@@ -7,5 +7,5 @@ directory: gsuite_share_drive
 datasets:
 - name: gdrive_share_external
   path: /datasets/attack_techniques/T1567.002/gsuite_share_drive/gdrive_share_external.log
-  sourcetype: gsuite:drive:json
-  source: not_applicable
+  sourcetype: gws:reports:drive
+  source: http:gsuite

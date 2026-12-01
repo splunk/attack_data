@@ -9,4 +9,4 @@ datasets:
 - name: security_hub_ec2_spike
   path: /datasets/suspicious_behaviour/security_hub_ec2_spike/security_hub_ec2_spike.json
   sourcetype: aws:securityhub:finding
-  source: not_applicable
+  source: aws_securityhub_finding

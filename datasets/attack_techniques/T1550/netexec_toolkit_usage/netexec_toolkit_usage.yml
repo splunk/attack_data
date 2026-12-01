@@ -14,7 +14,7 @@ datasets:
 - name: netexec_toolkit_usage
   path: /datasets/attack_techniques/T1550/netexec_toolkit_usage/netexec_toolkit_usage.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: cisco_evm
   path: /datasets/attack_techniques/T1550/netexec_toolkit_usage/cisco_evm.log
   sourcetype: cisco:evm:process_activity

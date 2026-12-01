@@ -34,8 +34,8 @@ datasets:
   source: not_applicable
 - name: msdt
   path: /datasets/attack_techniques/T1566.001/macro/msdt.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: msdt-windows-security
   path: /datasets/attack_techniques/T1566.001/macro/msdt-windows-security.log
   sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

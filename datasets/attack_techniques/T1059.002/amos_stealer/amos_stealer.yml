@@ -11,4 +11,4 @@ datasets:
 - name: amos_stealer
   path: /datasets/attack_techniques/T1059.002/amos_stealer/amos_stealer.log
   sourcetype: osquery:results
-  source: not_applicable
+  source: osquery

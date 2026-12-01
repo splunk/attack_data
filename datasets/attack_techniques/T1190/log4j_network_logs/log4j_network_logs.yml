@@ -10,4 +10,4 @@ datasets:
 - name: log4j_network_logs
   path: /datasets/attack_techniques/T1190/log4j_network_logs/log4j_network_logs.log
   sourcetype: stream:ip
-  source: not_applicable
+  source: stream:Splunk_IP

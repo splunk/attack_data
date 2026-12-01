@@ -9,5 +9,5 @@ directory: disable_rdp
 datasets:
 - name: fdenytsconnection-reg
   path: /datasets/attack_techniques/T1112/disable_rdp/fdenytsconnection-reg.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

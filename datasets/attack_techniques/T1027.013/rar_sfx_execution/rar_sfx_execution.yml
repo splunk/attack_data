@@ -9,5 +9,5 @@ directory: rar_sfx_execution
 datasets:
 - name: rar_sfx
   path: /datasets/attack_techniques/T1027.013/rar_sfx_execution/rar_sfx.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

@@ -11,5 +11,5 @@ directory: powershell_gpp_discovery
 datasets:
 - name: win-powershell
   path: /datasets/attack_techniques/T1552.006/powershell_gpp_discovery/win-powershell.log
-  sourcetype: WinEventLog:Microsoft-Windows-PowerShell/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational

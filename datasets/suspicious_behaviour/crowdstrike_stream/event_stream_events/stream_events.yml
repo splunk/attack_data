@@ -14,4 +14,4 @@ datasets:
 - name: stream_events_2
   path: /datasets/suspicious_behaviour/crowdstrike_stream/event_stream_events/stream_events_2.log
   sourcetype: CrowdStrike:Event:Streams:JSON
-  source: not_applicable
+  source: CrowdStrike:Event:Streams

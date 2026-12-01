@@ -10,8 +10,8 @@ datasets:
 - name: lolbinrisk
   path: /datasets/attack_techniques/T1218/living_off_the_land/lolbinrisk.log
   sourcetype: stash
-  source: not_applicable
+  source: lotl
 - name: adlm_risk
   path: /datasets/attack_techniques/T1218/living_off_the_land/adlm_risk.log
   sourcetype: stash
-  source: not_applicable
+  source: adlm

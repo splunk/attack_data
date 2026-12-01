@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: kubernetes_privileged_pod-json
   path: /datasets/attack_techniques/T1204/kubernetes_privileged_pod/kubernetes_privileged_pod.json
-  sourcetype: __json
+  sourcetype: _json
   source: kubernetes

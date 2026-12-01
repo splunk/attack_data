@@ -1,0 +1,11 @@
+author: Splunk
+id: c82f7d66-9b74-4a18-974a-2ebe01c72089
+date: '2024-11-18'
+description: Generated dataset
+environment: custom
+directory: alerts
+datasets:
+- name: defender_incident_alerts_single_event
+  path: /datasets/suspicious_behaviour/alerts/defender_incident_alerts_single_event.log
+  sourcetype: ms365:defender:incident:alerts
+  source: m365_defender_incident_alerts

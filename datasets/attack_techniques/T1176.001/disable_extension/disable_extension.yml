@@ -9,5 +9,5 @@ directory: disable_extension
 datasets:
 - name: iexplore-extoff
   path: /datasets/attack_techniques/T1176.001/disable_extension/iexplore-extoff.log
-  sourcetype: XmlWinEventLog:Security
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

@@ -10,5 +10,5 @@ mitre_technique:
 datasets:
 - name: gws_admin
   path: /datasets/attack_techniques/T1556/gcp_disable_mfa/gws_admin.log
-  sourcetype: gws:reports:login
-  source: gws:reports:login
+  sourcetype: gws:reports:admin
+  source: gws:reports:admin

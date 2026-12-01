@@ -9,5 +9,5 @@ directory: kingsoft_reg
 datasets:
 - name: kingsoft_reg
   path: /datasets/attack_techniques/T1112/kingsoft_reg/kingsoft_reg.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

@@ -9,5 +9,5 @@ directory: test_registry
 datasets:
 - name: test_reg
   path: /datasets/attack_techniques/T1112/test_registry/test_reg.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

@@ -8,8 +8,8 @@ datasets:
 - name: horizontal
   path: /datasets/attack_techniques/T1046/nmap/horizontal.log
   sourcetype: aws:cloudwatchlogs:vpcflow
-  source: not_applicable
+  source: aws:cloudwatchlogs:vpcflow
 - name: vertical
   path: /datasets/attack_techniques/T1046/nmap/vertical.log
   sourcetype: aws:cloudwatchlogs:vpcflow
-  source: not_applicable
+  source: aws:cloudwatchlogs:vpcflow

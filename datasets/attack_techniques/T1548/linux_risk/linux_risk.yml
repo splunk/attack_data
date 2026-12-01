@@ -10,4 +10,4 @@ datasets:
 - name: linuxrisk
   path: /datasets/attack_techniques/T1548/linux_risk/linuxrisk.log
   sourcetype: stash
-  source: not_applicable
+  source: linuxrisk

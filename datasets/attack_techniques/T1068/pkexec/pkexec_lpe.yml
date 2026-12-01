@@ -9,5 +9,5 @@ directory: pkexec
 datasets:
 - name: linux-sysmon
   path: /datasets/attack_techniques/T1068/pkexec/linux-sysmon.log
-  sourcetype: sysmon_linux
-  source: not_applicable
+  sourcetype: sysmon:linux
+  source: Syslog:Linux-Sysmon/Operational

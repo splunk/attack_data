@@ -11,4 +11,4 @@ datasets:
 - name: suspicious_rights_delegation
   path: /datasets/attack_techniques/T1114.002/suspicious_rights_delegation/suspicious_rights_delegation.json
   sourcetype: o365:management:activity
-  source: not_applicable
+  source: o365:management:activity

@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: azure_mfasweep_events
   path: /datasets/attack_techniques/T1110/azure_mfasweep_events/azure_mfasweep_events.log
-  sourcetype: azure:monitor:aad
-  source: azure
+  sourcetype: o365:management:activity
+  source: o365

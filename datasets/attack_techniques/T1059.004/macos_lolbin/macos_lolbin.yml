@@ -11,4 +11,4 @@ datasets:
 - name: osquery
   path: /datasets/attack_techniques/T1059.004/macos_lolbin/osquery.log
   sourcetype: osquery:results
-  source: not_applicable
+  source: osquery

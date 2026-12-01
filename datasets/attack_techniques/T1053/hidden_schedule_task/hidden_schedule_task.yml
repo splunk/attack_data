@@ -9,5 +9,5 @@ directory: hidden_schedule_task
 datasets:
 - name: inno_schtask
   path: /datasets/attack_techniques/T1053/hidden_schedule_task/inno_schtask.log
-  sourcetype: XmlWinEventLog:Security
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security

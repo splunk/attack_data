@@ -9,5 +9,5 @@ directory: executable_shared_modules
 datasets:
 - name: image_loaded_exe
   path: /datasets/attack_techniques/T1129/executable_shared_modules/image_loaded_exe.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

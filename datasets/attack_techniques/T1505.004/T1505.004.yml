@@ -8,14 +8,18 @@ directory: T1505.004
 mitre_technique:
 - T1505.004
 datasets:
+- name: pwsh_publish_powershell
+  path: /datasets/attack_techniques/T1505.004/pwsh_publish_powershell.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
 - name: pwsh_installediismodules
   path: /datasets/attack_techniques/T1505.004/pwsh_installediismodules.log
-  sourcetype: iis
-  source: iis
+  sourcetype: Pwsh:InstalledIISModules
+  source: powershell://AppCmdModules
 - name: IIS-Configuration-Operational
   path: /datasets/attack_techniques/T1505.004/IIS-Configuration-Operational.log
-  sourcetype: iis
-  source: iis
+  sourcetype: IIS:Configuration:Operational
+  source: IIS:Configuration:Operational
 - name: 4688_disable_http_logging-windows-security
   path: /datasets/attack_techniques/T1505.004/4688_disable_http_logging-windows-security.log
   sourcetype: XmlWinEventLog
@@ -27,7 +31,7 @@ datasets:
 - name: 2282_windows-application
   path: /datasets/attack_techniques/T1505.004/2282_windows-application.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:Microsoft-Windows-IIS-W3SVC-WP
+  source: XmlWinEventLog:Application
 - name: 4104_disable_http_logging_windows-powershell
   path: /datasets/attack_techniques/T1505.004/4104_disable_http_logging_windows-powershell.log
   sourcetype: XmlWinEventLog

@@ -9,5 +9,5 @@ directory: T1112
 datasets:
 - name: disablesecuritysetting
   path: /datasets/attack_techniques/T1112/disablesecuritysetting.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

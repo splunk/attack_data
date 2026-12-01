@@ -9,5 +9,5 @@ directory: powershell_archive
 datasets:
 - name: powershell_archive
   path: /datasets/attack_techniques/T1560/powershell_archive/powershell_archive.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational

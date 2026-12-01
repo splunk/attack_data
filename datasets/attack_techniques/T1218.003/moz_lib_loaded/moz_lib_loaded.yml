@@ -9,5 +9,5 @@ directory: moz_lib_loaded
 datasets:
 - name: mozilla_lib
   path: /datasets/attack_techniques/T1218.003/moz_lib_loaded/mozilla_lib.log
-  sourcetype: WinEventLog:Security
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

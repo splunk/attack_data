@@ -9,5 +9,5 @@ directory: multiple_low_alert
 datasets:
 - name: crowdstrike_multiple_low_cleaned
   path: /datasets/suspicious_behaviour/crowdstrike_stream/multiple_low_alert/crowdstrike_multiple_low_cleaned.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: CrowdStrike:Event:Streams:JSON
+  source: CrowdStrike:Event:Streams

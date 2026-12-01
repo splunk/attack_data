@@ -9,5 +9,5 @@ directory: proxy_enable
 datasets:
 - name: proxyenable
   path: /datasets/attack_techniques/T1112/proxy_enable/proxyenable.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

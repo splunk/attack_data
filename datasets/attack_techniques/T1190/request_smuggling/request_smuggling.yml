@@ -10,11 +10,11 @@ datasets:
 - name: suricata_request_smuggling
   path: /datasets/attack_techniques/T1190/request_smuggling/suricata_request_smuggling.log
   sourcetype: suricata
-  source: suricata
+  source: not_applicable
 - name: suricata_reserved_names
   path: /datasets/attack_techniques/T1190/request_smuggling/suricata_reserved_names.log
   sourcetype: suricata
-  source: suricata
+  source: not_applicable
 - name: nginx_scripting_tools
   path: /datasets/attack_techniques/T1190/request_smuggling/nginx_scripting_tools.log
   sourcetype: nginx:plus:kv

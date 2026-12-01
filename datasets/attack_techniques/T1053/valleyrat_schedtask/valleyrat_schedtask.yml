@@ -9,5 +9,5 @@ directory: valleyrat_schedtask
 datasets:
 - name: valleyrat_schedtask
   path: /datasets/attack_techniques/T1053/valleyrat_schedtask/valleyrat_schedtask.log
-  sourcetype: XmlWinEventLog:Security
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security

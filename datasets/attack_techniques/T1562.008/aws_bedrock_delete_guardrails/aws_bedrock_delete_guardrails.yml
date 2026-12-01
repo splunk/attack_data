@@ -10,4 +10,4 @@ datasets:
 - name: cloudtrail
   path: /datasets/attack_techniques/T1562.008/aws_bedrock_delete_guardrails/cloudtrail.json
   sourcetype: aws:cloudtrail
-  source: not_applicable
+  source: aws_cloudtrail

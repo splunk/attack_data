@@ -14,8 +14,8 @@ datasets:
   source: not_applicable
 - name: get-aduser-powershell
   path: /datasets/attack_techniques/T1558.004/getaduser/get-aduser-powershell.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
 - name: windows-security
   path: /datasets/attack_techniques/T1558.004/getaduser/windows-security.log
   sourcetype: WinEventLog:Security

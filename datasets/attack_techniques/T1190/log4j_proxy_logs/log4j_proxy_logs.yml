@@ -10,4 +10,4 @@ datasets:
 - name: log4j_proxy_logs
   path: /datasets/attack_techniques/T1190/log4j_proxy_logs/log4j_proxy_logs.log
   sourcetype: nginx:plus:kv
-  source: not_applicable
+  source: nginx

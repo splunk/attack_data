@@ -10,5 +10,5 @@ directory: atomic_red_team
 datasets:
 - name: linux-sysmon
   path: /datasets/attack_techniques/T1115/atomic_red_team/linux-sysmon.log
-  sourcetype: sysmon_linux
-  source: not_applicable
+  sourcetype: sysmon:linux
+  source: Syslog:Linux-Sysmon/Operational

@@ -9,5 +9,5 @@ directory: smart_card_group_policy
 datasets:
 - name: scforceoption-reg
   path: /datasets/attack_techniques/T1112/smart_card_group_policy/scforceoption-reg.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

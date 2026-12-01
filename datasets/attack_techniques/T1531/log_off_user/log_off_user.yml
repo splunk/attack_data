@@ -9,5 +9,5 @@ directory: log_off_user
 datasets:
 - name: pwh_quser_logoff
   path: /datasets/attack_techniques/T1531/log_off_user/pwh_quser_logoff.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational

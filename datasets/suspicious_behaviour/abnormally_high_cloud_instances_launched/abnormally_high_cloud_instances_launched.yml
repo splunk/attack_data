@@ -12,4 +12,4 @@ datasets:
 - name: cloudtrail_behavioural_detections
   path: /datasets/suspicious_behaviour/abnormally_high_cloud_instances_launched/cloudtrail_behavioural_detections.json
   sourcetype: aws:cloudtrail
-  source: not_applicable
+  source: aws_cloudtrail

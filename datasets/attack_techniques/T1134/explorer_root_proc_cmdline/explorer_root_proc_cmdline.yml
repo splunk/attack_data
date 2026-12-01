@@ -9,5 +9,5 @@ directory: explorer_root_proc_cmdline
 datasets:
 - name: explorer_root
   path: /datasets/attack_techniques/T1134/explorer_root_proc_cmdline/explorer_root.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

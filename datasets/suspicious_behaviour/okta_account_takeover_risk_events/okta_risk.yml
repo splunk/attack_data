@@ -11,4 +11,4 @@ datasets:
 - name: okta_risk
   path: /datasets/suspicious_behaviour/okta_account_takeover_risk_events/okta_risk.log
   sourcetype: stash
-  source: not_applicable
+  source: risk_data

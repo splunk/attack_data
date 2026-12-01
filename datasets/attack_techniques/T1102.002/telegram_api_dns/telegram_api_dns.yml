@@ -9,5 +9,5 @@ directory: telegram_api_dns
 datasets:
 - name: telegram_dns
   path: /datasets/attack_techniques/T1102.002/telegram_api_dns/telegram_dns.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

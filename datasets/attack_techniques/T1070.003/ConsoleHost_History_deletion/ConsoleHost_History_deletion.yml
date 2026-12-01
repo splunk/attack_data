@@ -7,7 +7,11 @@ environment: attack_range
 # - https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a
 directory: ConsoleHost_History_deletion
 datasets:
+- name: HistorySavePath_powershell
+  path: /datasets/attack_techniques/T1070.003/ConsoleHost_History_deletion/HistorySavePath_powershell.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
 - name: delete_pwh_history_file
   path: /datasets/attack_techniques/T1070.003/ConsoleHost_History_deletion/delete_pwh_history_file.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

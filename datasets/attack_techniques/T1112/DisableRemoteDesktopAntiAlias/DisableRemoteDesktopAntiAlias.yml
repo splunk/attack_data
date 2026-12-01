@@ -9,5 +9,5 @@ directory: DisableRemoteDesktopAntiAlias
 datasets:
 - name: disable_remote_alias
   path: /datasets/attack_techniques/T1112/DisableRemoteDesktopAntiAlias/disable_remote_alias.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

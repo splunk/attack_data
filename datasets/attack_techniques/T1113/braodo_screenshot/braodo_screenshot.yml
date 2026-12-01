@@ -9,5 +9,5 @@ directory: braodo_screenshot
 datasets:
 - name: braodo_screenshot
   path: /datasets/attack_techniques/T1113/braodo_screenshot/braodo_screenshot.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

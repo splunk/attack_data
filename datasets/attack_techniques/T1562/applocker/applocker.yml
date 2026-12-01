@@ -9,5 +9,5 @@ directory: applocker
 datasets:
 - name: applocker
   path: /datasets/attack_techniques/T1562/applocker/applocker.log
-  sourcetype: xmlwineventlog
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-AppLocker/MSI and Script

@@ -18,5 +18,5 @@ datasets:
   source: not_applicable
 - name: f5_tmui
   path: /datasets/attack_techniques/T1190/f5/f5_tmui.log
-  sourcetype: pan:threat
+  sourcetype: suricata
   source: not_applicable

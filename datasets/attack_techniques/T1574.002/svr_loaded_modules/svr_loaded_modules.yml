@@ -9,5 +9,5 @@ directory: svr_loaded_modules
 datasets:
 - name: loaded_module_svr
   path: /datasets/attack_techniques/T1574.002/svr_loaded_modules/loaded_module_svr.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

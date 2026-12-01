@@ -10,4 +10,4 @@ datasets:
 - name: terminalservices-rdpclient
   path: /datasets/attack_techniques/T1133/rdp/terminalservices-rdpclient.log
   sourcetype: WinEventLog
-  source: not_applicable
+  source: WinEventLog:Microsoft-Windows-TerminalServices-RDPClient/Operational

@@ -9,5 +9,5 @@ directory: proxy_server
 datasets:
 - name: ProxyServer_sys
   path: /datasets/attack_techniques/T1112/proxy_server/ProxyServer_sys.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

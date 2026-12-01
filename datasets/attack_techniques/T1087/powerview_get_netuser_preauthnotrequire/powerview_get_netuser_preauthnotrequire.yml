@@ -10,5 +10,5 @@ directory: powerview_get_netuser_preauthnotrequire
 datasets:
 - name: get-netuser-not-require-pwh
   path: /datasets/attack_techniques/T1087/powerview_get_netuser_preauthnotrequire/get-netuser-not-require-pwh.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational

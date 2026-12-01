@@ -9,5 +9,5 @@ directory: tinyurl_dns_query
 datasets:
 - name: tinyurl
   path: /datasets/attack_techniques/T1105/tinyurl_dns_query/tinyurl.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

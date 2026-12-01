@@ -9,5 +9,5 @@ directory: bitlocker_registry_setting
 datasets:
 - name: fve-reg
   path: /datasets/attack_techniques/T1112/bitlocker_registry_setting/fve-reg.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

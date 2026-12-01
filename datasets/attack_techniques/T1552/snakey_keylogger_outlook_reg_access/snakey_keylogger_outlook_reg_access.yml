@@ -9,5 +9,5 @@ directory: snakey_keylogger_outlook_reg_access
 datasets:
 - name: snakekeylogger_4663
   path: /datasets/attack_techniques/T1552/snakey_keylogger_outlook_reg_access/snakekeylogger_4663.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security

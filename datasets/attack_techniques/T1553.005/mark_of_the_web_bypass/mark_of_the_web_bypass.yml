@@ -9,5 +9,5 @@ directory: mark_of_the_web_bypass
 datasets:
 - name: possible-motw-deletion
   path: /datasets/attack_techniques/T1553.005/mark_of_the_web_bypass/possible-motw-deletion.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

@@ -9,5 +9,5 @@ directory: ie_intelliform_storage
 datasets:
 - name: storage2_sim
   path: /datasets/attack_techniques/T1552.001/ie_intelliform_storage/storage2_sim.log
-  sourcetype: WinEventLog:Security
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security

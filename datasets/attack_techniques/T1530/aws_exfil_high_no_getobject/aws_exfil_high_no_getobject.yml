@@ -10,4 +10,4 @@ datasets:
 - name: cloudtrail
   path: /datasets/attack_techniques/T1530/aws_exfil_high_no_getobject/cloudtrail.json
   sourcetype: aws:cloudtrail
-  source: not_applicable
+  source: aws_cloudtrail

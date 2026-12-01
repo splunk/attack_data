@@ -12,4 +12,4 @@ datasets:
 - name: transport_rule_change
   path: /datasets/attack_techniques/T1114.003/transport_rule_change/transport_rule_change.log
   sourcetype: o365:management:activity
-  source: not_applicable
+  source: o365

@@ -9,9 +9,9 @@ directory: cisco_secure_endpoint_tampering
 datasets:
 - name: sfc_tampering
   path: /datasets/attack_techniques/T1562.001/cisco_secure_endpoint_tampering/sfc_tampering.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: service_stop
   path: /datasets/attack_techniques/T1562.001/cisco_secure_endpoint_tampering/service_stop.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:System

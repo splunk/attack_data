@@ -10,4 +10,4 @@ datasets:
 - name: SftpServer
   path: /datasets/attack_techniques/T1190/moveit/SftpServer.log
   sourcetype: sftp_server_logs
-  source: not_applicable
+  source: sftp_server_logs

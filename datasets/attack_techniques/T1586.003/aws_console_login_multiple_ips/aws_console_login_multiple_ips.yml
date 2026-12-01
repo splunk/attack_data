@@ -10,4 +10,4 @@ datasets:
 - name: cloudtrail
   path: /datasets/attack_techniques/T1586.003/aws_console_login_multiple_ips/cloudtrail.json
   sourcetype: aws:cloudtrail
-  source: not_applicable
+  source: aws_cloudtrail

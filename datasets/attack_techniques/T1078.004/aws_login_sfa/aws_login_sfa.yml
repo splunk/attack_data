@@ -10,4 +10,4 @@ datasets:
 - name: cloudtrail
   path: /datasets/attack_techniques/T1078.004/aws_login_sfa/cloudtrail.json
   sourcetype: aws:cloudtrail
-  source: not_applicable
+  source: aws_cloudtrail

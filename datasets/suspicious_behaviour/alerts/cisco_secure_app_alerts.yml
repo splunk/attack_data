@@ -10,4 +10,4 @@ datasets:
 - name: cisco_secure_app_alerts
   path: /datasets/suspicious_behaviour/alerts/cisco_secure_app_alerts.log
   sourcetype: appdynamics_security
-  source: not_applicable
+  source: AppDynamics Security

@@ -12,4 +12,4 @@ datasets:
 - name: compattelrunner_abuse
   path: /datasets/attack_techniques/T1546/compattelrunner_abuse/compattelrunner_abuse.log
   sourcetype: XmlWinEventLog
-  source: not_applicable
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

@@ -11,5 +11,5 @@ mitre_technique:
 datasets:
   - name: anonymizer_dns
     path: /datasets/cisco_secure_access/dns/anonymizer_dns.log
-    source: cisco_cloud_security_addon
+    source: not_applicable
     sourcetype: cisco:cloud_security:dns

@@ -11,4 +11,4 @@ datasets:
 - name: cloudtrail
   path: /datasets/attack_techniques/T1580/aws_bedrock_list_foundation_model_failures/cloudtrail.json
   sourcetype: aws:cloudtrail
-  source: not_applicable
+  source: aws_cloudtrail

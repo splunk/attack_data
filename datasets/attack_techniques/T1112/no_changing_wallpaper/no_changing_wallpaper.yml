@@ -9,5 +9,5 @@ directory: no_changing_wallpaper
 datasets:
 - name: NoChangingWallPaper
   path: /datasets/attack_techniques/T1112/no_changing_wallpaper/NoChangingWallPaper.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

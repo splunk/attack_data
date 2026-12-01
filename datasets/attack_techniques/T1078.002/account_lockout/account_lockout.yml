@@ -7,6 +7,14 @@ directory: account_lockout
 mitre_technique:
 - T1078.002
 datasets:
+- name: windows-system
+  path: /datasets/attack_techniques/T1078.002/account_lockout/windows-system.log
+  sourcetype: WinEventLog
+  source: WinEventLog:System
+- name: windows-security
+  path: /datasets/attack_techniques/T1078.002/account_lockout/windows-security.log
+  sourcetype: WinEventLog
+  source: WinEventLog:Security
 - name: windows-xml
   path: /datasets/attack_techniques/T1078.002/account_lockout/windows-xml.log
   sourcetype: XmlWinEventLog

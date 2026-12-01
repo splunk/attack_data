@@ -9,5 +9,5 @@ directory: riskscore
 datasets:
 - name: crowdstrike_riskscore_cleaned
   path: /datasets/suspicious_behaviour/crowdstrike_stream/riskscore/crowdstrike_riskscore_cleaned.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: crowdstrike:identities
+  source: crowdstrike:identities

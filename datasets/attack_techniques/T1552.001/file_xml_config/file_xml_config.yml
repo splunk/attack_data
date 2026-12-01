@@ -9,5 +9,5 @@ directory: file_xml_config
 datasets:
 - name: filezilla_obj
   path: /datasets/attack_techniques/T1552.001/file_xml_config/filezilla_obj.log
-  sourcetype: WinEventLog:Security
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security

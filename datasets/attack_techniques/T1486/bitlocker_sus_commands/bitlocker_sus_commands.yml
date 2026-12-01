@@ -15,7 +15,7 @@ datasets:
 - name: bitlocker_sus_commands
   path: /datasets/attack_techniques/T1486/bitlocker_sus_commands/bitlocker_sus_commands.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: cisco_evm
   path: /datasets/attack_techniques/T1486/bitlocker_sus_commands/cisco_evm.log
   sourcetype: cisco:evm:process_activity

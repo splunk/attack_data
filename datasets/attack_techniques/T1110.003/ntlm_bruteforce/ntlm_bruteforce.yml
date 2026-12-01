@@ -14,5 +14,5 @@ directory: ntlm_bruteforce
 datasets:
 - name: ntlm_bruteforce
   path: /datasets/attack_techniques/T1110.003/ntlm_bruteforce/ntlm_bruteforce.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-NTLM/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-NTLM/Operational

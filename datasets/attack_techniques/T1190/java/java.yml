@@ -7,7 +7,19 @@ directory: java
 mitre_technique:
 - T1190
 datasets:
+- name: java_spawn_shell_nix
+  path: /datasets/attack_techniques/T1190/java/java_spawn_shell_nix.log
+  sourcetype: sysmon:linux
+  source: Syslog:Linux-Sysmon/Operational
+- name: java
+  path: /datasets/attack_techniques/T1190/java/java.log
+  sourcetype: stream:http
+  source: stream:http
+- name: confluence
+  path: /datasets/attack_techniques/T1190/java/confluence.log
+  sourcetype: pan:threat
+  source: not_applicable
 - name: log4shell-nginx
   path: /datasets/attack_techniques/T1190/java/log4shell-nginx.log
-  sourcetype: nginx:plus:access
-  source: nginx
+  sourcetype: nginx:plus:kv
+  source: /var/log/nginx/access.log

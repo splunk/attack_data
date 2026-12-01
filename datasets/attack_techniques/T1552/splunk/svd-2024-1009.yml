@@ -1,0 +1,11 @@
+author: Splunk
+id: c06859c0-dd1d-4add-b0c6-213d143acc4d
+date: '2025-01-29'
+description: Generated dataset
+environment: custom
+directory: splunk
+datasets:
+- name: svd-2024-1009
+  path: /datasets/attack_techniques/T1552/splunk/svd-2024-1009.log
+  sourcetype: splunkd
+  source: /opt/splunk/var/log/splunk/splunkd.log

@@ -13,4 +13,4 @@ datasets:
 - name: bricks_cve_2024_25600
   path: /datasets/attack_techniques/T1190/wordpress/bricks_cve_2024_25600.log
   sourcetype: nginx:plus:kv
-  source: not_applicable
+  source: nginx:plus:kv

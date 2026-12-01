@@ -139,6 +139,8 @@ def inspect_yaml_files() -> tuple[int, int, list[Finding]]:
 def print_findings(findings: list[Finding]) -> None:
     headers = ("Descriptor / file", "Referenced path", "Issue")
     rows = [(item.location, item.referenced_path, item.issue) for item in findings]
+    if not rows:
+        rows = [("—", "—", "No path issues found")]
     widths = [max(len(headers[index]), *(len(row[index]) for row in rows)) for index in range(3)]
 
     def format_row(row: tuple[str, str, str]) -> str:
@@ -151,27 +153,17 @@ def print_findings(findings: list[Finding]) -> None:
 
 
 def main() -> int:
-    yaml_count, reference_count, findings = inspect_yaml_files()
-    print("Dataset file reference check")
-    print("=" * 28)
-    print(f"YAML files scanned: {yaml_count}")
-    print(f"Dataset paths checked: {reference_count}")
-
+    _, _, findings = inspect_yaml_files()
     if findings:
-        unreferenced_count = sum("file is not referenced" in item.issue for item in findings)
-        duplicate_count = sum(item.issue.startswith("duplicate reference") for item in findings)
-        print(f"Duplicate references: {duplicate_count}")
-        print(f"Unreferenced data files: {unreferenced_count}")
-        print(f"Other path issues: {len(findings) - unreferenced_count - duplicate_count}")
-        if any(item.issue.startswith("could not read YAML:") for item in findings):
-            print("Unreferenced file check skipped because a YAML file could not be read.")
-        print()
+        print(
+            "This table lists invalid or duplicate YAML paths and files under "
+            "datasets that no YAML path references."
+        )
         print_findings(findings)
         return 1
 
-    print("Duplicate references: 0")
-    print("Unreferenced data files: 0")
-    print("Result: all referenced files exist")
+    print("This table shows whether any dataset path issues were found.")
+    print_findings(findings)
     return 0
 
 

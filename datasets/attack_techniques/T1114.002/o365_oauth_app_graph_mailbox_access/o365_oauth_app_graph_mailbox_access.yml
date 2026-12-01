@@ -10,5 +10,5 @@ mitre_technique:
 datasets:
 - name: o365_oauth_app_graph_mailbox_access
   path: /datasets/attack_techniques/T1114.002/o365_oauth_app_graph_mailbox_access/o365_oauth_app_graph_mailbox_access.log
-  sourcetype: linux_secure
-  source: linux_secure
+  sourcetype: o365:management:activity
+  source: o365

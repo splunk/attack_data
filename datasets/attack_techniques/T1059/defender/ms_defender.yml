@@ -10,21 +10,21 @@ directory: defender
 datasets:
 - name: asr_defender_operational
   path: /datasets/attack_techniques/T1059/defender/asr_defender_operational.log
-  sourcetype: xmlwineventlog
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: WinEventLog:Microsoft-Windows-Windows Defender/Operational
 - name: asr_audit
   path: /datasets/attack_techniques/T1059/defender/asr_audit.log
-  sourcetype: xmlwineventlog
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: WinEventLog:Microsoft-Windows-Windows Defender/Operational
 - name: asr_block
   path: /datasets/attack_techniques/T1059/defender/asr_block.log
-  sourcetype: xmlwineventlog
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Windows Defender/Operational
 - name: asr_registry
   path: /datasets/attack_techniques/T1059/defender/asr_registry.log
-  sourcetype: xmlwineventlog
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: WinEventLog:Microsoft-Windows-Windows Defender/Operational
 - name: asr_disabled_registry
   path: /datasets/attack_techniques/T1059/defender/asr_disabled_registry.log
-  sourcetype: xmlwineventlog
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: WinEventLog:Microsoft-Windows-Windows Defender/Operational

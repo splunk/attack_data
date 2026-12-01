@@ -9,5 +9,5 @@ directory: njrat_ngrok_connection
 datasets:
 - name: ngrok
   path: /datasets/attack_techniques/T1102/njrat_ngrok_connection/ngrok.log
-  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

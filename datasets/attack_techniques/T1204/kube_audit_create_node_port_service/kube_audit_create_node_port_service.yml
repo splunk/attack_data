@@ -9,5 +9,5 @@ directory: kube_audit_create_node_port_service
 datasets:
 - name: kube_audit_create_node_port_service
   path: /datasets/attack_techniques/T1204/kube_audit_create_node_port_service/kube_audit_create_node_port_service.json
-  sourcetype: aws:cloudwatchlogs
-  source: not_applicable
+  sourcetype: _json
+  source: kubernetes

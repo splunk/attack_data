@@ -8,4 +8,4 @@ datasets:
 - name: application_impersonation_role_assigned
   path: /datasets/attack_techniques/T1098.002/application_impersonation_role_assigned/application_impersonation_role_assigned.log
   sourcetype: o365:management:activity
-  source: not_applicable
+  source: O365

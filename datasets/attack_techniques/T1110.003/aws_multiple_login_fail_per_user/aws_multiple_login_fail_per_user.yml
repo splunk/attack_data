@@ -11,4 +11,4 @@ datasets:
 - name: cloudtrail
   path: /datasets/attack_techniques/T1110.003/aws_multiple_login_fail_per_user/cloudtrail.json
   sourcetype: aws:cloudtrail
-  source: not_applicable
+  source: aws_cloudtrail

@@ -10,4 +10,4 @@ datasets:
 - name: intune
   path: /datasets/attack_techniques/T1072/intune/intune.log
   sourcetype: azure:monitor:activity
-  source: not_applicable
+  source: Azure AD

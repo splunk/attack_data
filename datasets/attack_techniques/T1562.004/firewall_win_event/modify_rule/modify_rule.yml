@@ -9,5 +9,5 @@ directory: modify_rule
 datasets:
 - name: MPSSVC_Rule-Level_Policy_Change-4947
   path: /datasets/attack_techniques/T1562.004/firewall_win_event/modify_rule/MPSSVC_Rule-Level_Policy_Change-4947.log
-  sourcetype: XmlWinEventLog:Security
-  source: not_applicable
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security

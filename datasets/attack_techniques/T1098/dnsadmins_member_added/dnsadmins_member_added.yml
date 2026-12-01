@@ -10,4 +10,4 @@ datasets:
 - name: windows-security
   path: /datasets/attack_techniques/T1098/dnsadmins_member_added/windows-security.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:System
+  source: XmlWinEventLog:Security
