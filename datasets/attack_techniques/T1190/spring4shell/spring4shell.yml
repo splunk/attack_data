@@ -12,7 +12,3 @@ datasets:
   path: /datasets/attack_techniques/T1190/spring4shell/spring4shell_nginx.log
   sourcetype: nginx:plus:access
   source: nginx
-- name: spring4shell_nginx_combined
-  path: /datasets/attack_techniques/T1190/spring4shell/spring4shell_nginx_combined.log
-  sourcetype: access_combined
-  source: nginx
