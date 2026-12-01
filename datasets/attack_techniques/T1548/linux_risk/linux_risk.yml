@@ -1,0 +1,13 @@
+author: Michael Haag
+id: va01fc9e-6260-11ec-b8ae-acde48201112
+date: '2022-07-21'
+description: Generated risk events for Linux persistence and privilege escalation.
+environment: attack_range
+references:
+- https://attack.mitre.org/tactics/TA0004/
+directory: linux_risk
+datasets:
+- name: linuxrisk
+  path: /datasets/attack_techniques/T1548/linux_risk/linuxrisk.log
+  sourcetype: stash
+  source: not_applicable

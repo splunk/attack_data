@@ -1,0 +1,13 @@
+author: Michael Haag, Splunk
+id: bb9347e1-1b85-4c98-b73d-8711eda19bfb
+date: '2024-11-21'
+description: Generated datasets for explorer root proc cmdline in attack range.
+environment: attackrange
+references:
+- https://gist.github.com/MHaggis/acd5dcbf1d4fb705b77f0a48e772eefc
+directory: rdp
+datasets:
+- name: terminalservices-rdpclient
+  path: /datasets/attack_techniques/T1133/rdp/terminalservices-rdpclient.log
+  sourcetype: WinEventLog
+  source: not_applicable

@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: f3753f3c-7401-11ef-80cc-acde48001122
+date: '2024-09-16'
+description: Generated datasets for taskschd dll in attack range.
+environment: attack_range
+references:
+- https://www.fortinet.com/blog/threat-research/valleyrat-campaign-targeting-chinese-speakers
+directory: taskschd_dll
+datasets:
+- name: taskschd_dll
+  path: /datasets/attack_techniques/T1053/taskschd_dll/taskschd_dll.log
+  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  source: not_applicable

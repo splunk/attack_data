@@ -1,0 +1,13 @@
+author: Lou Stella
+id: dd9b24d7-ebd9-11eb-a26b-33acf0943fbb
+date: '2022-04-29'
+description: Manual generation of attack data by enabling DefaultAccount on Windows.
+environment: attack_range
+references:
+- https://attack.mitre.org/techniques/T1078/
+directory: splunkd_auth
+datasets:
+- name: audittrail
+  path: /datasets/attack_techniques/T1078/splunkd_auth/audittrail.log
+  sourcetype: audittrail
+  source: not_applicable

@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: edf55124-7400-11ef-80cc-acde48001122
+date: '2024-09-16'
+description: Generated datasets for valleyrat c2 reg2 in attack range.
+environment: attack_range
+references:
+- https://www.fortinet.com/blog/threat-research/valleyrat-campaign-targeting-chinese-speakers
+directory: valleyrat_c2_reg2
+datasets:
+- name: valleyrat_c2_reg2
+  path: /datasets/attack_techniques/T1112/valleyrat_c2_reg2/valleyrat_c2_reg2.log
+  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  source: not_applicable

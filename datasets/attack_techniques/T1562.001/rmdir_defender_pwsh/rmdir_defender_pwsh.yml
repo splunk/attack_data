@@ -1,0 +1,13 @@
+author: Teoderick Contreras
+id: b0804448-7a02-11ec-af6a-acde48001122
+date: '2022-01-20'
+description: Generated datasets for rmdir defender pwsh in attack range.
+environment: attack_range
+references:
+- https://www.microsoft.com/security/blog/2022/01/15/destructive-malware-targeting-ukrainian-organizations/
+directory: rmdir_defender_pwsh
+datasets:
+- name: powershell
+  path: /datasets/attack_techniques/T1562.001/rmdir_defender_pwsh/powershell.log
+  sourcetype: WinEventLog:Microsoft-Windows-PowerShell/Operational
+  source: not_applicable

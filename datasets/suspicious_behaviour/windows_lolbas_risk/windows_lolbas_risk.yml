@@ -1,0 +1,53 @@
+author: Jose Hernandez
+id: 47494001-2bec-404c-9e79-e4c269a6722c
+date: '2022-08-31'
+description: These datasets correspond to different risk_events for an Enterprise Security server that are generated from the Living Off The Land analytic story detections. The dataset have been adjusted to reflect risk events from user `fyodor@splunktshirtcompany.com` and machine `fyodor-l.splunktshirtcompany.com`. Since these are risk events the sourcetype is stash and the source is the name of each detection on the datasets.
+environment: attack_range
+references:
+- https://research.splunk.com/stories/living_off_the_land/
+directory: windows_lolbas_risk
+datasets:
+- name: lolbin_cmdcarry
+  path: /datasets/suspicious_behaviour/windows_lolbas_risk/lolbin_cmdcarry.log
+  sourcetype: stash
+  source: not_applicable
+- name: lolbin_html_help
+  path: /datasets/suspicious_behaviour/windows_lolbas_risk/lolbin_html_help.log
+  sourcetype: stash
+  source: not_applicable
+- name: lolbin_html_infotech
+  path: /datasets/suspicious_behaviour/windows_lolbas_risk/lolbin_html_infotech.log
+  sourcetype: stash
+  source: not_applicable
+- name: lolbin_mshta_child
+  path: /datasets/suspicious_behaviour/windows_lolbas_risk/lolbin_mshta_child.log
+  sourcetype: stash
+  source: not_applicable
+- name: lolbin_mshta_inline_hta
+  path: /datasets/suspicious_behaviour/windows_lolbas_risk/lolbin_mshta_inline_hta.log
+  sourcetype: stash
+  source: not_applicable
+- name: lolbin_mshta_spawn
+  path: /datasets/suspicious_behaviour/windows_lolbas_risk/lolbin_mshta_spawn.log
+  sourcetype: stash
+  source: not_applicable
+- name: lolbin_mshta_url_in_cmd
+  path: /datasets/suspicious_behaviour/windows_lolbas_risk/lolbin_mshta_url_in_cmd.log
+  sourcetype: stash
+  source: not_applicable
+- name: lolbin_rundll32
+  path: /datasets/suspicious_behaviour/windows_lolbas_risk/lolbin_rundll32.log
+  sourcetype: stash
+  source: not_applicable
+- name: lolbin_svchost
+  path: /datasets/suspicious_behaviour/windows_lolbas_risk/lolbin_svchost.log
+  sourcetype: stash
+  source: not_applicable
+- name: lolbin_svchost_lolbas_spawn
+  path: /datasets/suspicious_behaviour/windows_lolbas_risk/lolbin_svchost_lolbas_spawn.log
+  sourcetype: stash
+  source: not_applicable
+- name: lolbinrisk
+  path: /datasets/suspicious_behaviour/windows_lolbas_risk/lolbinrisk.log
+  sourcetype: stash
+  source: not_applicable

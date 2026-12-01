@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: d58e0ba2-5d76-11f0-bda4-629be353806a
+date: '2025-07-10'
+description: Generated datasets for moz lib loaded in attack range.
+environment: attack_range
+references:
+- https://www.trendmicro.com/vinfo/nz/threat-encyclopedia/malware/trojanspy.win32.vidar.yxdftz
+directory: moz_lib_loaded
+datasets:
+- name: mozilla_lib
+  path: /datasets/attack_techniques/T1218.003/moz_lib_loaded/mozilla_lib.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable

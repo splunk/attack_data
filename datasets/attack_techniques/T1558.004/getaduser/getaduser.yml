@@ -1,0 +1,22 @@
+author: Mauricio Velazco
+id: 4370b1df-d017-42fb-bbae-f96217d33ece
+date: '2022-02-22'
+description: Manually enumerating domain accounts with Kerberos Pre-Authentication disabled using Get-ADUser.
+environment: attack_range
+references:
+- https://attack.mitre.org/techniques/T1558/004
+- https://stealthbits.com/blog/cracking-active-directory-passwords-with-as-rep-roasting/
+directory: getaduser
+datasets:
+- name: windows-powershell
+  path: /datasets/attack_techniques/T1558.004/getaduser/windows-powershell.log
+  sourcetype: WinEventLog:Microsoft-Windows-PowerShell/Operational
+  source: not_applicable
+- name: get-aduser-powershell
+  path: /datasets/attack_techniques/T1558.004/getaduser/get-aduser-powershell.log
+  sourcetype: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
+  source: not_applicable
+- name: windows-security
+  path: /datasets/attack_techniques/T1558.004/getaduser/windows-security.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable

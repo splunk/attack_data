@@ -1,0 +1,17 @@
+author: Stanislav Miskovic
+id: cc9b2663-efc9-11eb-926b-550bf0943fbb
+date: '2021-02-23'
+description: Illegal service or process control.
+environment: custom
+references:
+- https://attack.mitre.org/techniques/T1569/
+directory: illegal_service_control
+datasets:
+- name: logAllMimikatzModules
+  path: /datasets/attack_techniques/T1003/credential_extraction/logAllMimikatzModules.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable
+- name: logAllPowerSploitModulesWithOldNames
+  path: /datasets/attack_techniques/T1003/credential_extraction/logAllPowerSploitModulesWithOldNames.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable

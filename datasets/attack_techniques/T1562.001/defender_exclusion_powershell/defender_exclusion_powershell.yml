@@ -1,0 +1,13 @@
+author: Teoderick Contreras
+id: b47cd8a6-4de1-11ec-ba18-acde48001122
+date: '2021-11-25'
+description: Generated datasets for defender exclusion powershell in attack range.
+environment: attack_range
+references:
+- https://app.any.run/tasks/cf1245de-06a7-4366-8209-8e3006f2bfe5/
+directory: defender_exclusion_powershell
+datasets:
+- name: powershell
+  path: /datasets/attack_techniques/T1562.001/defender_exclusion_powershell/powershell.log
+  sourcetype: WinEventLog:Microsoft-Windows-PowerShell/Operational
+  source: not_applicable

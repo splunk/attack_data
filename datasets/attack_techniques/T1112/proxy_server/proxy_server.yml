@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: 451d2d7d-c1a6-4c0b-a21f-7ddcad6a94a6
+date: '2023-11-23'
+description: Generated datasets for proxy server in attack range.
+environment: attackrange
+references:
+- https://malpedia.caad.fkie.fraunhofer.de/details/win.darkgate
+directory: proxy_server
+datasets:
+- name: ProxyServer_sys
+  path: /datasets/attack_techniques/T1112/proxy_server/ProxyServer_sys.log
+  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  source: not_applicable

@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: 1fb60e54-e88e-11ef-9080-acde48001122
+date: '2025-02-11'
+description: Generated datasets for test registry in attack range.
+environment: attack_range
+references:
+- https://www.trendmicro.com/en_nl/research/24/k/earth-estries.html
+directory: test_registry
+datasets:
+- name: test_reg
+  path: /datasets/attack_techniques/T1112/test_registry/test_reg.log
+  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  source: not_applicable

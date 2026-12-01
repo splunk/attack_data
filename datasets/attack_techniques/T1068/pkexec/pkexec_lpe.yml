@@ -1,0 +1,13 @@
+author: Michael Haag
+id: cc9b2627-efc9-12tr-926b-550bf0943fbb
+date: '2022-02-01'
+description: Manual generation of pkexec local privilege escalation.
+environment: attack_range
+references:
+- https://attack.mitre.org/techniques/T1068/
+directory: pkexec
+datasets:
+- name: linux-sysmon
+  path: /datasets/attack_techniques/T1068/pkexec/linux-sysmon.log
+  sourcetype: sysmon_linux
+  source: not_applicable

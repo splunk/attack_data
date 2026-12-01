@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: eeef36b6-441d-11ef-a54e-acde48001122
+date: '2024-07-17'
+description: Generated datasets for high risk score in attack range.
+environment: attack_range
+references:
+- https://www.crowdstrike.com/cybersecurity-101/observability/log-streaming
+directory: high_risk_score
+datasets:
+- name: crowdstrike_high_riskscore_cleaned
+  path: /datasets/suspicious_behaviour/crowdstrike_stream/high_risk_score/crowdstrike_high_riskscore_cleaned.log
+  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  source: not_applicable

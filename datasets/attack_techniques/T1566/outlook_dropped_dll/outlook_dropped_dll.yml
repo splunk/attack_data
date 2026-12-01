@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: 4ae33e08-e75e-11ee-97c4-acde48001122
+date: '2024-03-21'
+description: Generated datasets for outlook dropped dll in attack range.
+environment: attack_range
+references:
+- https://www.netspi.com/blog/technical/red-team-operations/microsoft-outlook-remote-code-execution-cve-2024-21378/
+directory: outlook_dropped_dll
+datasets:
+- name: outlook_phishing_form_dll
+  path: /datasets/attack_techniques/T1566/outlook_dropped_dll/outlook_phishing_form_dll.log
+  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  source: not_applicable

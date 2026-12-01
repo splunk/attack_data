@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: 1eb6007a-e0e9-4524-a15a-431df16ee467
+date: '2023-11-23'
+description: Generated datasets for wer dontshowui in attack range.
+environment: attackrange
+references:
+- https://malpedia.caad.fkie.fraunhofer.de/details/win.darkgate
+directory: wer_dontshowui
+datasets:
+- name: dontshowui_sys
+  path: /datasets/attack_techniques/T1112/wer_dontshowui/dontshowui_sys.log
+  sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  source: not_applicable

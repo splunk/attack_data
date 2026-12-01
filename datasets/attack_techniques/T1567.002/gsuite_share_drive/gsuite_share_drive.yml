@@ -1,0 +1,11 @@
+author: Teoderick Contreras
+id: 9599719e-792d-4ee5-8519-b4901263c0fb
+date: '2021-08-18'
+description: 'Simulated test Gsuite Datasets for sharing drive outside organizational email'
+environment: attack_range
+directory: gsuite_share_drive
+datasets:
+- name: gdrive_share_external
+  path: /datasets/attack_techniques/T1567.002/gsuite_share_drive/gdrive_share_external.log
+  sourcetype: gsuite:drive:json
+  source: not_applicable
