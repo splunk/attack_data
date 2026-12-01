@@ -12,10 +12,10 @@ mitre_technique:
 - T1190
 datasets:
 - name: react2shell_linux
-  path: /datasets/react2shell/react2shell_linux.log
+  path: /datasets/emerging_threats/react2shell/react2shell_linux.log
   sourcetype: sysmon:linux
   source: Syslog:Linux-Sysmon/Operational
 - name: react2shell_windows
-  path: /datasets/react2shell/react2shell.log
+  path: /datasets/emerging_threats/react2shell/react2shell_windows.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

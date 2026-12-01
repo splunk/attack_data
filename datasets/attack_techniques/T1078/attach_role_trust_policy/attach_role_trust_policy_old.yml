@@ -5,7 +5,7 @@ description: This search provides detection of an user attaching itself to a dif
   role trust policy. This can be used for lateral movement and escalation of privileges.
 environment: custom
 dataset:
-- https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/attach_role_trust_policy/attach_role_trust_policy.yml
+- https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1078/attach_role_trust_policy/attach_role_trust_policy.json
 sourcetypes:
 - aws:cloudtrail
 references:

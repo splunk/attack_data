@@ -7,7 +7,11 @@ directory: terminal_server_reg_created
 mitre_technique:
 - T1021.001
 datasets:
-- name: windows-sysmon
-  path: /datasets/attack_techniques/T1021.001/terminal_server_reg_created/windows-sysmon.log
+- name: terminal_sever_client_Reg_created
+  path: /datasets/attack_techniques/T1021.001/terminal_server_reg_created/terminal_sever_client_Reg_created.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: cisco_evm
+  path: /datasets/attack_techniques/T1021.001/terminal_server_reg_created/cisco_evm.log
+  sourcetype: cisco:evm:registry_value_activity
+  source: not_applicable
