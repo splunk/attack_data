@@ -4,7 +4,7 @@ date: '2024-04-05'
 description: Generated datasets for unsigned dll load in attack range.
 environment: attack_range
 dataset:
-- https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1574.002/unsigned_dll_load//wineloader_dll_sideload.log
+- https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1574.002/unsigned_dll_load/wineloader_dll_sideload.log
 sourcetypes:
 - 'XmlWinEventLog:Microsoft-Windows-Sysmon/Operational'
 references:

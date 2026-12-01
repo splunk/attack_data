@@ -1,0 +1,17 @@
+author: Raven Tait, Splunk
+id: 4cc8e60b-6bb6-4ab2-b936-ad37795db332
+date: '2026-11-30'
+description: Sysmon DNS events for api.telegram.org.
+environment: custom
+directory: cisco_secure_firewall_braodo
+mitre_technique:
+- T1071.001
+datasets:
+- name: braodo_sysmon_dns_events
+  path: /datasets/attack_techniques/T1071.001/cisco_secure_firewall_braodo/braodo_sysmon_dns_events.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: braodo_ftd_tls_intrusion_events
+  path: /datasets/attack_techniques/T1071.001/cisco_secure_firewall_braodo/braodo_ftd_tls_intrusion_events.log
+  sourcetype: cisco:sfw:estreamer
+  source: not_applicable

@@ -8,6 +8,6 @@ mitre_technique:
 - T1059
 datasets:
 - name: windows-sysmon
-  path: /datasets/attack_techniques/T1059/vmtoolsd/windows-sysmon.log
+  path: /datasets/attack_techniques/T1059/vmtoolsd/vmtoolsd_execution.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
