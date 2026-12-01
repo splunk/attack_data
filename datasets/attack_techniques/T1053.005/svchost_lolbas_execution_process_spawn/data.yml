@@ -15,3 +15,7 @@ datasets:
   path: /datasets/attack_techniques/T1053.005/svchost_lolbas_execution_process_spawn/cisco_evm.log
   sourcetype: cisco:evm:process_activity
   source: not_applicable
+- name: windows-xml_wineventlog
+  path: /datasets/attack_techniques/T1053.005/svchost_lolbas_execution_process_spawn/windows-xml_wineventlog.log
+  sourcetype: WinEventLog
+  source: WinEventLog:Microsoft-Windows-TaskScheduler/Operational
