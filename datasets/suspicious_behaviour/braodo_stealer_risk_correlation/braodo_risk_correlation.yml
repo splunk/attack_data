@@ -1,0 +1,16 @@
+author: Raven Tait, Splunk
+id: 8da8573d-8b17-4d68-9ace-6ef0be313efa
+date: '2026-12-01'
+description: Enterprise Security risk events for Braodo Stealer risk correlation.
+environment: custom
+directory: braodo_stealer_risk_correlation
+mitre_technique: []
+datasets:
+- name: braodo_ftd_risk_event
+  path: /datasets/suspicious_behaviour/braodo_stealer_risk_correlation/braodo_ftd_risk_event.log
+  sourcetype: stash
+  source: ESCU - Cisco Secure Firewall - Braodo Stealer - Rule
+- name: braodo_endpoint_risk_event
+  path: /datasets/suspicious_behaviour/braodo_stealer_risk_correlation/braodo_endpoint_risk_event.log
+  sourcetype: stash
+  source: ESCU - Windows DNS Query Request by Telegram Bot API - Rule
