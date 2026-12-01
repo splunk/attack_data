@@ -3,8 +3,8 @@ id: 285e27e5-2575-4197-80b0-2ad6979e6638
 date: '2023-09-12'
 description: Generated datasets for executable shared modules in attack range.
 environment: attackrange
-references:
-- https://attack.mitre.org/techniques/T1129/
+# references:
+# - https://attack.mitre.org/techniques/T1129/
 directory: executable_shared_modules
 datasets:
 - name: image_loaded_exe

@@ -3,8 +3,8 @@ id: 22df8983-a8f3-4717-9f93-780fec467b11
 date: '2024-01-03'
 description: Generated datasets for msiexec-hidewindow-rundll32 in attack range.
 environment: attackrange
-references:
-- https://twitter.com/Max_Mal_/status/1736392741758611607
+# references:
+# - https://twitter.com/Max_Mal_/status/1736392741758611607
 directory: msiexec-hidewindow-rundll32
 datasets:
 - name: hidewndw-rundll32

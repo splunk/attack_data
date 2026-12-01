@@ -3,8 +3,8 @@ id: 1c9b1174-efc9-11eb-926b-550bf0943fbb
 date: '2022-10-03'
 description: This dataset contains an multiple authentication attempt event against an AWS Console that fails during the Multi Factor Authentication challenge.
 environment: NA
-references:
-- https://attack.mitre.org/techniques/T1621
+# references:
+# - https://attack.mitre.org/techniques/T1621
 directory: aws_failed_mfa
 datasets:
 - name: cloudtrail

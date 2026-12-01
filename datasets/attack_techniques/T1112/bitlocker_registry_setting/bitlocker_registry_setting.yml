@@ -3,8 +3,8 @@ id: db936874-2e30-11ef-8f53-acde48001122
 date: '2024-06-19'
 description: Generated datasets for bitlocker registry setting in attack range.
 environment: attack_range
-references:
-- https://www.bleepingcomputer.com/news/security/new-shrinklocker-ransomware-uses-bitlocker-to-encrypt-your-files/
+# references:
+# - https://www.bleepingcomputer.com/news/security/new-shrinklocker-ransomware-uses-bitlocker-to-encrypt-your-files/
 directory: bitlocker_registry_setting
 datasets:
 - name: fve-reg

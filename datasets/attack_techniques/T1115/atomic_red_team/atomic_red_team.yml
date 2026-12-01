@@ -1,11 +1,11 @@
 author: Michael Haag
-id: cc9b2615-efc9-1122-126b-550vf0v43fbb
+id: 71a61d49-682c-43af-9a7f-d7d85e9de501
 date: '2022-07-28'
 description: Atomic Red Team Execution of T1115
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1115
-- https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1115/T1115.md
+# references:
+# - https://attack.mitre.org/techniques/T1115
+# - https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1115/T1115.md
 directory: atomic_red_team
 datasets:
 - name: linux-sysmon

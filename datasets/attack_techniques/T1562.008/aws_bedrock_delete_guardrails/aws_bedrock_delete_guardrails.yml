@@ -3,8 +3,8 @@ id: cdd4205f-e570-42ee-add9-048f2ac48a62
 date: '2025-04-10'
 description: Dataset which contains cloudtrail events with a deletes of AWS Bedrock GuardRails
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1562/008/
+# references:
+# - https://attack.mitre.org/techniques/T1562/008/
 directory: aws_bedrock_delete_guardrails
 datasets:
 - name: cloudtrail

@@ -3,8 +3,8 @@ id: bf7bc533-dac6-47cb-9d77-2274a02b0f6d
 date: '2021-09-01'
 description: Anonymized datasets on Pass the Hash and Pass the Token exploits extracted from real datasets.
 environment: real_data
-references:
-- https://attack.mitre.org/techniques/T1550/002/
+# references:
+# - https://attack.mitre.org/techniques/T1550/002/
 directory: extracts_from_real_data
 datasets:
 - name: ptt_pth_kerb_ntlm_anon_DC_dataset

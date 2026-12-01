@@ -1,10 +1,10 @@
 author: Mike Haag, Splunk
-id: jk9b2623-abd5-22eb-926b-550bf1243fbb
+id: 8d84c2d4-0f38-47fa-8b64-4e517e6573cd
 date: '2022-05-23'
 description: Splunk Audit Logs.
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1213
+# references:
+# - https://attack.mitre.org/techniques/T1213
 directory: audittrail
 datasets:
 - name: audittrail

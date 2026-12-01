@@ -3,8 +3,8 @@ id: ef5c74ad-aa86-43ce-836c-58d29a9da1f9
 date: '2023-06-14'
 description: Generated datasets for abused commandline in attack range.
 environment: attackrange
-references:
-- https://attack.mitre.org/techniques/T1059/003/
+# references:
+# - https://attack.mitre.org/techniques/T1059/003/
 directory: abused_commandline
 datasets:
 - name: risk_recon

@@ -3,8 +3,8 @@ id: cc9b266c-efc9-11eb-926b-550bf0113fbb
 date: '2021-12-13'
 description: Manual generation of attack data by creating outbound ldap connections
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1190
+# references:
+# - https://attack.mitre.org/techniques/T1190
 directory: outbound_ldap
 datasets:
 - name: bro_conn

@@ -3,8 +3,8 @@ id: eddf5a73-a573-43f2-8bb6-ba0dbf396e99
 date: '2023-09-25'
 description: Generated datasets for njrat md5 registry entry in attack range.
 environment: attackrange
-references:
-- https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat
+# references:
+# - https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat
 directory: njrat_md5_registry_entry
 datasets:
 - name: njrat_reg_binary

@@ -3,8 +3,8 @@ id: da855696-2c81-49ac-8cc6-c801c4683907
 date: '2023-12-12'
 description: Generated datasets for no changing wallpaper in attack range.
 environment: attackrange
-references:
-- https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-319a
+# references:
+# - https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-319a
 directory: no_changing_wallpaper
 datasets:
 - name: NoChangingWallPaper

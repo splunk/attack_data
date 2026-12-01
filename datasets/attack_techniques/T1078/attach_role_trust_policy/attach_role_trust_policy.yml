@@ -4,9 +4,9 @@ date: '2020-08-19'
 description: This search provides detection of an user attaching itself to a different
   role trust policy. This can be used for lateral movement and escalation of privileges.
 environment: custom
-references:
-- https://attack.mitre.org/techniques/T1078/
-- https://www.splunk.com/en_us/blog/security/using-splunk-to-detect-abuse-of-aws-permanent-and-temporary-credentials.html
+# references:
+# - https://attack.mitre.org/techniques/T1078/
+# - https://www.splunk.com/en_us/blog/security/using-splunk-to-detect-abuse-of-aws-permanent-and-temporary-credentials.html
 directory: attach_role_trust_policy
 datasets:
 - name: attach_role_trust_policy

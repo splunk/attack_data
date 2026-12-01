@@ -3,8 +3,8 @@ id: 7f2ab400-d86f-4c78-8d62-6ce1a2f037a0
 date: '2023-08-23'
 description: Attack data related to CVE-2023-26460 and CVE-2023-29298.
 environment: attack_range
-references:
-  - https://attack.mitre.org/techniques/T1190
+# references:
+#   - https://attack.mitre.org/techniques/T1190
 directory: adobe
 datasets:
 - name: cve_2023_29360_coldfusion

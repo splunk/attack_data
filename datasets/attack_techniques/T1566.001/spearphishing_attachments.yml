@@ -4,8 +4,8 @@ date: '2021-04-20'
 description: Simulated attacks using Unicorn, Cobalt Strike, and Metasploit. These
   tests all include macros and a Office Product spawning a process.
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1566/001
+# references:
+# - https://attack.mitre.org/techniques/T1566/001
 directory: T1566.001
 datasets:
 - name: windows-sysmon

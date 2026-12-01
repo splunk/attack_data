@@ -3,8 +3,8 @@ id: 2a10561c-0336-11f0-bf1c-629be3538069
 date: '2025-03-17'
 description: Generated datasets for delete pwh history in attack range.
 environment: attack_range
-references:
-- https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a
+# references:
+# - https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a
 directory: delete_pwh_history
 datasets:
 - name: delete_pwh_history_file

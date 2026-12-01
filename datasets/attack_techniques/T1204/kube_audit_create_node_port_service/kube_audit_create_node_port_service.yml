@@ -3,8 +3,8 @@ id: fb94f5df-1482-49c0-a61f-1d01ed18e4f6
 date: '2023-12-13'
 description: Kubernetes audit logs which contains a creation of a nodeport service.
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1204
+# references:
+# - https://attack.mitre.org/techniques/T1204
 directory: kube_audit_create_node_port_service
 datasets:
 - name: kube_audit_create_node_port_service

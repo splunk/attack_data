@@ -3,8 +3,8 @@ id: 0d71182a-24c0-11ef-984e-acde48001122
 date: '2024-06-07'
 description: Generated datasets for debugger execution in attack range.
 environment: attack_range
-references:
-- https://www.splunk.com/en_us/blog/security/enter-the-gates-an-analysis-of-the-darkgate-autoit-loader.html
+# references:
+# - https://www.splunk.com/en_us/blog/security/enter-the-gates-an-analysis-of-the-darkgate-autoit-loader.html
 directory: debugger_execution
 mitre_technique:
 - T1036

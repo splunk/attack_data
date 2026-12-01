@@ -3,8 +3,8 @@ id: 8a7a0b10-2b72-46bc-9175-77563b02327d
 date: '2023-11-23'
 description: Generated datasets for T1112 in attack range.
 environment: attackrange
-references:
-- https://malpedia.caad.fkie.fraunhofer.de/details/win.darkgate
+# references:
+# - https://malpedia.caad.fkie.fraunhofer.de/details/win.darkgate
 directory: T1112
 datasets:
 - name: disablesecuritysetting

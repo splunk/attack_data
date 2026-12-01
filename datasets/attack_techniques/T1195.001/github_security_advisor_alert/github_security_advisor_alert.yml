@@ -3,8 +3,8 @@ id: 05032b04-4469-4034-9df7-05f607d75cba
 date: '2021-09-01'
 description: Manual generation of attack data by generating security advisor alerts in GitHub.
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1195/001
+# references:
+# - https://attack.mitre.org/techniques/T1195/001
 directory: github_security_advisor_alert
 datasets:
 - name: github_security_advisor_alert

@@ -3,9 +3,9 @@ id: 4fd51f53-ba91-4891-96f3-f9c7c56abb1f
 date: '2022-02-18'
 description: Manually enumerating domain accounts with Kerberos Pre-Authentication disabled using PowerView.
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1558/004
-- https://stealthbits.com/blog/cracking-active-directory-passwords-with-as-rep-roasting/
+# references:
+# - https://attack.mitre.org/techniques/T1558/004
+# - https://stealthbits.com/blog/cracking-active-directory-passwords-with-as-rep-roasting/
 directory: powerview
 datasets:
 - name: windows-powershell

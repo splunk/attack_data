@@ -3,8 +3,8 @@ id: 984e9022-b87b-499a-a260-8d0282c46ea2
 date: '2025-04-10'
 description: Dataset generated from AWS CloudTrail logs capturing the activity of a malicious actor deleting a knowledge base from AWS Bedrock.
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1485/
+# references:
+# - https://attack.mitre.org/techniques/T1485/
 directory: aws_delete_knowledge_base
 datasets:
 - name: cloudtrail

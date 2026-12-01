@@ -3,8 +3,8 @@ id: bdf36786-4381-11ef-b064-acde48001122
 date: '2024-07-16'
 description: Generated datasets for privilege escalation in attack range.
 environment: attack_range
-references:
-- https://www.crowdstrike.com/cybersecurity-101/observability/log-streaming/
+# references:
+# - https://www.crowdstrike.com/cybersecurity-101/observability/log-streaming/
 directory: privilege_escalation
 datasets:
 - name: crowdstrike_priv_esc_cleaned

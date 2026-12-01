@@ -6,8 +6,8 @@ environment: attack_range
 directory: windows_pwh_log_cleared
 mitre_technique:
 - T1070.001
-references:
-- https://www.bleepingcomputer.com/news/security/new-shrinklocker-ransomware-uses-bitlocker-to-encrypt-your-files/
+# references:
+# - https://www.bleepingcomputer.com/news/security/new-shrinklocker-ransomware-uses-bitlocker-to-encrypt-your-files/
 datasets:
 - name: wevtutil_clear_log
   path: /datasets/attack_techniques/T1070.001/windows_pwh_log_cleared/wevtutil_clear_log.log

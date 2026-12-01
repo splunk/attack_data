@@ -3,8 +3,8 @@ id: 7cb7142b-52d7-4988-a61a-a17e27a61273
 date: '2023-12-19'
 description: Generated datasets for powershell archive in attack range.
 environment: attackrange
-references:
-- https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-347a
+# references:
+# - https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-347a
 directory: powershell_archive
 datasets:
 - name: powershell_archive

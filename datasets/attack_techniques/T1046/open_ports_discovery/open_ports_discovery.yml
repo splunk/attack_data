@@ -3,8 +3,8 @@ id: cd47daf6-498e-11ef-aa76-acde48001122
 date: '2024-07-24'
 description: Generated datasets for open ports discovery in attack range.
 environment: attack_range
-references:
-- https://eric-chow.medium.com/the-risks-of-open-ports-b1da14a7bd48
+# references:
+# - https://eric-chow.medium.com/the-risks-of-open-ports-b1da14a7bd48
 directory: open_ports_discovery
 datasets:
 - name: linux_known_openports

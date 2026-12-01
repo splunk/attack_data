@@ -3,8 +3,8 @@ id: bf418fbc-e88d-11ef-9080-acde48001122
 date: '2025-02-11'
 description: Generated datasets for suspicious spawn svchost in attack range.
 environment: attack_range
-references:
-- https://www.trendmicro.com/en_nl/research/24/k/earth-estries.html
+# references:
+# - https://www.trendmicro.com/en_nl/research/24/k/earth-estries.html
 directory: suspicious_spawn_svchost
 mitre_technique:
 - T1035.009

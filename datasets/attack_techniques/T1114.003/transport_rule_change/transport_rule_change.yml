@@ -3,10 +3,10 @@ id: 3528c82a-ac25-4d88-b877-7c067f3a3710
 date: '2025-01-15'
 description: 'Sample of events when an Exchange transport rule is created or modified.'
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1114/003/
-- https://cardinalops.com/blog/cardinalops-contributes-new-mitre-attck-techniques-related-to-abuse-of-mail-transport-rules/
-- https://www.microsoft.com/en-us/security/blog/2022/09/22/malicious-OAuth-applications-used-to-compromise-email-servers-and-spread-spam/
+# references:
+# - https://attack.mitre.org/techniques/T1114/003/
+# - https://cardinalops.com/blog/cardinalops-contributes-new-mitre-attck-techniques-related-to-abuse-of-mail-transport-rules/
+# - https://www.microsoft.com/en-us/security/blog/2022/09/22/malicious-OAuth-applications-used-to-compromise-email-servers-and-spread-spam/
 directory: transport_rule_change
 datasets:
 - name: transport_rule_change

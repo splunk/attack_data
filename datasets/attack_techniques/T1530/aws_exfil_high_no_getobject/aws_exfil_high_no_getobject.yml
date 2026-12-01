@@ -3,8 +3,8 @@ id: cc9b25e3-efc9-1111-926b-550bf0943fbb
 date: '2023-04-12'
 description: Dataset which contains an AWS exfiltration attempt from S3 buckets, high number of file downloads using GetObject
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1530
+# references:
+# - https://attack.mitre.org/techniques/T1530
 directory: aws_exfil_high_no_getobject
 datasets:
 - name: cloudtrail

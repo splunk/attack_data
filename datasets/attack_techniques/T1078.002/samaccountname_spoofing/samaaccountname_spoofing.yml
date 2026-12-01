@@ -3,10 +3,10 @@ id: 32cfde86-f8b2-4151-bb7a-5d2f4090d0de
 date: '2021-12-20'
 description: Manual exploitation of CVE-2021-42287 and CVE-2021-42278 using a public exploit.
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1078/002/
-- https://exploit.ph/cve-2021-42287-cve-2021-42278-weaponisation.html
-- https://github.com/WazeHell/sam-the-admin
+# references:
+# - https://attack.mitre.org/techniques/T1078/002/
+# - https://exploit.ph/cve-2021-42287-cve-2021-42278-weaponisation.html
+# - https://github.com/WazeHell/sam-the-admin
 directory: samaccountname_spoofing
 datasets:
 - name: windows-security

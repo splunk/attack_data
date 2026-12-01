@@ -3,8 +3,8 @@ id: cdf41566-483d-11ef-8840-acde48001122
 date: '2024-07-22'
 description: Generated datasets for disable linux firewall in attack range.
 environment: attack_range
-references:
-- https://askubuntu.com/questions/260085/how-to-stop-firewall
+# references:
+# - https://askubuntu.com/questions/260085/how-to-stop-firewall
 directory: disable_linux_firewall
 datasets:
 - name: Linux_service_inactive

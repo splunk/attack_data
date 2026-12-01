@@ -3,7 +3,7 @@ id: cc9b2675-efc9-11eb-926b-550bf0943fbb
 date: '2021-01-26'
 description: This dataset is from a test instance with Security Hub Alerts
 environment: NA
-references: null
+# references: null
 directory: security_hub_ec2_spike
 datasets:
 - name: security_hub_ec2_spike

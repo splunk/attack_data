@@ -3,8 +3,8 @@ id: 97f37a7b-12cd-4137-b77c-effd225b8d48
 date: '2022-03-29'
 description: Generation of Atomic Red Team technique T1547.011 with plutil and osquery
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1547/011/
+# references:
+# - https://attack.mitre.org/techniques/T1547/011/
 directory: atomic_red_team
 datasets:
 - name: osquery

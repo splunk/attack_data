@@ -3,8 +3,8 @@ id: 2ae6cf24-4e89-11ef-a7ff-acde48001122
 date: '2024-07-30'
 description: Generated datasets for open dns port in attack range.
 environment: attack_range
-references:
-- https://eric-chow.medium.com/the-risks-of-open-ports-b1da14a7bd48
+# references:
+# - https://eric-chow.medium.com/the-risks-of-open-ports-b1da14a7bd48
 directory: open_dns_port
 datasets:
 - name: linux_dns_openports

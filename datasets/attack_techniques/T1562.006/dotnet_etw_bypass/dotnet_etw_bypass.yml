@@ -3,9 +3,9 @@ id: fabdfeb0-407d-41ac-9bb4-21c7c66b792f
 date: '2024-12-08'
 description: This dataset contains registry set logs from Windows Sysmon logs related to setting the COMPlus_ETWEnabled value as an envinronment variable.
 environment: attack_range
-references:
-- https://gist.github.com/Cyb3rWard0g/a4a115fd3ab518a0e593525a379adee3
-- https://blog.xpnsec.com/hiding-your-dotnet-complus-etwenabled/
+# references:
+# - https://gist.github.com/Cyb3rWard0g/a4a115fd3ab518a0e593525a379adee3
+# - https://blog.xpnsec.com/hiding-your-dotnet-complus-etwenabled/
 directory: dotnet_etw_bypass
 datasets:
 - name: dotnet_etw_bypass

@@ -3,8 +3,8 @@ id: cc9b2668-efc9-11eb-926b-550bf0943fbb
 date: '2020-11-26'
 description: cisco ios logs
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1574/011/
+# references:
+# - https://attack.mitre.org/techniques/T1574/011/
 directory: cisco_ios
 datasets:
 - name: cisco_ios

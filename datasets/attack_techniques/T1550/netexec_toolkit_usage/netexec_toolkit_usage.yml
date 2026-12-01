@@ -3,10 +3,10 @@ id: 20d4ad98-e216-4a23-a731-84ebf077aecc
 date: '2024-12-19'
 description: A set of events related the usage of NetExec attacker toolkit.
 environment: attack_range
-references:
-- https://www.netexec.wiki/
-- https://www.johnvictorwolfe.com/2024/07/21/the-successor-to-crackmapexec/
-- https://attack.mitre.org/software/S0488/
+# references:
+# - https://www.netexec.wiki/
+# - https://www.johnvictorwolfe.com/2024/07/21/the-successor-to-crackmapexec/
+# - https://attack.mitre.org/software/S0488/
 directory: netexec_toolkit_usage
 mitre_technique:
 - T1550

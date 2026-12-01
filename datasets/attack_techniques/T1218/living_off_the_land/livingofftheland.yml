@@ -1,10 +1,10 @@
 author: Michael Haag
-id: kk9b2623-abd5-11eb-926b-120zf0943f11
+id: 9b514e35-62ac-4601-a691-0be5ce9cc604
 date: '2022-07-13'
 description: Risk events related to Living Off The Land Analytic Story
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1218
+# references:
+# - https://attack.mitre.org/techniques/T1218
 directory: living_off_the_land
 datasets:
 - name: lolbinrisk

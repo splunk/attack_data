@@ -3,8 +3,8 @@ id: 4bbe373a-c0b7-4ae7-8554-3708829195b9
 date: '2023-11-23'
 description: Generated datasets for proxy enable in attack range.
 environment: attackrange
-references:
-- https://malpedia.caad.fkie.fraunhofer.de/details/win.darkgate
+# references:
+# - https://malpedia.caad.fkie.fraunhofer.de/details/win.darkgate
 directory: proxy_enable
 datasets:
 - name: proxyenable

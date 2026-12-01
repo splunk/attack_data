@@ -3,8 +3,8 @@ id: 18973a95-f903-4f08-8629-3c255fb5505c
 date: '2021-11-23'
 description: The following data was using archive tools from the command line
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1560/001/
+# references:
+# - https://attack.mitre.org/techniques/T1560/001/
 directory: archive_tools
 datasets:
 - name: windows-security

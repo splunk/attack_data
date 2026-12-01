@@ -4,8 +4,8 @@ date: '2020-12-09'
 description: This dataset starts a new windows service calles Example Service after
   15min of the Attack Range was created
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1543/003/
+# references:
+# - https://attack.mitre.org/techniques/T1543/003/
 directory: first_time_windows_service
 datasets:
 - name: windows-powershell

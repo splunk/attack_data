@@ -3,8 +3,8 @@ id: 75a7e34c-73e2-4084-8c59-530cc763e941
 date: '2025-01-07'
 description: Performing the Death from Above attack moving laterally from Intune management console to an Intune managed device. 
 environment: Frothly Dev Azure Tenant
-references:
-- https://posts.specterops.io/death-from-above-lateral-movement-from-azure-to-on-prem-ad-d18cb3959d4d
+# references:
+# - https://posts.specterops.io/death-from-above-lateral-movement-from-azure-to-on-prem-ad-d18cb3959d4d
 directory: intune
 datasets:
 - name: intune

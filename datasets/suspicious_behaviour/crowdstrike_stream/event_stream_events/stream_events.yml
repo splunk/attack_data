@@ -3,8 +3,8 @@ id: ddc1277f-7cfb-47cd-80d2-a84dd4b873ac
 date: '2026-02-06'
 description: Generated datasets from a demo environment for Crowdstrike Event Stream Events.
 environment: NA
-references:
-- https://www.crowdstrike.com/en-us/resources/guides/crowdstrike-falcon-event-streams-add-on-for-splunk-guide-v3/
+# references:
+# - https://www.crowdstrike.com/en-us/resources/guides/crowdstrike-falcon-event-streams-add-on-for-splunk-guide-v3/
 directory: event_stream_events
 datasets:
 - name: stream_events

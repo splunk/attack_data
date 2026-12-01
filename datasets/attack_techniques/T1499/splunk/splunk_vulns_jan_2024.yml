@@ -1,7 +1,7 @@
 author: Rod Soto
 id: 52f51ccc-c819-435e-ad59-11f71522add0
 date: '2024-01-09'
-description:
+description: Splunk detection data for CVE-2024-22164 and CVE-2024-22165 investigation REST handler vulnerabilities.
 environment: Contentctl
 directory: splunk
 datasets:

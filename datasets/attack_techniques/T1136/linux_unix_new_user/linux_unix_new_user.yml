@@ -3,8 +3,8 @@ id: 47c96cf6-483e-11ef-8840-acde48001122
 date: '2024-07-22'
 description: Generated datasets for linux unix new user in attack range.
 environment: attack_range
-references:
-- https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/
+# references:
+# - https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/
 directory: linux_unix_new_user
 datasets:
 - name: linux_new_user

@@ -3,8 +3,8 @@ id: cc9b2661-efc9-11eb-926b-550bf0943fbb
 date: '2021-02-23'
 description: Privilege elevation abuse.
 environment: custom
-references:
-- https://attack.mitre.org/techniques/T1548/
+# references:
+# - https://attack.mitre.org/techniques/T1548/
 directory: T1548
 datasets:
 - name: logAllPowerSploitModulesWithOldNames

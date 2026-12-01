@@ -5,9 +5,9 @@ description: This search provides detection of accounts with high risk roles by 
   Compromised accounts with high risk roles can move laterally or even scalate privileges
   at different projects depending on organization schema
 environment: custom
-references:
-- https://attack.mitre.org/techniques/T1078/
-- https://www.youtube.com/watch?v=Ml09R38jpok
+# references:
+# - https://attack.mitre.org/techniques/T1078/
+# - https://www.youtube.com/watch?v=Ml09R38jpok
 directory: high_risk_role_by_project
 datasets:
 - name: high_risk_role_by_project

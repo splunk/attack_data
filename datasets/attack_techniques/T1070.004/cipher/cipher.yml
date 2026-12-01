@@ -3,8 +3,8 @@ id: 10f89048-6183-11ec-813b-acde48001122
 date: '2021-12-20'
 description: Generated datasets for cipher in attack range.
 environment: attack_range
-references:
-- https://www.sophos.com/en-us/medialibrary/PDFs/technical-papers/sophoslabs-ransomware-behavior-report.pdf
+# references:
+# - https://www.sophos.com/en-us/medialibrary/PDFs/technical-papers/sophoslabs-ransomware-behavior-report.pdf
 directory: cipher
 datasets:
 - name: security

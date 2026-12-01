@@ -3,8 +3,8 @@ id: 4b557dfa-4367-11ef-b064-acde48001122
 date: '2024-07-16'
 description: Generated datasets for medium alert in attack range.
 environment: attack_range
-references:
-- https://www.crowdstrike.com/cybersecurity-101/observability/log-streaming/
+# references:
+# - https://www.crowdstrike.com/cybersecurity-101/observability/log-streaming/
 directory: medium_alert
 datasets:
 - name: crowdstrike_medium_clean

@@ -4,9 +4,9 @@ date: '2021-04-14'
 description: Dataset which contains cloudtrail logs showcasing different behavior
   detections related to AWS IAM.
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1580
-- https://github.com/aquasecurity/cloudsploit
+# references:
+# - https://attack.mitre.org/techniques/T1580
+# - https://github.com/aquasecurity/cloudsploit
 directory: T1580
 datasets:
 - name: aws_iam_excessive_list_command_usage

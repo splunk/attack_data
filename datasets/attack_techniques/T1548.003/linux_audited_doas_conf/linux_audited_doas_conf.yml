@@ -3,8 +3,8 @@ id: 5a60f016-45d4-11f0-9bec-629be3538068
 date: '2025-06-10'
 description: Generated datasets for linux audited doas conf in attack range.
 environment: attack_range
-references:
-- https://www.makeuseof.com/how-to-install-and-use-doas/
+# references:
+# - https://www.makeuseof.com/how-to-install-and-use-doas/
 directory: linux_audited_doas_conf
 datasets:
 - name: linux_path_doas_config

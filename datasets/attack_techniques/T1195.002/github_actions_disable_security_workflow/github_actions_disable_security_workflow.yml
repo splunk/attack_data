@@ -3,8 +3,8 @@ id: b9ff1880-0f48-414b-bd12-ae616de1a9bc
 date: '2022-04-04'
 description: Manual generation of attack data by disable a workflow in GitHub actions.
 environment: manual
-references:
-- https://attack.mitre.org/techniques/T1195/002
+# references:
+# - https://attack.mitre.org/techniques/T1195/002
 directory: github_actions_disable_security_workflow
 datasets:
 - name: github_actions_disable_security_workflow

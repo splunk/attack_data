@@ -3,8 +3,8 @@ id: cc9b25f4-afb7-11eb-9f6b-550bf0943fbb
 date: '2022-05-26'
 description: Manual generation of attack data using Splunk 
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1055
+# references:
+# - https://attack.mitre.org/techniques/T1055
 directory: splunk_ds
 datasets:
 - name: splunkd

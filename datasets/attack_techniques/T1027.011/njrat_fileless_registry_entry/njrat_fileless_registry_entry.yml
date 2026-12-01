@@ -3,8 +3,8 @@ id: 6ebee041-0a15-4b25-972a-02e53b9ab4fd
 date: '2023-09-14'
 description: Generated datasets for njrat fileless registry entry in attack range.
 environment: attackrange
-references:
-- https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat
+# references:
+# - https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat
 directory: njrat_fileless_registry_entry
 datasets:
 - name: njrat_registry

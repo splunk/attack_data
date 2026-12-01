@@ -3,8 +3,8 @@ id: cc9b264f-efc9-11eb-926b-550bf0943fbb
 date: '2023-04-10'
 description: Dataset which contains cloudtrail logs for creating a datasync job, batch job creation and bucket replication for AWS exfiltration
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1119
+# references:
+# - https://attack.mitre.org/techniques/T1119
 directory: aws_exfil_datasync
 datasets:
 - name: cloudtrail

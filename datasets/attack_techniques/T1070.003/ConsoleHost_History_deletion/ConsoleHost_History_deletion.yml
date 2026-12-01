@@ -3,8 +3,8 @@ id: 469bf8a8-0337-11f0-bf1c-629be3538069
 date: '2025-03-17'
 description: Generated datasets for ConsoleHost History deletion in attack range.
 environment: attack_range
-references:
-- https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a
+# references:
+# - https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a
 directory: ConsoleHost_History_deletion
 datasets:
 - name: delete_pwh_history_file

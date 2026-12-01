@@ -4,9 +4,9 @@ date: '2021-04-01'
 description: Unusual number of taskhost and taskhostex processes created concurrently
   while using meterpreter
 environment: custom
-references:
-- https://www.offensive-security.com/metasploit-unleashed/about-meterpreter/
-- https://attack.mitre.org/techniques/T1059/
+# references:
+# - https://www.offensive-security.com/metasploit-unleashed/about-meterpreter/
+# - https://attack.mitre.org/techniques/T1059/
 directory: taskhost_processes
 datasets:
 - name: logExcessiveTaskHost

@@ -3,8 +3,8 @@ id: 535807e8-6183-11ec-a560-acde48001122
 date: '2021-12-20'
 description: Generated datasets for attrib hidden in attack range.
 environment: attack_range
-references:
-- https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/attrib
+# references:
+# - https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/attrib
 directory: attrib_hidden
 datasets:
 - name: security

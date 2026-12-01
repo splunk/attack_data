@@ -5,9 +5,9 @@ description: This search provides detection of high risk permissions by resource
   accounts. These are permissions that can allow attackers with compromised accounts
   to move laterally and escalate privileges
 environment: custom
-references:
-- https://attack.mitre.org/techniques/T1078/
-- https://www.youtube.com/watch?v=Ml09R38jpok
+# references:
+# - https://attack.mitre.org/techniques/T1078/
+# - https://www.youtube.com/watch?v=Ml09R38jpok
 directory: high_risk_permission_by_resource
 datasets:
 - name: high_risk_permission_by_resource

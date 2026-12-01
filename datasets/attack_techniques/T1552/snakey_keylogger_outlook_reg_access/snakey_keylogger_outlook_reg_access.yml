@@ -3,8 +3,8 @@ id: 854a68e4-cbf4-11ee-abb1-acde48001122
 date: '2024-02-15'
 description: Generated datasets for snakey keylogger outlook reg access in attack range.
 environment: attack_range
-references:
-- https://malpedia.caad.fkie.fraunhofer.de/details/win.404keylogger
+# references:
+# - https://malpedia.caad.fkie.fraunhofer.de/details/win.404keylogger
 directory: snakey_keylogger_outlook_reg_access
 datasets:
 - name: snakekeylogger_4663

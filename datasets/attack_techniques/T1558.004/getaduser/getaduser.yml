@@ -3,9 +3,9 @@ id: 4370b1df-d017-42fb-bbae-f96217d33ece
 date: '2022-02-22'
 description: Manually enumerating domain accounts with Kerberos Pre-Authentication disabled using Get-ADUser.
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1558/004
-- https://stealthbits.com/blog/cracking-active-directory-passwords-with-as-rep-roasting/
+# references:
+# - https://attack.mitre.org/techniques/T1558/004
+# - https://stealthbits.com/blog/cracking-active-directory-passwords-with-as-rep-roasting/
 directory: getaduser
 datasets:
 - name: windows-powershell

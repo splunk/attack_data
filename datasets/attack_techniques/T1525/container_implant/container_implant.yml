@@ -9,9 +9,9 @@ description: Use the searches in this story to monitor your Kubernetes registry 
   Amazon Elastic Container Registry, Google Container Registry and Azure Container
   Registry.
 environment: custom
-references:
-- https://attack.mitre.org/techniques/T1525/
-- https://www.splunk.com/en_us/blog/security/use-cloud-infrastructure-data-model-to-detect-container-implantation-mitre-t1525.html
+# references:
+# - https://attack.mitre.org/techniques/T1525/
+# - https://www.splunk.com/en_us/blog/security/use-cloud-infrastructure-data-model-to-detect-container-implantation-mitre-t1525.html
 directory: container_implant
 datasets:
 - name: container_implant_1

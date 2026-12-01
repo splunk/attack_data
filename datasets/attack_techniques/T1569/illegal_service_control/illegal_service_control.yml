@@ -3,8 +3,8 @@ id: cc9b2663-efc9-11eb-926b-550bf0943fbb
 date: '2021-02-23'
 description: Illegal service or process control.
 environment: custom
-references:
-- https://attack.mitre.org/techniques/T1569/
+# references:
+# - https://attack.mitre.org/techniques/T1569/
 directory: illegal_service_control
 datasets:
 - name: logAllMimikatzModules

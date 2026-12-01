@@ -6,9 +6,9 @@ description: This search provides detection of role creation by IAM users. Role 
   than the available in AWS and it can be used for lateral movement and escalation
   of privileges.
 environment: custom
-references:
-- https://attack.mitre.org/techniques/T1078/
-- https://www.splunk.com/en_us/blog/security/using-splunk-to-detect-abuse-of-aws-permanent-and-temporary-credentials.html
+# references:
+# - https://attack.mitre.org/techniques/T1078/
+# - https://www.splunk.com/en_us/blog/security/using-splunk-to-detect-abuse-of-aws-permanent-and-temporary-credentials.html
 directory: create_IAM_role
 datasets:
 - name: create_IAM_role

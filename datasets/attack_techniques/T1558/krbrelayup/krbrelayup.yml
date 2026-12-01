@@ -1,10 +1,10 @@
 author: Michael Haag
-id: d1e7e6cf-5ff1-41af-9453-eaca4cb91c9p
+id: fcc66c06-a5ce-40a5-99ab-9c22382bb929
 date: '2022-04-28'
 description: Manual simulation of krbrelayup.
 environment: attack_range
-references:
-- https://github.com/Dec0ne/KrbRelayUp
+# references:
+# - https://github.com/Dec0ne/KrbRelayUp
 directory: krbrelayup
 datasets:
 - name: krbrelayup

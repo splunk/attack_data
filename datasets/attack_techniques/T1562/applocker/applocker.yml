@@ -3,8 +3,8 @@ id: ac9b2624-efc9-11cb-926b-550bf0943fbb
 date: '2024-03-20'
 description: 'The following is data related to Windows AppLocker Testing.'
 environment: attack_range
-references:
-- https://attack.mitre.org/techniques/T1562
+# references:
+# - https://attack.mitre.org/techniques/T1562
 directory: applocker
 datasets:
 - name: applocker

@@ -3,8 +3,8 @@ id: 844d92ee-bc81-11ef-82f7-acde48001122
 date: '2024-12-17'
 description: Generated datasets for powershell log process tree in attack range.
 environment: attack_range
-references:
-- https://devblogs.microsoft.com/scripting/automating-quser-through-powershell/
+# references:
+# - https://devblogs.microsoft.com/scripting/automating-quser-through-powershell/
 directory: powershell_log_process_tree
 datasets:
 - name: powershell_logoff

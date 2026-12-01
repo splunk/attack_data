@@ -3,8 +3,8 @@ id: da081f1e-5648-11ef-b567-acd318091a22
 date: '2024-12-16'
 description: Generated datasets for splunk in attack range.
 environment: attack_range
-references:
-- https://advisory.splunk.com/advisories/SVD-2024-1007
+# references:
+# - https://advisory.splunk.com/advisories/SVD-2024-1007
 directory: splunk_kvstore_csrf
 datasets:
 - name: splunk_kvstore_csrf

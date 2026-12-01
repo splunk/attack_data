@@ -3,8 +3,8 @@ id: 898ea7e8-24bf-11ef-984e-acde48001122
 date: '2024-06-07'
 description: Generated datasets for unsigned dll loaded same process path in attack range.
 environment: attack_range
-references:
-- https://www.splunk.com/en_us/blog/security/enter-the-gates-an-analysis-of-the-darkgate-autoit-loader.html
+# references:
+# - https://www.splunk.com/en_us/blog/security/enter-the-gates-an-analysis-of-the-darkgate-autoit-loader.html
 directory: unsigned_dll_loaded_same_process_path
 datasets:
 - name: unsigned_dll_process_path
