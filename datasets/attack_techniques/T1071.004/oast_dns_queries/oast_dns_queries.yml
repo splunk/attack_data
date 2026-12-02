@@ -1,0 +1,25 @@
+author: Ialle Teixeira, Swarmy
+id: b6a49246-10b2-4d6f-b0f2-fa7e4682cd45
+date: '2026-12-02'
+description: >-
+  Synthetic dataset containing 18 Sysmon EventID 22 (DNS query) events from one
+  Windows web server. The events were written by hand in the Sysmon XML event
+  format and were not captured from a live host; host names, process GUIDs, and
+  addresses are fictitious. Fourteen queries are for hostnames of public
+  out-of-band application security testing services (Interactsh, Burp
+  Collaborator, DNSLog.cn, CEYE, RequestRepo, Webhook.site, and Pipedream
+  RequestBin), issued by java.exe, w3wp.exe, nslookup.exe, and curl.exe, as
+  seen when JNDI injection, server-side request forgery, and command injection
+  payloads execute. Four queries are for ordinary Microsoft and certificate
+  authority hostnames. The dataset supports testing detections for DNS
+  lookups of out-of-band testing domains.
+environment: custom
+directory: oast_dns_queries
+mitre_technique:
+  - T1071.004
+  - T1190
+datasets:
+  - name: windows-sysmon
+    path: /datasets/attack_techniques/T1071.004/oast_dns_queries/windows-sysmon.log
+    sourcetype: XmlWinEventLog
+    source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

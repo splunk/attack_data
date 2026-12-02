@@ -1,0 +1,22 @@
+author: Ialle Teixeira, Swarmy
+id: a138cd1d-0c91-4406-ac8d-c13365344f94
+date: '2026-12-02'
+description: >-
+  Synthetic dataset containing 29 AWS CloudTrail events for the Amazon Cognito
+  user pool SignUp API. The events were written by hand in the CloudTrail
+  record format and were not captured from a live AWS account; account IDs,
+  app client IDs, and addresses are fictitious. One source address sends 26
+  SignUp requests to the same user pool app client in about four minutes, of
+  which 3 fail with InvalidPasswordException, UsernameExistsException, and
+  InvalidParameterException. Three other addresses send one SignUp request
+  each in the same window and stay below the detection threshold. The dataset
+  supports testing detections for bulk account registration in Amazon Cognito.
+environment: custom
+directory: aws_cognito_signup_burst
+mitre_technique:
+  - T1136.003
+datasets:
+  - name: aws_cognito_signup_burst-json
+    path: /datasets/attack_techniques/T1136.003/aws_cognito_signup_burst/aws_cognito_signup_burst.json
+    sourcetype: aws:cloudtrail
+    source: aws_cloudtrail
