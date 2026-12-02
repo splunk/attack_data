@@ -1,0 +1,23 @@
+author: Ialle Teixeira, Swarmy
+id: 16ecdfc3-2adf-4d92-980e-55d883ced163
+date: '2026-12-02'
+description: >-
+  Synthetic dataset containing 71 NGINX access log events in the key-value
+  format of the Splunk Add-on for NGINX. The events were written by hand and
+  were not captured from a live server; host names, identifiers, and
+  addresses are fictitious. Twenty-eight source addresses send 55 requests in
+  total to one token endpoint within six minutes, one to three requests each,
+  all answered with status 401. One other address sends 12 failed requests to
+  a different login path, and four requests from three addresses succeed. The
+  dataset supports testing detections for password spraying and credential
+  stuffing distributed over many source addresses.
+environment: custom
+directory: web_distributed_failed_requests
+mitre_technique:
+  - T1110.003
+  - T1110.004
+datasets:
+  - name: nginx_distributed_failed_requests
+    path: /datasets/attack_techniques/T1110.003/web_distributed_failed_requests/nginx_distributed_failed_requests.log
+    sourcetype: nginx:plus:kv
+    source: nginx:plus:kv
