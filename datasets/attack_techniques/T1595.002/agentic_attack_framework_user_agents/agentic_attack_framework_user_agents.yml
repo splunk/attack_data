@@ -1,0 +1,24 @@
+author: Ialle Teixeira, Swarmy
+id: b2fbb223-f1b8-48ed-923f-4bf6e225a00c
+date: '2026-12-02'
+description: >-
+  Synthetic dataset containing 19 NGINX access log events in the key-value
+  format of the Splunk Add-on for NGINX. The events were written by hand and
+  were not captured from a live web server; host names and addresses are
+  fictitious. Fourteen requests come from one source address and carry default
+  user agents of AI-driven attack frameworks (ARTEX, HexStrike AI,
+  CyberStrikeAI, Strix, RedAmon, BugTraceAI, NeuroSploit, Decepticon, and
+  Blitz Strike), as documented in the frameworks' source code and in public
+  reporting. Five requests from other addresses carry browser, curl, and
+  python-requests user agents. The dataset supports testing detections for
+  agentic attack framework user agents in web traffic.
+environment: custom
+directory: agentic_attack_framework_user_agents
+mitre_technique:
+  - T1595.002
+  - T1190
+datasets:
+  - name: nginx_agentic_attack_frameworks
+    path: /datasets/attack_techniques/T1595.002/agentic_attack_framework_user_agents/nginx_agentic_attack_frameworks.log
+    sourcetype: nginx:plus:kv
+    source: nginx:plus:kv
