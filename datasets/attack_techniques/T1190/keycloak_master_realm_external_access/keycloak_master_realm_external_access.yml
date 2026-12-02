@@ -1,0 +1,24 @@
+author: Ialle Teixeira, Swarmy
+id: 31d255a7-9a71-4087-9c95-c3ce364e74c5
+date: '2026-12-02'
+description: >-
+  Synthetic dataset containing 16 NGINX access log events, in the key-value
+  format of the Splunk Add-on for NGINX, from a reverse proxy in front of a
+  Keycloak server. The events were written by hand and were not captured from
+  a live server; host names, identifiers, and addresses are fictitious. One
+  public source address sends 11 requests to the master realm, the admin
+  console, and the Admin REST API, including six failed requests to the
+  master realm token endpoint. Two requests to the same paths come from a
+  private address, and three requests from other public addresses use an
+  ordinary realm. The dataset supports testing detections for external access
+  to the Keycloak administrative surface.
+environment: custom
+directory: keycloak_master_realm_external_access
+mitre_technique:
+  - T1190
+  - T1110
+datasets:
+  - name: nginx_keycloak_external_access
+    path: /datasets/attack_techniques/T1190/keycloak_master_realm_external_access/nginx_keycloak_external_access.log
+    sourcetype: nginx:plus:kv
+    source: nginx:plus:kv

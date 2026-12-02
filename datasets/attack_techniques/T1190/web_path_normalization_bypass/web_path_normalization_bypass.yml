@@ -1,0 +1,23 @@
+author: Ialle Teixeira, Swarmy
+id: 22c861b1-8c56-4a23-bc5e-3430995ecc94
+date: '2026-12-02'
+description: >-
+  Synthetic dataset containing 15 NGINX access log events in the key-value
+  format of the Splunk Add-on for NGINX. The events were written by hand and
+  were not captured from a live server; host names, identifiers, and
+  addresses are fictitious. One source address sends 10 requests whose path
+  uses normalization bypass sequences, such as a path parameter next to a
+  traversal, encoded and double-encoded traversals, and an overlong encoding
+  of the slash; two of them receive status 200. Five requests from other
+  addresses are ordinary, including a jsessionid path parameter and a file
+  name with two dots. The dataset supports testing detections for path
+  normalization bypass attempts against a reverse proxy or WAF.
+environment: custom
+directory: web_path_normalization_bypass
+mitre_technique:
+  - T1190
+datasets:
+  - name: nginx_path_normalization_bypass
+    path: /datasets/attack_techniques/T1190/web_path_normalization_bypass/nginx_path_normalization_bypass.log
+    sourcetype: nginx:plus:kv
+    source: nginx:plus:kv
