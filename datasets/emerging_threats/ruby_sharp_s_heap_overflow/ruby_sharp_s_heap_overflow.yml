@@ -22,5 +22,5 @@ datasets:
   source: not_applicable
 - name: audit_shell_exec
   path: /datasets/emerging_threats/ruby_sharp_s_heap_overflow/audit.log
-  sourcetype: linux:audit
+  sourcetype: auditd
   source: /var/log/audit/audit.log

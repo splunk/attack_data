@@ -12,4 +12,4 @@ datasets:
 - name: azuread
   path: /datasets/attack_techniques/T1110.001/azure_ad_high_number_of_failed_authentications_for_user/azuread.log
   sourcetype: azure:monitor:aad
-  source: azure
+  source: Azure AD

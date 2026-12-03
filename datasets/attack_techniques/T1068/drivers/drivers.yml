@@ -7,6 +7,10 @@ directory: drivers
 mitre_technique:
 - T1068
 datasets:
+- name: driver_inventory
+  path: /datasets/attack_techniques/T1068/drivers/driver_inventory.log
+  sourcetype: PwSh:DriverInventory
+  source: PwSh:DriverInventory
 - name: sc_kernel
   path: /datasets/attack_techniques/T1068/drivers/sc_kernel.log
   sourcetype: XmlWinEventLog

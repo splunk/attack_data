@@ -1,0 +1,13 @@
+author: Stanislav Miskovic
+id: cc9b2612-efc9-11eb-926b-550bf0943fbb
+date: '2021-02-23'
+description: Log deletion with likely malicious intent or tools.
+environment: custom
+# references:
+# - https://attack.mitre.org/techniques/T1070/
+directory: illegal_log_deletion
+datasets:
+- name: logAllMimikatzModules
+  path: /datasets/attack_techniques/T1070/illegal_log_deletion/logAllMimikatzModules.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable

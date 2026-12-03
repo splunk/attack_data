@@ -1,0 +1,13 @@
+author: Michael Haag
+id: fcc66c06-a5ce-40a5-99ab-9c22382bb929
+date: '2022-04-28'
+description: Manual simulation of krbrelayup.
+environment: attack_range
+# references:
+# - https://github.com/Dec0ne/KrbRelayUp
+directory: krbrelayup
+datasets:
+- name: krbrelayup
+  path: /datasets/attack_techniques/T1558/krbrelayup/krbrelayup.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable

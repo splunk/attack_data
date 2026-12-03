@@ -1,0 +1,11 @@
+author: Splunk
+id: b976efb5-e81f-4799-87af-7dd0c79d9157
+date: '2022-03-30'
+description: Generated dataset
+environment: custom
+directory: pwsh
+datasets:
+- name: windows-powershell-xml
+  path: /datasets/honeypots/pwsh/windows-powershell-xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational

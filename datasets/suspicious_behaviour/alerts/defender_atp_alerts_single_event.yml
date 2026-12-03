@@ -1,0 +1,11 @@
+author: Splunk
+id: a0fe9d80-448b-47f0-8fae-14f1c9923670
+date: '2024-11-18'
+description: Generated dataset
+environment: custom
+directory: alerts
+datasets:
+- name: defender_atp_alerts_single_event
+  path: /datasets/suspicious_behaviour/alerts/defender_atp_alerts_single_event.log
+  sourcetype: ms:defender:atp:alerts
+  source: ms_defender_atp_alerts

@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: kubernetes_kube_hunter-json
   path: /datasets/attack_techniques/T1526/kubernetes_kube_hunter/kubernetes_kube_hunter.json
-  sourcetype: __json
+  sourcetype: kube:objects:events
   source: kubernetes

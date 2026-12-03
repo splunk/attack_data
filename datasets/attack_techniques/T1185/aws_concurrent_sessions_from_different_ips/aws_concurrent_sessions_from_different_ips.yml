@@ -9,7 +9,11 @@ directory: aws_concurrent_sessions_from_different_ips
 mitre_technique:
 - T1185
 datasets:
+- name: cloudtrail
+  path: /datasets/attack_techniques/T1185/aws_concurrent_sessions_from_different_ips/cloudtrail.json
+  sourcetype: aws:cloudtrail
+  source: aws_cloudtrail
 - name: asl_ocsf_cloudtrail-json
   path: /datasets/attack_techniques/T1185/aws_concurrent_sessions_from_different_ips/asl_ocsf_cloudtrail.json
-  sourcetype: aws:cloudtrail:lake
+  sourcetype: aws:asl
   source: aws_asl

@@ -8,7 +8,19 @@ directory: spring4shell
 mitre_technique:
 - T1190
 datasets:
+- name: java_write_jsp-linux-sysmon
+  path: /datasets/attack_techniques/T1190/spring4shell/java_write_jsp-linux-sysmon.log
+  sourcetype: sysmon:linux
+  source: Syslog:Linux-Sysmon/Operational
+- name: http_request_body_streams
+  path: /datasets/attack_techniques/T1190/spring4shell/http_request_body_streams.log
+  sourcetype: stream:http
+  source: stream:http
+- name: all_functionrouter_http_streams
+  path: /datasets/attack_techniques/T1190/spring4shell/all_functionrouter_http_streams.log
+  sourcetype: stream:http
+  source: stream:http
 - name: spring4shell_nginx
   path: /datasets/attack_techniques/T1190/spring4shell/spring4shell_nginx.log
-  sourcetype: nginx:plus:access
-  source: nginx
+  sourcetype: nginx:plus:kv
+  source: /var/log/nginx/access.log

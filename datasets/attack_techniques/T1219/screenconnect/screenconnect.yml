@@ -8,6 +8,14 @@ directory: screenconnect
 mitre_technique:
 - T1219
 datasets:
+- name: screenconnect_palo_traffic
+  path: /datasets/attack_techniques/T1219/screenconnect/screenconnect_palo_traffic.log
+  sourcetype: pan:traffic
+  source: not_applicable
+- name: screenconnect_palo
+  path: /datasets/attack_techniques/T1219/screenconnect/screenconnect_palo.log
+  sourcetype: pan:threat
+  source: not_applicable
 - name: screenconnect_sysmon
   path: /datasets/attack_techniques/T1219/screenconnect/screenconnect_sysmon.log
   sourcetype: XmlWinEventLog

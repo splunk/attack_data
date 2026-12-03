@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: 98d1bf40-ae32-11ef-a6ba-acde48001122
+date: '2024-11-29'
+description: Generated datasets for vaultcli creds in attack range.
+environment: attack_range
+# references:
+# - https://cert.gov.ua/article/6281018
+directory: vaultcli_creds
+datasets:
+- name: vaultcli
+  path: /datasets/attack_techniques/T1555.004/vaultcli_creds/vaultcli.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

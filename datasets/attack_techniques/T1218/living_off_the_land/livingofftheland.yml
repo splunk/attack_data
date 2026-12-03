@@ -1,0 +1,17 @@
+author: Michael Haag
+id: 9b514e35-62ac-4601-a691-0be5ce9cc604
+date: '2022-07-13'
+description: Risk events related to Living Off The Land Analytic Story
+environment: attack_range
+# references:
+# - https://attack.mitre.org/techniques/T1218
+directory: living_off_the_land
+datasets:
+- name: lolbinrisk
+  path: /datasets/attack_techniques/T1218/living_off_the_land/lolbinrisk.log
+  sourcetype: stash
+  source: lotl
+- name: adlm_risk
+  path: /datasets/attack_techniques/T1218/living_off_the_land/adlm_risk.log
+  sourcetype: stash
+  source: adlm

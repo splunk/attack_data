@@ -10,8 +10,8 @@ datasets:
 - name: appx
   path: /datasets/attack_techniques/T1204.002/appx/windows_appxdeploymentserver.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:Microsoft-Windows-AppXDeployment-Server
+  source: XmlWinEventLog:Microsoft-Windows-AppXDeploymentServer/Operational
 - name: appx
   path: /datasets/attack_techniques/T1204.002/appx/windows-appxpackaging.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:Microsoft-Windows-AppxPackagingOM
+  source: XmlWinEventLog:Microsoft-Windows-AppxPackaging/Operational

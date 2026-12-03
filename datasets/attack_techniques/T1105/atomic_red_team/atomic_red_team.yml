@@ -8,6 +8,14 @@ directory: atomic_red_team
 mitre_technique:
 - T1105
 datasets:
+- name: winrar
+  path: /datasets/attack_techniques/T1105/atomic_red_team/winrar.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: curl-linux-sysmon
+  path: /datasets/attack_techniques/T1105/atomic_red_team/curl-linux-sysmon.log
+  sourcetype: sysmon:linux
+  source: Syslog:Linux-Sysmon/Operational
 - name: T1105_explorer-windows-security
   path: /datasets/attack_techniques/T1105/atomic_red_team/T1105_explorer-windows-security.log
   sourcetype: XmlWinEventLog

@@ -7,6 +7,14 @@ directory: printnightmare
 mitre_technique:
 - T1547.012
 datasets:
+- name: windows-printservice_operational
+  path: /datasets/attack_techniques/T1547.012/printnightmare/windows-printservice_operational.log
+  sourcetype: WinEventLog
+  source: WinEventLog:Microsoft-Windows-PrintService/Operational
+- name: windows-printservice_admin
+  path: /datasets/attack_techniques/T1547.012/printnightmare/windows-printservice_admin.log
+  sourcetype: WinEventLog
+  source: WinEventLog:Microsoft-Windows-PrintService/Admin
 - name: mimikatz-windows-sysmon
   path: /datasets/attack_techniques/T1547.012/printnightmare/mimikatz-windows-sysmon.log
   sourcetype: XmlWinEventLog

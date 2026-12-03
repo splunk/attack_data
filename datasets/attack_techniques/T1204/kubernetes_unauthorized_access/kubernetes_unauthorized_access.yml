@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: kubernetes_unauthorized_access-json
   path: /datasets/attack_techniques/T1204/kubernetes_unauthorized_access/kubernetes_unauthorized_access.json
-  sourcetype: linux_secure
-  source: linux_secure
+  sourcetype: _json
+  source: kubernetes

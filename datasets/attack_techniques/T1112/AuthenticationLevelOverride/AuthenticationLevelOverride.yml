@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: auth_sys
   path: /datasets/attack_techniques/T1112/AuthenticationLevelOverride/auth_sys.log
-  sourcetype: linux_secure
-  source: linux_secure
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

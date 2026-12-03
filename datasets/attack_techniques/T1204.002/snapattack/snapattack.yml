@@ -10,7 +10,7 @@ mitre_technique:
 datasets:
 -   name: snapattack
     sourcetype: XmlWinEventLog
-    source: XmlWinEventLog:Security
+    source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
     path: /datasets/attack_techniques/T1204.002/snapattack/snapattack.log
 -   name: snapattack_linux
     sourcetype: sysmon:linux

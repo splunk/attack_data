@@ -12,7 +12,7 @@ datasets:
 - name: chrome-no_sandbox
   path: /datasets/attack_techniques/T1497/chrom_no_sandbox/chrome-no_sandbox.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:Security
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: cisco_evm
   path: /datasets/attack_techniques/T1497/chrom_no_sandbox/cisco_evm.log
   sourcetype: cisco:evm:process_activity

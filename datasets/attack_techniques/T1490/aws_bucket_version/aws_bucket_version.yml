@@ -7,7 +7,11 @@ directory: aws_bucket_version
 mitre_technique:
 - T1490
 datasets:
+- name: cloudtrail
+  path: /datasets/attack_techniques/T1490/aws_bucket_version/cloudtrail.json
+  sourcetype: aws:cloudtrail
+  source: aws_cloudtrail
 - name: asl_ocsf_cloudtrail-json
   path: /datasets/attack_techniques/T1490/aws_bucket_version/asl_ocsf_cloudtrail.json
-  sourcetype: aws:cloudtrail:lake
+  sourcetype: aws:asl
   source: aws_asl

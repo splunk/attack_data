@@ -10,4 +10,4 @@ datasets:
 - name: vmw-syslog
   path: /datasets/attack_techniques/T1601.001/esxi_download_errors/esxi_download_errors.log
   sourcetype: vmw-syslog
-  source: vmw-syslog
+  source: vmware:esxlog

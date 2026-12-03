@@ -1,0 +1,12 @@
+author: Bhavin Patel
+id: cc9b2675-efc9-11eb-926b-550bf0943fbb
+date: '2021-01-26'
+description: This dataset is from a test instance with Security Hub Alerts
+environment: NA
+# references: null
+directory: security_hub_ec2_spike
+datasets:
+- name: security_hub_ec2_spike
+  path: /datasets/suspicious_behaviour/security_hub_ec2_spike/security_hub_ec2_spike.json
+  sourcetype: aws:securityhub:finding
+  source: aws_securityhub_finding

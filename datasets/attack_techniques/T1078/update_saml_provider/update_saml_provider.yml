@@ -7,7 +7,11 @@ directory: update_saml_provider
 mitre_technique:
 - T1078
 datasets:
+- name: update_saml_provider
+  path: /datasets/attack_techniques/T1078/update_saml_provider/update_saml_provider.json
+  sourcetype: aws:cloudtrail
+  source: aws_cloudtrail
 - name: asl_ocsf_cloudtrail-json
   path: /datasets/attack_techniques/T1078/update_saml_provider/asl_ocsf_cloudtrail.json
-  sourcetype: aws:cloudtrail:lake
+  sourcetype: aws:asl
   source: aws_asl

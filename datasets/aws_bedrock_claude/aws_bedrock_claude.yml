@@ -8,6 +8,14 @@ mitre_technique:
 - T1055
 - T1599
 datasets:
+- name: aws_bedrock_claude_high_risk_filesystem_and_exec_tool_invocation
+  path: /datasets/aws_bedrock_claude/aws_bedrock_claude_high_risk_filesystem_and_exec_tool_invocation.ndjson
+  sourcetype: json_no_timestamp
+  source: http:bulkawsbedrock
+- name: aws_bedrock_claude_excessive_use_of_tokens
+  path: /datasets/aws_bedrock_claude/aws_bedrock_claude_excessive_use_of_tokens.ndjson
+  sourcetype: json_no_timestamp
+  source: http:bulkawsbedrock
 - name: aws_bedrock_claude_cross_region_possible_inference_abuse
   path: /datasets/aws_bedrock_claude/aws_bedrock_claude_cross_region_possible_inference_abuse.ndjson
   sourcetype: json_no_timestamp

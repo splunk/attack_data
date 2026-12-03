@@ -10,4 +10,4 @@ datasets:
 - name: vmw-syslog
   path: /datasets/attack_techniques/T1098/esxi_account_modification/esxi_account_modified.log
   sourcetype: vmw-syslog
-  source: vmw-syslog
+  source: vmware:esxlog

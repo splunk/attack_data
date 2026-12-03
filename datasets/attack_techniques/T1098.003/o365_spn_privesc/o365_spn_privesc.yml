@@ -10,4 +10,4 @@ datasets:
 - name: o365_spn_privesc
   path: /datasets/attack_techniques/T1098.003/o365_spn_privesc/o365_spn_privesc.log
   sourcetype: o365:management:activity
-  source: o365
+  source: Office 365

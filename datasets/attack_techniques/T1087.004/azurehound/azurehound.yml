@@ -10,4 +10,4 @@ datasets:
 - name: azurehound
   path: /datasets/attack_techniques/T1087.004/azurehound/azurehound.log
   sourcetype: azure:monitor:aad
-  source: azure
+  source: Azure AD
