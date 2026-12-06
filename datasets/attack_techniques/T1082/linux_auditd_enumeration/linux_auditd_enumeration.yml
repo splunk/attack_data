@@ -1,0 +1,13 @@
+author: vahid malekmohammadi
+id: 2e87c48f-4aee-4478-98c8-318dff4dc847
+date: '2026-10-31'
+description: Linux auditd EXECVE records captured while the LinEnum enumeration script ran on a lab host. Contains 95 execve events in a few seconds, including the discovery utilities id, crontab, sudo, find, whoami, w, uname, lastlog, hostname and env. Supports the Linux Auditd Enumeration Script Activity detection.
+environment: attack_range
+directory: linux_auditd_enumeration
+mitre_technique:
+- T1082
+datasets:
+- name: linux_auditd_enumeration
+  path: /datasets/attack_techniques/T1082/linux_auditd_enumeration/linux_auditd_enumeration.log
+  sourcetype: auditd
+  source: auditd
