@@ -1,0 +1,13 @@
+author: vahid malekmohammadi
+id: 8bd726f5-d938-4033-acb0-cfbd3b62b481
+date: '2026-11-02'
+description: Linux auditd SYSCALL, PATH and PROCTITLE records captured while an audit rules file under /etc/audit/rules.d/ was modified on a lab host, once with sed -i (rename, PATH nametype CREATE) and once with tee -a (openat, PATH nametype NORMAL). Supports the Linux Auditd Audit Configuration File Modification detection.
+environment: attack_range
+directory: linux_auditd_audit_config_modification
+mitre_technique:
+- T1562.001
+datasets:
+- name: linux_auditd_audit_config_modification
+  path: /datasets/attack_techniques/T1562.001/linux_auditd_audit_config_modification/linux_auditd_audit_config_modification.log
+  sourcetype: auditd
+  source: auditd
