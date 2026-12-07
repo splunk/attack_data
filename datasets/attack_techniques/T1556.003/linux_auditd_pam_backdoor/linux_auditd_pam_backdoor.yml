@@ -1,0 +1,13 @@
+author: vahid malekmohammadi
+id: 223042a0-e15c-4224-a27e-79d91d915264
+date: '2026-10-31'
+description: Linux auditd SYSCALL, PATH and PROCTITLE records captured while a PAM backdoor line (auth sufficient pam_permit.so) was added to /etc/pam.d/common-auth on a lab host, once with sed -i (rename, PATH nametype CREATE) and once with tee -a (openat, PATH nametype NORMAL). Supports the Linux Auditd PAM Configuration File Modification detection.
+environment: attack_range
+directory: linux_auditd_pam_backdoor
+mitre_technique:
+- T1556.003
+datasets:
+- name: linux_auditd_pam_backdoor
+  path: /datasets/attack_techniques/T1556.003/linux_auditd_pam_backdoor/linux_auditd_pam_backdoor.log
+  sourcetype: auditd
+  source: auditd
