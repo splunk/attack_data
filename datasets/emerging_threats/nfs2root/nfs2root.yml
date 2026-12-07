@@ -1,0 +1,14 @@
+author: Raven Tait, Splunk
+id: 6225e234-3098-4ed1-b09f-c2bb5a0074ac
+date: '2026-12-07'
+description: Generated datasets for NFS2ROOT.
+environment: attack_range
+directory: nfs2root
+mitre_technique:
+    - T1068
+    - T1190
+datasets:
+    - name: kernel_logs
+      path: /datasets/emerging_threats/nfs2root/kern.log
+      sourcetype: linux_messages_syslog
+      source: /var/log/kern.log
