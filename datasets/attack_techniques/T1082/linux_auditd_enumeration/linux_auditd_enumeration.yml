@@ -1,7 +1,7 @@
 author: vahid malekmohammadi
 id: 2e87c48f-4aee-4478-98c8-318dff4dc847
 date: '2026-10-31'
-description: Linux auditd EXECVE records captured while the LinEnum enumeration script ran on a lab host. Contains 95 execve events in a few seconds, including the discovery utilities id, crontab, sudo, find, whoami, w, uname, lastlog, hostname and env. Supports the Linux Auditd Enumeration Script Activity detection.
+description: Linux auditd EXECVE records captured while LinEnum ran on a lab host. Contains 95 executions in a few seconds, including 69 executions of ten distinct discovery utilities used by the Linux Auditd Rapid Host Enumeration detection. These records show a host-level burst; they do not contain the parent or session fields needed to attribute every execution to the same script.
 environment: attack_range
 directory: linux_auditd_enumeration
 mitre_technique:
