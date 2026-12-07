@@ -1,7 +1,7 @@
 author: vahid malekmohammadi
 id: ae94b9e3-1094-4748-b517-166c624414d8
 date: '2026-11-02'
-description: Linux auditd SYSCALL and PROCTITLE records for the memfd_create syscall, captured on a lab host from a python3 loader and a binary running from /tmp. Supports the Linux Auditd Memfd Create Fileless Execution detection.
+description: Linux auditd SYSCALL and PROCTITLE records for successful memfd_create calls by a Python loader and a binary running from /tmp. These records establish anonymous memory-backed file creation; they do not establish that a payload was written or executed. Supports the Linux Auditd Suspicious Memfd Creation detection.
 environment: attack_range
 directory: linux_auditd_memfd_create
 mitre_technique:
