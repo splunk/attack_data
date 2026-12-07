@@ -1,0 +1,13 @@
+author: vahid malekmohammadi
+id: 56634cfa-40a9-436e-846d-fac5c9cb3ec5
+date: '2026-11-02'
+description: Linux auditd CONFIG_CHANGE records captured while the audit ruleset was flushed at runtime on a lab host. Contains eight op=remove_rule events and no op=add_rule events. Supports the Linux Auditd Audit Rules Removed detection.
+environment: attack_range
+directory: linux_auditd_rules_removed
+mitre_technique:
+- T1562.001
+datasets:
+- name: linux_auditd_rules_removed
+  path: /datasets/attack_techniques/T1562.001/linux_auditd_rules_removed/linux_auditd_rules_removed.log
+  sourcetype: auditd
+  source: auditd
