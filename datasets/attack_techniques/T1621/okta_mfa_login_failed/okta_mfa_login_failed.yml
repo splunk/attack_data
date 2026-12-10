@@ -12,4 +12,4 @@ datasets:
 - name: okta_mfa_login_failed
   path: /datasets/attack_techniques/T1621/okta_mfa_login_failed/okta_mfa_login_failed.log
   sourcetype: OktaIM2:log
-  source: Okta
+  source: okta_log

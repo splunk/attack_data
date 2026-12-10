@@ -1,0 +1,15 @@
+author: Splunk
+id: 8b2c15af-d641-4781-b912-ccfee560e10c
+date: '2020-12-01'
+description: Generated dataset
+environment: custom
+directory: atomic_red_team
+datasets:
+- name: windows-security_windows_security_auditing_classic
+  path: /datasets_old/attack_techniques/T1553.004/atomic_red_team/windows-security_windows_security_auditing_classic.log
+  source: WinEventLog:Security
+  sourcetype: WinEventLog
+- name: windows-security_eventlog_classic
+  path: /datasets_old/attack_techniques/T1553.004/atomic_red_team/windows-security_eventlog_classic.log
+  source: WinEventLog:Security
+  sourcetype: WinEventLog

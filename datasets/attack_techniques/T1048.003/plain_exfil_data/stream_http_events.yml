@@ -1,0 +1,11 @@
+author: Splunk
+id: d90c75fd-bd4f-4da8-971c-5ae615ef91aa
+date: '2021-03-11'
+description: Generated dataset
+environment: custom
+directory: plain_exfil_data
+datasets:
+- name: stream_http_events
+  path: /datasets/attack_techniques/T1048.003/plain_exfil_data/stream_http_events.log
+  sourcetype: stream:http
+  source: stream

@@ -8,7 +8,7 @@ directory: powerview_acl_enumeration
 mitre_technique:
 - T1078.002
 datasets:
-- name: windows-powershell
-  path: /datasets/attack_techniques/T1078.002/powerview_acl_enumeration/windows-powershell.log
+- name: windows-powershell_powershell_xml
+  path: "/datasets/attack_techniques/T1078.002/powerview_acl_enumeration/windows-powershell_powershell_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational

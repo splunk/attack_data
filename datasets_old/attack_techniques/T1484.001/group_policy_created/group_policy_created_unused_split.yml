@@ -1,0 +1,41 @@
+author: Mauricio Velazco
+id: dfdb204a-613e-449d-a79c-4626b4838872
+date: '2023-03-29'
+description: Manually created a new Group Policy Object on a domain controller.
+environment: attack_range
+directory: group_policy_created
+mitre_technique:
+- T1484.001
+datasets:
+- name: windows-security_sysmon_xml
+  path: /datasets_old/attack_techniques/T1484.001/group_policy_created/windows-security_sysmon_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: windows-security_auroraagent_xml
+  path: /datasets_old/attack_techniques/T1484.001/group_policy_created/windows-security_auroraagent_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-security_service_control_manager_xml
+  path: /datasets_old/attack_techniques/T1484.001/group_policy_created/windows-security_service_control_manager_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:System
+- name: windows-security_activedirectory_admon
+  path: /datasets_old/attack_techniques/T1484.001/group_policy_created/windows-security_activedirectory_admon.log
+  sourcetype: ActiveDirectory
+  source: ActiveDirectory
+- name: windows-security_time_service_xml
+  path: /datasets_old/attack_techniques/T1484.001/group_policy_created/windows-security_time_service_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:System
+- name: windows-security_ntds_isam_xml
+  path: /datasets_old/attack_techniques/T1484.001/group_policy_created/windows-security_ntds_isam_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Directory Service
+- name: windows-security_activedirectory_domainservice_xml
+  path: /datasets_old/attack_techniques/T1484.001/group_policy_created/windows-security_activedirectory_domainservice_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Directory Service
+- name: windows-security_lsasrv_xml
+  path: /datasets_old/attack_techniques/T1484.001/group_policy_created/windows-security_lsasrv_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:System

@@ -7,19 +7,23 @@ directory: simulation
 mitre_technique:
 - T1505.001
 datasets:
+- name: sql_startupprocedure_widows-application
+  path: /datasets/attack_techniques/T1505.001/simulation/sql_startupprocedure_widows-application.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
 - name: adhocdq_windows_application
   path: /datasets/attack_techniques/T1505.001/simulation/adhocdq_windows_application.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:MSSQLSERVER
+  source: XmlWinEventLog:Application
 - name: dllprocedureload_windows-application
   path: /datasets/attack_techniques/T1505.001/simulation/dllprocedureload_windows-application.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:MSSQLSERVER
+  source: XmlWinEventLog:Application
 - name: sqlservr-windows_sysmon
   path: /datasets/attack_techniques/T1505.001/simulation/sqlservr-windows_sysmon.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-- name: windows-application
-  path: /datasets/attack_techniques/T1505.001/simulation/windows-application.log
+- name: windows-application_mssqlserver_xml
+  path: "/datasets/attack_techniques/T1505.001/simulation/windows-application_mssqlserver_xml.log"
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:Microsoft-Windows-Security-SPP
+  source: XmlWinEventLog:Application

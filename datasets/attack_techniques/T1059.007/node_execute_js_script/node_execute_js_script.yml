@@ -7,8 +7,8 @@ directory: node_execute_js_script
 mitre_technique:
 - T1059.007
 datasets:
-- name: node_execute_js_script
-  path: /datasets/attack_techniques/T1059.007/node_execute_js_script/node_execute_js_script.log
+- name: node_execute_js_script_sysmon_xml
+  path: "/datasets/attack_techniques/T1059.007/node_execute_js_script/node_execute_js_script_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: cisco_evm

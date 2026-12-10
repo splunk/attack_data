@@ -1,0 +1,14 @@
+author: Nasreddine Bencherchali
+id: f389cba7-e9bd-4452-b933-46a4b6915806
+date: '2025-04-25'
+description: Generated dataset for amos stealer execution with osquery and endpoint security
+environment: attack_range
+# references:
+# - https://osquery.readthedocs.io/en/stable/deployment/process-auditing/
+# - https://attack.mitre.org/techniques/T1059/002/
+directory: amos_stealer
+datasets:
+- name: amos_stealer
+  path: /datasets/attack_techniques/T1059.002/amos_stealer/amos_stealer.log
+  sourcetype: osquery:results
+  source: osquery

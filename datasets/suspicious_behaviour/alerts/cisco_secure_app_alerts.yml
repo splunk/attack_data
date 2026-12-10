@@ -1,0 +1,13 @@
+author: Bhavin Patel
+id: ab41e678-3b34-41ac-ab8e-1eb1ea545c4e
+date: '2024-10-24'
+description: This dataset is from a demo environment for Cisco Secure App alerts with sourcetype appdynamics_security
+environment: NA
+# references:
+# - https://docs.splunk.com/Documentation/AddOns/released/MSSecurity/Sourcetypes
+directory: alerts
+datasets:
+- name: cisco_secure_app_alerts
+  path: /datasets/suspicious_behaviour/alerts/cisco_secure_app_alerts.log
+  sourcetype: appdynamics_security
+  source: AppDynamics Security

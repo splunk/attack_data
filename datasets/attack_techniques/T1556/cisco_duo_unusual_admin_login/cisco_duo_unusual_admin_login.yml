@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: cisco_duo_activity-json
   path: /datasets/attack_techniques/T1556/cisco_duo_unusual_admin_login/cisco_duo_activity.json
-  sourcetype: cisco:duo:administrator
+  sourcetype: cisco:duo:activity
   source: duo

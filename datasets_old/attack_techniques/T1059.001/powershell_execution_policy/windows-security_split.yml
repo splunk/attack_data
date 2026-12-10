@@ -1,0 +1,15 @@
+author: Splunk
+id: c0b708bd-147f-4740-a608-78f4ff1866f0
+date: '2020-12-09'
+description: Generated dataset
+environment: custom
+directory: powershell_execution_policy
+datasets:
+- name: windows-security_windows_security_auditing_classic
+  path: /datasets_old/attack_techniques/T1059.001/powershell_execution_policy/windows-security_windows_security_auditing_classic.log
+  source: WinEventLog:Security
+  sourcetype: WinEventLog
+- name: windows-security_eventlog_classic
+  path: /datasets_old/attack_techniques/T1059.001/powershell_execution_policy/windows-security_eventlog_classic.log
+  source: WinEventLog:Security
+  sourcetype: WinEventLog

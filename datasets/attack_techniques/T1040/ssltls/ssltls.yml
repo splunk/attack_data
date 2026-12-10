@@ -1,0 +1,13 @@
+author: Michael Haag, Splunk
+id: cc9b266b-efc9-11eb-926b-125bf5943fbb
+date: '2022-05-26'
+description: Splunk TLS/SSL certificate logs
+environment: attack_range
+# references:
+# - https://attack.mitre.org/techniques/T1040
+directory: ssltls
+datasets:
+- name: ssl_splunk
+  path: /datasets/attack_techniques/T1040/ssltls/ssl_splunk.log
+  sourcetype: stream:tcp
+  source: not_applicable

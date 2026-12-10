@@ -16,4 +16,4 @@ datasets:
 - name: cisco_ios_log
   path: /datasets/attack_techniques/T1190/cisco/cisco_smart_install/cisco_ios.log
   sourcetype: cisco:ios
-  source: cisco_ios
+  source: cisco:ios

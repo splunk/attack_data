@@ -1,0 +1,11 @@
+author: Splunk
+id: 12f274d0-a3bd-480a-a295-212691728a3e
+date: '2023-06-13'
+description: Generated dataset
+environment: custom
+directory: 4662_ad_enum
+datasets:
+- name: 4662_priv_events
+  path: /datasets/attack_techniques/T1087.002/4662_ad_enum/4662_priv_events.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security

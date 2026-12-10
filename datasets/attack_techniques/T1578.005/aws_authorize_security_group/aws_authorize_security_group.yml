@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: aws_authorize_security_group-json
   path: /datasets/attack_techniques/T1578.005/aws_authorize_security_group/aws_authorize_security_group.json
-  sourcetype: linux_secure
-  source: linux_secure
+  sourcetype: aws:cloudtrail
+  source: aws_cloudtrail

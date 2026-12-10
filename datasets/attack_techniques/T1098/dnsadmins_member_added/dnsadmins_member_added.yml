@@ -7,7 +7,7 @@ directory: dnsadmins_member_added
 mitre_technique:
 - T1098
 datasets:
-- name: windows-security
-  path: /datasets/attack_techniques/T1098/dnsadmins_member_added/windows-security.log
+- name: windows-security_security_auditing_xml
+  path: "/datasets/attack_techniques/T1098/dnsadmins_member_added/windows-security_security_auditing_xml.log"
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:System
+  source: XmlWinEventLog:Security

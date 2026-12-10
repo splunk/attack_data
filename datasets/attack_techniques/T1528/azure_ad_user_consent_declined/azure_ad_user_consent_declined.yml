@@ -11,4 +11,4 @@ datasets:
 - name: azure_ad_user_consent_declined
   path: /datasets/attack_techniques/T1528/azure_ad_user_consent_declined/azure_ad_user_consent_declined.log
   sourcetype: azure:monitor:aad
-  source: azure
+  source: Azure AD

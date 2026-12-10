@@ -9,4 +9,4 @@ datasets:
 - name: static_tundra_snort_events
   path: /datasets/cisco_secure_firewall_threat_defense/static_tundra/static_tundra.log
   sourcetype: cisco:sfw:estreamer
-  source: cisco:sfw:estreamer
+  source: not_applicable

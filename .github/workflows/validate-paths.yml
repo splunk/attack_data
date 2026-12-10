@@ -1,0 +1,76 @@
+name: Validate Dataset Paths
+
+on:
+  pull_request:
+    branches: [master, main]
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'datasets/**/*.yml'
+      - 'datasets/**/*.yaml'
+      - 'bin/validate_dataset_paths.py'
+      - 'bin/validate_security_content_references.py'
+      - '.github/workflows/validate-paths.yml'
+  push:
+    branches: [master, main]
+    paths:
+      - 'datasets/**/*.yml'
+      - 'datasets/**/*.yaml'
+      - 'bin/validate_dataset_paths.py'
+      - 'bin/validate_security_content_references.py'
+      - '.github/workflows/validate-paths.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate-dataset-paths:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          lfs: 'false'
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install YAML dependency
+        run: python -m pip install pyyaml
+
+      - name: Check dataset file references
+        run: python bin/validate_dataset_paths.py
+
+  validate-security-content-references:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Attack Data repository
+        uses: actions/checkout@v6
+        with:
+          lfs: 'false'
+
+      - name: Checkout Security Content detections
+        uses: actions/checkout@v6
+        with:
+          repository: splunk/security_content
+          ref: develop
+          path: security_content
+          fetch-depth: 1
+          sparse-checkout: detections
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install YAML dependency
+        run: python -m pip install pyyaml
+
+      - name: Check Security Content test data references
+        run: >-
+          python bin/validate_security_content_references.py
+          --security-content-dir security_content/detections

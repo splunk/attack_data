@@ -7,6 +7,14 @@ directory: sip
 mitre_technique:
 - T1553.003
 datasets:
+- name: sip_inventory
+  path: /datasets/attack_techniques/T1553.003/sip/sip_inventory.log
+  sourcetype: PwSh:SubjectInterfacePackage
+  source: powershell://SubjectInterfacePackage
+- name: capi2-operational
+  path: /datasets/attack_techniques/T1553.003/sip/capi2-operational.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-CAPI2/Operational
 - name: sip_windows-sysmon
   path: /datasets/attack_techniques/T1553.003/sip/sip_windows-sysmon.log
   sourcetype: XmlWinEventLog

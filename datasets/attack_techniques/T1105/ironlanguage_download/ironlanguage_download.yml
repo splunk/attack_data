@@ -7,10 +7,14 @@ directory: ironlanguage_download
 mitre_technique:
 - T1105
 datasets:
-- name: ironlanguage_download
-  path: /datasets/attack_techniques/T1105/ironlanguage_download/ironlanguage_download.log
+- name: ironlanguage_download_sysmon_xml
+  path: "/datasets/attack_techniques/T1105/ironlanguage_download/ironlanguage_download_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: ironlanguage_download_security_auditing_xml
+  path: "/datasets/attack_techniques/T1105/ironlanguage_download/ironlanguage_download_security_auditing_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
 - name: cisco_evm
   path: /datasets/attack_techniques/T1105/ironlanguage_download/cisco_evm.log
   sourcetype: cisco:evm:process_activity

@@ -1,0 +1,14 @@
+author: Rod Soto, Michael Hart
+id: cc9b2607-efc9-11eb-926b-550bf0943fbb
+date: '2021-04-01'
+description: Unusual number of processes created from the Windows Temp folder
+environment: custom
+# references:
+# - https://www.offensive-security.com/metasploit-unleashed/about-meterpreter/
+# - https://attack.mitre.org/techniques/T1059/
+directory: windows_temp_processes
+datasets:
+- name: logExcessiveWindowsTemp
+  path: /datasets/attack_techniques/T1059/meterpreter/windows_temp_processes/logExcessiveWindowsTemp.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable

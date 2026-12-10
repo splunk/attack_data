@@ -7,6 +7,10 @@ directory: linux_auditd_unix_shell_mod_config
 mitre_technique:
 - T1546.004
 datasets:
+- name: linux_path_profile_d
+  path: /datasets/attack_techniques/T1546.004/linux_auditd_unix_shell_mod_config/linux_path_profile_d.log
+  sourcetype: auditd
+  source: auditd
 - name: linux_auditd_unix_shell_mod_config
   path: /datasets/attack_techniques/T1546.004/linux_auditd_unix_shell_mod_config/linux_auditd_unix_shell_mod_config.log
   sourcetype: auditd

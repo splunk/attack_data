@@ -1,0 +1,13 @@
+author: Lou Stella
+id: cc9b25d7-efc9-14eb-726b-550bf0943fbb
+date: '2022-01-06'
+description: Manual generation of attack data by logging into an account
+environment: attack_range
+# references:
+# - https://attack.mitre.org/techniques/T1078/002/
+directory: account_login
+datasets:
+- name: windows-security
+  path: /datasets/attack_techniques/T1078.002/account_login/windows-security.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable

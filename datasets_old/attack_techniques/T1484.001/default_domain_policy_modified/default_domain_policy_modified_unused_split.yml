@@ -1,0 +1,14 @@
+author: Mauricio Velazco
+id: 705f85cb-8677-4cc9-bb25-b6367ec2584e
+date: '2023-03-29'
+description: Manually modified the Default Domain Policy Group Policy Object on a
+  domain controller.
+environment: attack_range
+directory: default_domain_policy_modified
+mitre_technique:
+- T1484.001
+datasets:
+- name: windows-security_auroraagent_xml
+  path: /datasets_old/attack_techniques/T1484.001/default_domain_policy_modified/windows-security_auroraagent_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application

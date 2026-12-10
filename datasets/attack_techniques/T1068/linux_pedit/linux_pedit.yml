@@ -14,7 +14,7 @@ datasets:
     path: /datasets/attack_techniques/T1068/linux_pedit/sysmon_linux.log
 -   name: syslog
     sourcetype: linux_messages_syslog
-    source: /var/log/syslog
+    source: /var/log/kern
     path: /datasets/attack_techniques/T1068/linux_pedit/syslog.log
 -   name: audit
     sourcetype: auditd

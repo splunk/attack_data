@@ -1,0 +1,13 @@
+author: Patrick Bareiss
+id: cc9b263f-efc9-11eb-926b-550bf0943fbb
+date: '2021-02-01'
+description: Usage of assumerolewithsaml function in aws cli.
+environment: custom
+# references:
+# - https://attack.mitre.org/techniques/T1078/
+directory: assume_role_with_saml
+datasets:
+- name: assume_role_with_saml
+  path: /datasets/attack_techniques/T1078/assume_role_with_saml/assume_role_with_saml.json
+  sourcetype: aws:cloudtrail
+  source: not_applicable

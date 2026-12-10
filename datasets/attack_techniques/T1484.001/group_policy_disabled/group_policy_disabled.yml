@@ -8,6 +8,10 @@ directory: group_policy_disabled
 mitre_technique:
 - T1484.001
 datasets:
+- name: windows-admon
+  path: /datasets/attack_techniques/T1484.001/group_policy_disabled/windows-admon.log
+  sourcetype: ActiveDirectory
+  source: ActiveDirectory
 - name: windows-security
   path: /datasets/attack_techniques/T1484.001/group_policy_disabled/windows-security.log
   sourcetype: XmlWinEventLog

@@ -1,0 +1,15 @@
+author: Splunk
+id: fc16f2b6-62d4-4a7a-9426-ead0fae718b2
+date: '2021-02-10'
+description: Generated dataset
+environment: custom
+directory: certutil_exe_certificate_extraction
+datasets:
+- name: windows-security_windows_security_auditing_classic
+  path: /datasets_old/suspicious_behaviour/certutil_exe_certificate_extraction/windows-security_windows_security_auditing_classic.log
+  source: WinEventLog:Security
+  sourcetype: WinEventLog
+- name: windows-security_eventlog_classic
+  path: /datasets_old/suspicious_behaviour/certutil_exe_certificate_extraction/windows-security_eventlog_classic.log
+  source: WinEventLog:Security
+  sourcetype: WinEventLog

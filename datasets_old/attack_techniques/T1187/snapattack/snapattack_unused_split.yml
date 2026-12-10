@@ -1,0 +1,13 @@
+author: Raven Tait, Splunk
+id: ee52b8f8-6ea5-4736-8938-83f32dc6aaa2
+date: '2026-04-01'
+description: Generated datasets for Windows Possible DFSCoerce Attack in attack range.
+environment: attack_range
+directory: snapattack
+mitre_technique:
+- T1187
+datasets:
+- name: snapattack_security_auditing_xml
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+  path: /datasets_old/attack_techniques/T1187/snapattack/snapattack_security_auditing_xml.log

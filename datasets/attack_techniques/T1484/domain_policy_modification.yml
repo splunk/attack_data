@@ -1,0 +1,17 @@
+author: Stanislav Miskovic
+id: cc9b2616-efc9-11eb-926b-550bf0943fbb
+date: '2021-02-23'
+description: Modification of Active Directory and Windows domain policies and elements.
+environment: custom
+# references:
+# - https://attack.mitre.org/techniques/T1484/
+directory: T1484
+datasets:
+- name: logAllPowerSploitModulesWithOldNames
+  path: /datasets/attack_techniques/T1484/logAllPowerSploitModulesWithOldNames.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable
+- name: logAllDSInternalsModules
+  path: /datasets/attack_techniques/T1484/logAllDSInternalsModules.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable

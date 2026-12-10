@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: 7493fbac-4410-11ef-a54e-acde48001122
+date: '2024-07-17'
+description: Generated datasets for multiple low alert in attack range.
+environment: attack_range
+# references:
+# - https://www.crowdstrike.com/cybersecurity-101/observability/log-streaming
+directory: multiple_low_alert
+datasets:
+- name: crowdstrike_multiple_low_cleaned
+  path: /datasets/suspicious_behaviour/crowdstrike_stream/multiple_low_alert/crowdstrike_multiple_low_cleaned.log
+  sourcetype: CrowdStrike:Event:Streams:JSON
+  source: CrowdStrike:Event:Streams

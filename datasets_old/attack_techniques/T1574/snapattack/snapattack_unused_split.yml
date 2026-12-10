@@ -1,0 +1,14 @@
+author: Raven Tait, Splunk
+id: 42072c68-4e2f-4cb2-8a49-eae262e71798
+date: '2026-04-01'
+description: Generated datasets for Windows DNS ServerLevelPlugin DLL Compromise in
+  attack range.
+environment: attack_range
+directory: snapattack
+mitre_technique:
+- T1574
+datasets:
+- name: snapattack_sysmon_xml
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  path: /datasets_old/attack_techniques/T1574/snapattack/snapattack_sysmon_xml.log

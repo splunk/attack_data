@@ -1,0 +1,24 @@
+author: Rod Soto
+id: cc9b25e0-efc9-11eb-926b-550bf0943fbb
+date: '2021-01-26'
+description: This search looks for arguments to certutil.exe indicating the manipulation
+  or extraction of Certificate. This certificate can then be used to sign new authentication
+  tokens specially inside Federated environments such as Windows ADFS.
+environment: custom
+# references:
+# - https://attack.mitre.org/techniques/T1552/004/
+# - https://us-cert.cisa.gov/ncas/alerts/aa21-008a
+directory: certutil_exe_certificate_extraction
+datasets:
+- name: certutil_exe_certificate_extraction_sysmon_xml
+  path: "/datasets/attack_techniques/T1552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction_sysmon_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: certutil_exe_certificate_extraction_powershell_classic
+  path: "/datasets/attack_techniques/T1552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction_powershell_classic.log"
+  sourcetype: WinEventLog
+  source: WinEventLog:Microsoft-Windows-PowerShell/Operational
+- name: certutil_exe_certificate_extraction_security_auditing_xml
+  path: "/datasets/attack_techniques/T1552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction_security_auditing_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security

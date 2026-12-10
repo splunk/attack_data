@@ -8,6 +8,26 @@ directory: atomic_red_team
 mitre_technique:
 - T1649
 datasets:
+- name: risk_certificate_services
+  path: /datasets/attack_techniques/T1649/atomic_red_team/risk_certificate_services.log
+  sourcetype: stash
+  source: certs
+- name: certificateservices-lifecycle
+  path: /datasets/attack_techniques/T1649/atomic_red_team/certificateservices-lifecycle.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-CertificateServicesClient-Lifecycle-System/Operational
+- name: capi2-operational
+  path: /datasets/attack_techniques/T1649/atomic_red_team/capi2-operational.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-CAPI2/Operational
+- name: 4104_export_pfxcertificate
+  path: /datasets/attack_techniques/T1649/atomic_red_team/4104_export_pfxcertificate.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
+- name: 4104_export_certificate
+  path: /datasets/attack_techniques/T1649/atomic_red_team/4104_export_certificate.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
 - name: export_certificate_windows-sysmon
   path: /datasets/attack_techniques/T1649/atomic_red_team/export_certificate_windows-sysmon.log
   sourcetype: XmlWinEventLog

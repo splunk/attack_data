@@ -10,4 +10,4 @@ datasets:
 - name: esxi_shell_enabled
   path: /datasets/attack_techniques/T1003.008/esxi_sensitive_files/esxi_sensitive_files.log
   sourcetype: vmw-syslog
-  source: vmw-syslog
+  source: vmware:esxlog

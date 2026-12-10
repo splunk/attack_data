@@ -11,7 +11,7 @@ datasets:
 - name: windows-application
   path: /datasets/attack_techniques/T1546.012/atomic_red_team/windows-application.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:Microsoft-Windows-ProcessExitMonitor
+  source: XmlWinEventLog:Application
 - name: windows-sysmon
   path: /datasets/attack_techniques/T1546.012/atomic_red_team/windows-sysmon.log
   sourcetype: XmlWinEventLog

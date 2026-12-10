@@ -7,6 +7,14 @@ directory: autoit
 mitre_technique:
 - T1059
 datasets:
+- name: windbg_autoit
+  path: /datasets/attack_techniques/T1059/autoit/windbg_autoit.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: cab_files
+  path: /datasets/attack_techniques/T1059/autoit/cab_files.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: sysmon
   path: /datasets/attack_techniques/T1059/autoit/sysmon.log
   sourcetype: XmlWinEventLog

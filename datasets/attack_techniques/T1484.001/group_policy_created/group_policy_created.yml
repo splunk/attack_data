@@ -7,7 +7,11 @@ directory: group_policy_created
 mitre_technique:
 - T1484.001
 datasets:
-- name: windows-security
-  path: /datasets/attack_techniques/T1484.001/group_policy_created/windows-security.log
+- name: windows-admon
+  path: /datasets/attack_techniques/T1484.001/group_policy_created/windows-admon.log
+  sourcetype: ActiveDirectory
+  source: ActiveDirectory
+- name: windows-security_security_auditing_xml
+  path: "/datasets/attack_techniques/T1484.001/group_policy_created/windows-security_security_auditing_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Security

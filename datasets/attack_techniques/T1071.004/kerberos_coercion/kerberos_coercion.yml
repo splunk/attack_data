@@ -14,7 +14,7 @@ datasets:
 - name: suricata.log
   path: /datasets/attack_techniques/T1071.004/kerberos_coercion/suricata.log
   sourcetype: suricata
-  source: suricata
+  source: not_applicable
 - name: windows-xml.log
   path: /datasets/attack_techniques/T1071.004/kerberos_coercion/windows-xml.log
   sourcetype: XmlWinEventLog

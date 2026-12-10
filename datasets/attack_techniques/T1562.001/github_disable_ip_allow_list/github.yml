@@ -1,0 +1,11 @@
+author: Splunk
+id: 6fdda36d-4102-4eaa-89c7-8095bd206060
+date: '2025-01-20'
+description: Generated dataset
+environment: custom
+directory: github_disable_ip_allow_list
+datasets:
+- name: github
+  path: /datasets/attack_techniques/T1562.001/github_disable_ip_allow_list/github.json
+  sourcetype: httpevent
+  source: http:github

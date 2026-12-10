@@ -10,5 +10,5 @@ mitre_technique:
 datasets:
 - name: okta_unauth_access
   path: /datasets/attack_techniques/T1087.004/okta_unauth_access/okta_unauth_access.log
-  sourcetype: linux_secure
-  source: linux_secure
+  sourcetype: OktaIM2:log
+  source: Okta

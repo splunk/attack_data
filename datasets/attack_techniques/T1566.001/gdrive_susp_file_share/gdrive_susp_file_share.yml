@@ -1,0 +1,11 @@
+author: Teoderick Contreras
+id: 63da59d2-0b42-438b-b083-68999e758b3c
+date: '2021-08-23'
+description: 'Simulated test Gsuite Datasets for shared file with suspicious file name from external email'
+environment: attack_range
+directory: gdrive_susp_file_share
+datasets:
+- name: gdrive_susp_attach
+  path: /datasets/attack_techniques/T1566.001/gdrive_susp_file_share/gdrive_susp_attach.log
+  sourcetype: gws:reports:drive
+  source: http:gsuite

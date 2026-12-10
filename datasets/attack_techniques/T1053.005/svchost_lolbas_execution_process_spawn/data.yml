@@ -7,10 +7,26 @@ directory: svchost_lolbas_execution_process_spawn
 mitre_technique:
 - T1053.005
 datasets:
-- name: windows-xml
-  path: /datasets/attack_techniques/T1053.005/svchost_lolbas_execution_process_spawn/windows-xml.log
+- name: windows-xml_sysmon_xml
+  path: "/datasets/attack_techniques/T1053.005/svchost_lolbas_execution_process_spawn/windows-xml_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: windows-xml_security_auditing_xml
+  path: "/datasets/attack_techniques/T1053.005/svchost_lolbas_execution_process_spawn/windows-xml_security_auditing_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+- name: windows-xml_powershell_xml
+  path: "/datasets/attack_techniques/T1053.005/svchost_lolbas_execution_process_spawn/windows-xml_powershell_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
+- name: windows-xml_service_control_manager_xml
+  path: "/datasets/attack_techniques/T1053.005/svchost_lolbas_execution_process_spawn/windows-xml_service_control_manager_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:System
+- name: windows-xml_taskscheduler_classic
+  path: "/datasets/attack_techniques/T1053.005/svchost_lolbas_execution_process_spawn/windows-xml_taskscheduler_classic.log"
+  sourcetype: WinEventLog
+  source: WinEventLog:Microsoft-Windows-TaskScheduler/Operational
 - name: cisco_evm
   path: /datasets/attack_techniques/T1053.005/svchost_lolbas_execution_process_spawn/cisco_evm.log
   sourcetype: cisco:evm:process_activity

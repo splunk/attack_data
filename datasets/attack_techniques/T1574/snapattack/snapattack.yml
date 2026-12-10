@@ -8,7 +8,7 @@ directory: snapattack
 mitre_technique:
 - T1574
 datasets:
--   name: snapattack
+-   name: snapattack_security_auditing_xml
     sourcetype: XmlWinEventLog
     source: XmlWinEventLog:Security
-    path: /datasets/attack_techniques/T1574/snapattack/snapattack.log
+    path: "/datasets/attack_techniques/T1574/snapattack/snapattack_security_auditing_xml.log"
