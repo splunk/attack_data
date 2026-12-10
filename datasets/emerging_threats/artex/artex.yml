@@ -1,0 +1,70 @@
+author: Onur Mustafa Erdogan, Splunk
+id: 5e0c8a3d-7b14-4f6a-9d52-3c1e8b7a2f90
+date: '2026-12-04'
+description: Generated datasets for ARTEX, an agentic offensive framework, run against an attack range with Windows hosts. Includes Sysmon process creation and PowerShell script block events with section banners, credential keyword enumerations and intent identifiers, Zeek HTTP logs for ARTEX GUI access and multiple WinRM clients, Windows Security 5145 events from a NetExec share write check, and Apache and Nginx access logs with agentic framework, hyphenated tool name and multiple user agents, out-of-band testing domains, and repeated single character test strings.
+environment: attack_range
+directory: artex
+mitre_technique:
+- T1059.001
+- T1059.003
+- T1552
+- T1087
+- T1071.001
+- T1021.006
+- T1021.002
+- T1135
+- T1595.002
+- T1190
+datasets:
+- name: powershell_script_block_banner
+  path: /datasets/emerging_threats/artex/artex_powershell_script_block_banner.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
+- name: sysmon_banner_command_line
+  path: /datasets/emerging_threats/artex/artex_sysmon_banner_command_line.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: powershell_script_block_enumeration
+  path: /datasets/emerging_threats/artex/artex_powershell_script_block_enumeration.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
+- name: sysmon_enumeration_command_line
+  path: /datasets/emerging_threats/artex/artex_sysmon_enumeration_command_line.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: sysmon_intent_artifacts
+  path: /datasets/emerging_threats/artex/artex_sysmon_intent_artifacts.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: zeek_gui_access
+  path: /datasets/emerging_threats/artex/artex_zeek_gui_access.log
+  sourcetype: zeek:http
+  source: http.log
+- name: zeek_winrm_multiple_clients
+  path: /datasets/emerging_threats/artex/artex_zeek_winrm_multiple_clients.log
+  sourcetype: zeek:http
+  source: http.log
+- name: security_5145_netexec_share_write_check
+  path: /datasets/emerging_threats/artex/artex_security_5145_netexec_share_write_check.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+- name: apache_agentic_user_agent
+  path: /datasets/emerging_threats/artex/artex_apache_agentic_user_agent.log
+  sourcetype: apache:access:kv
+  source: /var/log/apache2/access.log
+- name: apache_hyphenated_user_agent
+  path: /datasets/emerging_threats/artex/artex_apache_hyphenated_user_agent.log
+  sourcetype: apache:access:kv
+  source: /var/log/apache2/access.log
+- name: apache_multiple_user_agents
+  path: /datasets/emerging_threats/artex/artex_apache_multiple_user_agents.log
+  sourcetype: apache:access:kv
+  source: /var/log/apache2/access.log
+- name: nginx_oast_domains
+  path: /datasets/emerging_threats/artex/artex_nginx_oast_domains.log
+  sourcetype: nginx:plus:kv
+  source: nginx:plus:kv
+- name: nginx_repeated_single_character
+  path: /datasets/emerging_threats/artex/artex_nginx_repeated_single_character.log
+  sourcetype: nginx:plus:kv
+  source: nginx:plus:kv
