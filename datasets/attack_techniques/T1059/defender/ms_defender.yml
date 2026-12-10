@@ -8,9 +8,13 @@ environment: custom
 # - https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/attack-surface-reduction?view=o365-worldwide
 directory: defender
 datasets:
-- name: asr_defender_operational
-  path: /datasets/attack_techniques/T1059/defender/asr_defender_operational.log
+- name: asr_defender_operational_windows_defender_xml
+  path: "/datasets/attack_techniques/T1059/defender/asr_defender_operational_windows_defender_xml.log"
   sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Windows Defender/Operational
+- name: asr_defender_operational_windows_defender_classic
+  path: "/datasets/attack_techniques/T1059/defender/asr_defender_operational_windows_defender_classic.log"
+  sourcetype: WinEventLog
   source: WinEventLog:Microsoft-Windows-Windows Defender/Operational
 - name: asr_audit
   path: /datasets/attack_techniques/T1059/defender/asr_audit.log
@@ -20,10 +24,10 @@ datasets:
   path: /datasets/attack_techniques/T1059/defender/asr_block.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Windows Defender/Operational
-- name: asr_registry
-  path: /datasets/attack_techniques/T1059/defender/asr_registry.log
+- name: asr_registry_windows_defender_xml
+  path: "/datasets/attack_techniques/T1059/defender/asr_registry_windows_defender_xml.log"
   sourcetype: XmlWinEventLog
-  source: WinEventLog:Microsoft-Windows-Windows Defender/Operational
+  source: XmlWinEventLog:Microsoft-Windows-Windows Defender/Operational
 - name: asr_disabled_registry
   path: /datasets/attack_techniques/T1059/defender/asr_disabled_registry.log
   sourcetype: XmlWinEventLog

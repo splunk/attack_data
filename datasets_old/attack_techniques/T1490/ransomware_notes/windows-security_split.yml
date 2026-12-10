@@ -1,0 +1,15 @@
+author: Splunk
+id: d9f22cf3-162b-4772-b0e5-bb0223fb541a
+date: '2020-12-01'
+description: Generated dataset
+environment: custom
+directory: ransomware_notes
+datasets:
+- name: windows-security_windows_security_auditing_classic
+  path: /datasets_old/attack_techniques/T1490/ransomware_notes/windows-security_windows_security_auditing_classic.log
+  source: WinEventLog:Security
+  sourcetype: WinEventLog
+- name: windows-security_eventlog_classic
+  path: /datasets_old/attack_techniques/T1490/ransomware_notes/windows-security_eventlog_classic.log
+  source: WinEventLog:Security
+  sourcetype: WinEventLog

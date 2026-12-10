@@ -7,16 +7,8 @@ directory: win_app_defender_disabling
 mitre_technique:
 - T1562.001
 datasets:
-- name: windows-system
-  path: /datasets/attack_techniques/T1562.001/win_app_defender_disabling/windows-system.log
-  sourcetype: WinEventLog
-  source: WinEventLog:System
-- name: windows-security
-  path: /datasets/attack_techniques/T1562.001/win_app_defender_disabling/windows-security.log
-  sourcetype: WinEventLog
-  source: WinEventLog:Security
-- name: windows-xml
-  path: /datasets/attack_techniques/T1562.001/win_app_defender_disabling/windows-xml.log
+- name: windows-xml_sysmon_xml
+  path: "/datasets/attack_techniques/T1562.001/win_app_defender_disabling/windows-xml_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: windows-sysmon

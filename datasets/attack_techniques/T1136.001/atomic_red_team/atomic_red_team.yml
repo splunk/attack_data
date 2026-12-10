@@ -10,12 +10,8 @@ directory: atomic_red_team
 mitre_technique:
 - T1136.001
 datasets:
-- name: windows-system
-  path: /datasets/attack_techniques/T1136.001/atomic_red_team/windows-system.log
-  sourcetype: WinEventLog
-  source: WinEventLog:System
-- name: windows-security
-  path: /datasets/attack_techniques/T1136.001/atomic_red_team/windows-security.log
+- name: windows-security_windows_security_auditing_classic
+  path: "/datasets/attack_techniques/T1136.001/atomic_red_team/windows-security_windows_security_auditing_classic.log"
   sourcetype: WinEventLog
   source: WinEventLog:Security
 - name: '4720'

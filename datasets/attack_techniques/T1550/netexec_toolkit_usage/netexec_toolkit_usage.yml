@@ -11,10 +11,14 @@ directory: netexec_toolkit_usage
 mitre_technique:
 - T1550
 datasets:
-- name: netexec_toolkit_usage
-  path: /datasets/attack_techniques/T1550/netexec_toolkit_usage/netexec_toolkit_usage.log
+- name: netexec_toolkit_usage_sysmon_xml
+  path: "/datasets/attack_techniques/T1550/netexec_toolkit_usage/netexec_toolkit_usage_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: netexec_toolkit_usage_security_auditing_xml
+  path: "/datasets/attack_techniques/T1550/netexec_toolkit_usage/netexec_toolkit_usage_security_auditing_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
 - name: cisco_evm
   path: /datasets/attack_techniques/T1550/netexec_toolkit_usage/cisco_evm.log
   sourcetype: cisco:evm:process_activity

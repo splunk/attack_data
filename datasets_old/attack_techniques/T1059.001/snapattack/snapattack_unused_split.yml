@@ -1,0 +1,13 @@
+author: Raven Tait, Splunk
+id: 585b7d7f-a710-4429-ab8b-eaa8443fc48e
+date: '2026-04-01'
+description: Generated datasets for Windows Cobalt Strike Powershell in attack range.
+environment: attack_range
+directory: snapattack
+mitre_technique:
+- T1059.001
+datasets:
+- name: snapattack_security_auditing_xml
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+  path: /datasets_old/attack_techniques/T1059.001/snapattack/snapattack_security_auditing_xml.log

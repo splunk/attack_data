@@ -7,7 +7,7 @@ directory: mpcmdrun_remove
 mitre_technique:
 - T1562.001
 datasets:
-- name: mpcmdrun_remove.log
-  path: /datasets/attack_techniques/T1562.001/mpcmdrun_remove/mpcmdrun_remove.log
+- name: mpcmdrun_remove_sysmon_xml
+  path: "/datasets/attack_techniques/T1562.001/mpcmdrun_remove/mpcmdrun_remove_sysmon_xml.log"
   sourcetype: 'XmlWinEventLog'
   source: 'XmlWinEventLog:Microsoft-Windows-Sysmon/Operational'

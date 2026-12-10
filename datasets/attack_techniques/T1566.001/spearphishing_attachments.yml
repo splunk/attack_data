@@ -32,10 +32,14 @@ datasets:
   path: /datasets/attack_techniques/T1566.001/macro/windows-sysmon_mshtml.log
   sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
   source: not_applicable
-- name: msdt
-  path: /datasets/attack_techniques/T1566.001/macro/msdt.log
+- name: msdt_sysmon_xml
+  path: "/datasets/attack_techniques/T1566.001/macro/msdt_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: msdt_windows_security_auditing_classic
+  path: "/datasets/attack_techniques/T1566.001/macro/msdt_windows_security_auditing_classic.log"
+  sourcetype: WinEventLog
+  source: WinEventLog:Security
 - name: msdt-windows-security
   path: /datasets/attack_techniques/T1566.001/macro/msdt-windows-security.log
   sourcetype: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

@@ -7,8 +7,12 @@ environment: attack_range
 # - https://www.cisco.com/c/en/us/support/docs/security/amp-endpoints/213690-amp-for-endpoint-command-line-switches.html#toc-hId-204215493
 directory: cisco_secure_endpoint_tampering
 datasets:
-- name: sfc_tampering
-  path: /datasets/attack_techniques/T1562.001/cisco_secure_endpoint_tampering/sfc_tampering.log
+- name: sfc_tampering_security_auditing_xml
+  path: "/datasets/attack_techniques/T1562.001/cisco_secure_endpoint_tampering/sfc_tampering_security_auditing_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+- name: sfc_tampering_sysmon_xml
+  path: "/datasets/attack_techniques/T1562.001/cisco_secure_endpoint_tampering/sfc_tampering_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: service_stop

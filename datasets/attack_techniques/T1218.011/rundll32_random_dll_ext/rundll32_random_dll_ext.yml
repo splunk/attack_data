@@ -7,10 +7,14 @@ directory: rundll32_random_dll_ext
 mitre_technique:
 - T1218.011
 datasets:
-- name: rundll32_random_ext.log
-  path: /datasets/attack_techniques/T1218.011/rundll32_random_dll_ext/rundll32_random_ext.log
+- name: rundll32_random_ext_sysmon_xml
+  path: "/datasets/attack_techniques/T1218.011/rundll32_random_dll_ext/rundll32_random_ext_sysmon_xml.log"
   sourcetype: 'XmlWinEventLog'
   source: 'XmlWinEventLog:Microsoft-Windows-Sysmon/Operational'
+- name: rundll32_random_ext_security_auditing_xml
+  path: "/datasets/attack_techniques/T1218.011/rundll32_random_dll_ext/rundll32_random_ext_security_auditing_xml.log"
+  sourcetype: 'XmlWinEventLog'
+  source: XmlWinEventLog:Security
 - name: cisco_evm
   path: /datasets/attack_techniques/T1218.011/rundll32_random_dll_ext/cisco_evm.log
   sourcetype: cisco:evm:process_activity

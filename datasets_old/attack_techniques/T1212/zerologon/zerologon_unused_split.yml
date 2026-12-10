@@ -1,0 +1,12 @@
+author: Nasreddine Bencherchali
+id: e1cc3f43-5c7d-4482-94d9-a2c356611214
+date: '2026-03-18'
+description: Zerologon attack samples from EVTX-ATTACK-SAMPLES
+environment: custom
+mitre_technique:
+- T1212
+datasets:
+- name: zerologon_eventlog_xml
+  source: XmlWinEventLog:Security
+  sourcetype: XmlWinEventLog
+  path: /datasets_old/attack_techniques/T1212/zerologon/zerologon_eventlog_xml.log

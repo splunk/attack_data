@@ -1,0 +1,21 @@
+author: Mauricio Velazco
+id: d2b7074f-9e06-419c-b1e1-9edc6194aa4f
+date: '2024-02-21'
+description: Deleted multiple users using a PowerShell script.
+environment: attack_range
+directory: windows_multiple_accounts_deleted
+mitre_technique:
+- T1098
+datasets:
+- name: windows_multiple_accounts_deleted_powershell_xml
+  path: /datasets_old/attack_techniques/T1098/windows_multiple_accounts_deleted/windows_multiple_accounts_deleted_powershell_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
+- name: windows_multiple_accounts_deleted_activedirectory_admon
+  path: /datasets_old/attack_techniques/T1098/windows_multiple_accounts_deleted/windows_multiple_accounts_deleted_activedirectory_admon.log
+  sourcetype: ActiveDirectory
+  source: ActiveDirectory
+- name: windows_multiple_accounts_deleted_sysmon_xml
+  path: /datasets_old/attack_techniques/T1098/windows_multiple_accounts_deleted/windows_multiple_accounts_deleted_sysmon_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

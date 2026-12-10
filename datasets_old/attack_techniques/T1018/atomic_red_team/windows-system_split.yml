@@ -1,0 +1,15 @@
+author: Splunk
+id: 85eb693c-e76a-45f0-8521-17968e5c81ce
+date: '2020-12-16'
+description: Generated dataset
+environment: custom
+directory: atomic_red_team
+datasets:
+- name: windows-system_service_control_manager_classic
+  path: /datasets_old/attack_techniques/T1018/atomic_red_team/windows-system_service_control_manager_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog
+- name: windows-system_time_service_classic
+  path: /datasets_old/attack_techniques/T1018/atomic_red_team/windows-system_time_service_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog

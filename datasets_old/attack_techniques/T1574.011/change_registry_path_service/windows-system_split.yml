@@ -1,0 +1,15 @@
+author: Splunk
+id: bf4e561a-23b8-4619-953d-2555ea95b875
+date: '2020-12-02'
+description: Generated dataset
+environment: custom
+directory: change_registry_path_service
+datasets:
+- name: windows-system_service_control_manager_classic
+  path: /datasets_old/attack_techniques/T1574.011/change_registry_path_service/windows-system_service_control_manager_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog
+- name: windows-system_time_service_classic
+  path: /datasets_old/attack_techniques/T1574.011/change_registry_path_service/windows-system_time_service_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog

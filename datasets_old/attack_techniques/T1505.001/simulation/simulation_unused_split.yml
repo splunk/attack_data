@@ -1,0 +1,61 @@
+author: Michael Haag
+id: b98cf142-2ea1-42b9-adbf-c11764f8ed1c
+date: '2025-02-05'
+description: Common SQL Server abuse simulation data
+environment: attack_range
+directory: simulation
+mitre_technique:
+- T1505.001
+datasets:
+- name: windows-application_security_spp_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_security_spp_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_restartmanager_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_restartmanager_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_msiinstaller_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_msiinstaller_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_esent_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_esent_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_search_profilenotify_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_search_profilenotify_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_sqlbrowser_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_sqlbrowser_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_loadperf_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_loadperf_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_wmi_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_wmi_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_desktop_window_manager_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_desktop_window_manager_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_scecli_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_scecli_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_capi2_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_capi2_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_edgeupdate_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_edgeupdate_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-application_winlogon_xml
+  path: /datasets_old/attack_techniques/T1505.001/simulation/windows-application_winlogon_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application

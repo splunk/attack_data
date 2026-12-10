@@ -1,0 +1,17 @@
+author: Steven Dick
+id: 7e3f1fca-2fd1-4c77-b103-4b666310793d
+date: 2024-5-3
+description: Some simple T1036.003 and T1036.005 tests using moved/renamed cmd.exe
+environment: attack_range
+directory: cmd_lolbas_usage
+mitre_technique:
+- T1036
+datasets:
+- name: cmd_lolbas_usage_security_auditing_xml
+  path: /datasets_old/attack_techniques/T1036/cmd_lolbas_usage/cmd_lolbas_usage_security_auditing_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+- name: cmd_lolbas_usage_powershell_xml
+  path: /datasets_old/attack_techniques/T1036/cmd_lolbas_usage/cmd_lolbas_usage_powershell_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational

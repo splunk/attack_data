@@ -10,7 +10,15 @@ environment: custom
 # - https://us-cert.cisa.gov/ncas/alerts/aa21-008a
 directory: certutil_exe_certificate_extraction
 datasets:
-- name: certutil_exe_certificate_extraction
-  path: /datasets/attack_techniques/T1552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction.raw
-  sourcetype: aws:cloudtrail
-  source: not_applicable
+- name: certutil_exe_certificate_extraction_sysmon_xml
+  path: "/datasets/attack_techniques/T1552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction_sysmon_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: certutil_exe_certificate_extraction_powershell_classic
+  path: "/datasets/attack_techniques/T1552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction_powershell_classic.log"
+  sourcetype: WinEventLog
+  source: WinEventLog:Microsoft-Windows-PowerShell/Operational
+- name: certutil_exe_certificate_extraction_security_auditing_xml
+  path: "/datasets/attack_techniques/T1552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction_security_auditing_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
