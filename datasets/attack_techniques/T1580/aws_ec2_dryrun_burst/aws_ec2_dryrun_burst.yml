@@ -1,0 +1,22 @@
+author: Ialle Teixeira, Swarmy
+id: a5728367-5440-4112-96ee-e51b640e456d
+date: '2026-12-02'
+description: >-
+  Synthetic dataset containing 31 AWS CloudTrail events that reproduce a burst
+  of Amazon EC2 API calls made with the DryRun flag. The events were written by
+  hand in the CloudTrail record format and were not captured from a live AWS
+  account; account IDs, ARNs, access keys, and addresses are fictitious. One
+  assumed-role principal sends 28 EC2 requests from a single address in about
+  two minutes, of which 24 return Client.DryRunOperation and 4 return
+  Client.UnauthorizedOperation. A second principal sends 3 DryRun requests in
+  the same window and stays below the detection threshold. The dataset supports
+  testing detections for permission enumeration through EC2 DryRun requests.
+environment: custom
+directory: aws_ec2_dryrun_burst
+mitre_technique:
+  - T1580
+datasets:
+  - name: aws_ec2_dryrun_burst-json
+    path: /datasets/attack_techniques/T1580/aws_ec2_dryrun_burst/aws_ec2_dryrun_burst.json
+    sourcetype: aws:cloudtrail
+    source: aws_cloudtrail
