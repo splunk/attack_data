@@ -1,0 +1,17 @@
+author: Raven Tait, Splunk
+id: 9c2314d1-32ce-4942-96a3-d748a8da7b87
+date: '2026-12-10'
+description: Generated dataset for NemesIIS (CVE-2026-142748)
+environment: attack_range
+directory: nemesiis
+mitre_technique:
+    - T1190
+datasets:
+    - name: iis
+      path: /datasets/emerging_threats/nemesiis/iis.log
+      source: ms:iis:splunk
+      sourcetype: ms:iis:splunk
+    - name: sysmon
+      path: /datasets/emerging_threats/nemesiis/sysmon.log
+      sourcetype: XmlWinEventLog
+      source: 'XmlWinEventLog:Microsoft-Windows-Sysmon/Operational'

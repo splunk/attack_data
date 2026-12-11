@@ -1,0 +1,13 @@
+author: Raven Tait, Splunk
+id: bb58f1c7-7f0d-4bf0-b06c-dcfa4b2eed42
+date: '2026-12-10'
+description: Generated dataset for IIS2Bleed (CVE-2026-145705)
+environment: attack_range
+directory: iis2bleed
+mitre_technique:
+    - T1190
+datasets:
+    - name: iis2bleed
+      path: /datasets/iis2bleed/iis.log
+      source: ms:iis:splunk
+      sourcetype: ms:iis:splunk
