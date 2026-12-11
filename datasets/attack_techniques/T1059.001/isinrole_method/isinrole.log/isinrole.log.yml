@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: 1e436412-f56c-11f1-b189-629be353806a
+date: '2026-12-11'
+description: Generated datasets for isinrole.log in attack range.
+environment: attack_range
+directory: isinrole_method
+mitre_technique:
+- T1059.001
+datasets:
+- name: isinrole.log
+  path: /datasets/attack_techniques/T1059.001/isinrole_method/isinrole.log/isinrole.log
+  sourcetype: 'XmlWinEventLog'
+  source: 'XmlWinEventLog:Microsoft-Windows-PowerShell/Operational'
