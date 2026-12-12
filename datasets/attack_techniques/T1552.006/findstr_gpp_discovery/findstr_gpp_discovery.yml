@@ -19,3 +19,7 @@ datasets:
   path: /datasets/attack_techniques/T1552.006/findstr_gpp_discovery/cisco_evm.log
   sourcetype: cisco:evm:process_activity
   source: not_applicable
+- name: windows-security_aurora_alerts
+  path: /datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-security_aurora_alerts.json
+  sourcetype: aurora-edr
+  source: aurora-edr

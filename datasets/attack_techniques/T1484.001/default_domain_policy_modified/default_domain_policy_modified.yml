@@ -12,3 +12,7 @@ datasets:
   path: /datasets/attack_techniques/T1484.001/default_domain_policy_modified/windows-security.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Security
+- name: windows-security_admon
+  path: /datasets/attack_techniques/T1484.001/default_domain_policy_modified/windows-security_admon.log
+  sourcetype: ActiveDirectory
+  source: ActiveDirectory
