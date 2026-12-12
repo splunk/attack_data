@@ -6,9 +6,11 @@ description: This search looks for arguments to certutil.exe indicating the mani
   tokens specially inside Federated environments such as Windows ADFS.
 environment: custom
 dataset:
-- https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction.raw
+- https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction.raw
+- https://media.githubusercontent.com/media/splunk/attack_data/master/datasets/attack_techniques/T1552.004/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction_wineventlog.log
 sourcetypes:
-- aws:cloudtrail
+- 'XmlWinEventLog'
+- 'WinEventLog'
 references:
 - https://attack.mitre.org/techniques/T1552/004/
 - https://us-cert.cisa.gov/ncas/alerts/aa21-008a
