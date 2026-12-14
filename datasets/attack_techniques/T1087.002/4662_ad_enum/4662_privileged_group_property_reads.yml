@@ -1,12 +1,7 @@
 author: Nasreddine Bencherchali, Splunk
 id: ddde0abb-d61f-47ec-a192-c680a314ff44
 date: '2026-12-11'
-description: >-
-  Windows Security event 4662 from actual LDAP reads of member, memberOf, and
-  description on the Attack Range Domain Admins group. Windows logged the group
-  GUID. In the resolved replay variant, only ObjectName is replaced, using the
-  distinguished name returned by Active Directory for that GUID. The description
-  read provides a negative control for membership enumeration.
+description: Windows Security event 4662 from actual LDAP reads of member, memberOf, and description on the Attack Range Domain Admins group.
 environment: attack_range
 directory: 4662_ad_enum
 datasets:
