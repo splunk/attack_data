@@ -1,0 +1,16 @@
+author: Nasreddine Bencherchali, Splunk
+id: 4993f4c6-a63a-4efa-99d8-cec944809d25
+date: '2026-12-11'
+description: >-
+  Native Cisco Secure Firewall eStreamer connection records captured in the
+  Attack Range FMC/FTD lab. The inside Windows endpoint completed TCP
+  connections to 250 isolated benchmark addresses on each of ports 21, 80,
+  443, 445, and 3389 through FTD. The fixture keeps one original connection
+  record with packets in both directions per destination and port.
+environment: attack_range
+directory: connection_event
+datasets:
+- name: connection_events_horizontal_multiport
+  path: /datasets/cisco_secure_firewall_threat_defense/connection_event/connection_events_horizontal_multiport.log
+  source: not_applicable
+  sourcetype: cisco:sfw:estreamer
