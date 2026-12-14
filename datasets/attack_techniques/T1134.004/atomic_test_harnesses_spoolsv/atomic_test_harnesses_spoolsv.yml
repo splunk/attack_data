@@ -1,0 +1,22 @@
+author: Radka Viskova, Splunk
+id: d825b80e-313c-4ba2-a53f-16955373325b
+date: '2026-12-14'
+description: >-
+  Sysmon Event ID 1 from an AWS EC2 Windows lab. AtomicTestHarnesses assigned
+  spoolsv.exe as the recorded parent for five benign process launches:
+  whoami.exe, rundll32.exe, cmd.exe, ipconfig.exe, and powershell.exe.
+  The separate negative control captures whoami.exe /user launched directly
+  from PowerShell under SYSTEM.
+environment: aws_ec2_windows_lab
+directory: atomic_test_harnesses_spoolsv
+mitre_technique:
+  - T1134.004
+datasets:
+  - name: windows-sysmon_spoolsv_positive
+    path: /datasets/attack_techniques/T1134.004/atomic_test_harnesses_spoolsv/windows-sysmon_spoolsv_positive.log
+    sourcetype: XmlWinEventLog
+    source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  - name: windows-sysmon_spoolsv_negative
+    path: /datasets/attack_techniques/T1134.004/atomic_test_harnesses_spoolsv/windows-sysmon_spoolsv_negative.log
+    sourcetype: XmlWinEventLog
+    source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
