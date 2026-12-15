@@ -1,0 +1,11 @@
+author: Nasreddine Bencherchali, Splunk
+id: 28bb072b-4133-4c64-b2bb-1a31e9544336
+date: '2026-12-11'
+description: Two native Sysmon Event ID 13 records captured in Attack Range while testing the .NET Framework ETWEnabled DWORD in the 64-bit and redirected 32-bit machine registry views.
+environment: attack_range
+directory: etw_disable
+datasets:
+- name: dotnet_etw_registry_views_sysmon
+  path: /datasets/attack_techniques/T1127/etw_disable/dotnet_etw_registry_views_sysmon.log
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  sourcetype: XmlWinEventLog

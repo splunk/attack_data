@@ -1,0 +1,15 @@
+author: Nasreddine Bencherchali, Splunk
+id: ddde0abb-d61f-47ec-a192-c680a314ff44
+date: '2026-12-11'
+description: Windows Security event 4662 from actual LDAP reads of member, memberOf, and description on the Attack Range Domain Admins group.
+environment: attack_range
+directory: 4662_ad_enum
+datasets:
+- name: 4662_privileged_group_property_reads_native
+  path: /datasets/attack_techniques/T1087.002/4662_ad_enum/4662_privileged_group_property_reads_native.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+- name: 4662_privileged_group_property_reads_resolved
+  path: /datasets/attack_techniques/T1087.002/4662_ad_enum/4662_privileged_group_property_reads_resolved.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
