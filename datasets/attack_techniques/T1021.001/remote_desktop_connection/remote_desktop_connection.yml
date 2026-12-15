@@ -10,4 +10,4 @@ datasets:
 - name: zeek_conn
   path: /datasets/attack_techniques/T1021.001/remote_desktop_connection/zeek_conn.log
   sourcetype: bro:conn:json
-  source: bro
+  source: conn.log

@@ -11,10 +11,34 @@ datasets:
   path: /datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-4688.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Security
-- name: windows-security
-  path: /datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-security.log
+- name: windows-security_sysmon_xml
+  path: "/datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-security_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: windows-security_security_auditing_xml
+  path: "/datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-security_security_auditing_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+- name: windows-security_auroraagent_xml
+  path: "/datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-security_auroraagent_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-security_kernel_process_aurora_json
+  path: "/datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-security_kernel_process_aurora_json.log"
+  sourcetype: _json
+  source: AuroraAgent
+- name: windows-security_security_auditing_aurora_json
+  path: "/datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-security_security_auditing_aurora_json.log"
+  sourcetype: _json
+  source: AuroraAgent
+- name: windows-security_systemtraceprovider_process_aurora_json
+  path: "/datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-security_systemtraceprovider_process_aurora_json.log"
+  sourcetype: _json
+  source: AuroraAgent
+- name: windows-security_sysmon_aurora_json
+  path: "/datasets/attack_techniques/T1552.006/findstr_gpp_discovery/windows-security_sysmon_aurora_json.log"
+  sourcetype: _json
+  source: AuroraAgent
 - name: cisco_evm
   path: /datasets/attack_techniques/T1552.006/findstr_gpp_discovery/cisco_evm.log
   sourcetype: cisco:evm:process_activity

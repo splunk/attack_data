@@ -1,0 +1,19 @@
+author: Splunk
+id: 0c4bf80b-e75e-42a5-9b21-666cbc8b5821
+date: '2021-07-01'
+description: Generated dataset
+environment: custom
+directory: printnightmare
+datasets:
+- name: windows-system_service_control_manager_classic
+  path: /datasets_old/attack_techniques/T1547.012/printnightmare/windows-system_service_control_manager_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog
+- name: windows-system_time_service_classic
+  path: /datasets_old/attack_techniques/T1547.012/printnightmare/windows-system_time_service_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog
+- name: windows-system_winlogon_classic
+  path: /datasets_old/attack_techniques/T1547.012/printnightmare/windows-system_winlogon_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog

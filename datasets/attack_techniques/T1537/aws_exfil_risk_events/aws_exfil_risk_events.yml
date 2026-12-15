@@ -10,5 +10,5 @@ mitre_technique:
 datasets:
 - name: aws_risk
   path: /datasets/attack_techniques/T1537/aws_exfil_risk_events/aws_risk.log
-  sourcetype: aws:cloudtrail
-  source: aws_cloudtrail
+  sourcetype: stash
+  source: aws_exfil

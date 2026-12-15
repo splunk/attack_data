@@ -10,16 +10,16 @@ datasets:
 - name: suricata_c2
   path: /datasets/attack_techniques/T1071.001/http_user_agents/suricata_c2.log
   sourcetype: suricata
-  source: suricata
+  source: not_applicable
 - name: suricata_malware
   path: /datasets/attack_techniques/T1071.001/http_user_agents/suricata_malware.log
   sourcetype: suricata
-  source: suricata
+  source: not_applicable
 - name: suricata_pua
   path: /datasets/attack_techniques/T1071.001/http_user_agents/suricata_pua.log
   sourcetype: suricata
-  source: suricata
+  source: not_applicable
 - name: suricata_rmm
   path: /datasets/attack_techniques/T1071.001/http_user_agents/suricata_rmm.log
   sourcetype: suricata
-  source: suricata
+  source: not_applicable

@@ -10,5 +10,5 @@ mitre_technique:
 datasets:
 - name: azure-activity
   path: /datasets/attack_techniques/T1078.004/azure_automation_runbook/azure-activity.log
-  sourcetype: azure:monitor:aad
-  source: azure
+  sourcetype: mscs:azure:audit
+  source: mscs:azure:audit

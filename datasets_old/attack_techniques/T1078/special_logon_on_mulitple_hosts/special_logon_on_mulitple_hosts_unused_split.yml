@@ -1,0 +1,43 @@
+author: Mauricio Velazco
+id: 8f19c23e-dc25-477a-8509-eca74a4a0a1f
+date: '2023-03-27'
+description: Manually executed PowerSploit's commandlet Invoke-ShareFinder with a
+  domain admin to discover network file shares and check access in an Active Directory
+  network that has more than 50 hosts.
+environment: attack_range
+directory: special_logon_on_mulitple_hosts
+mitre_technique:
+- T1078
+datasets:
+- name: windows-security_sysmon_xml
+  path: /datasets_old/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security_sysmon_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: windows-security_lsasrv_aurora_json
+  path: /datasets_old/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security_lsasrv_aurora_json.log
+  sourcetype: _json
+  source: AuroraAgent
+- name: windows-security_auroraagent_xml
+  path: /datasets_old/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security_auroraagent_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-security_powershell_xml
+  path: /datasets_old/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security_powershell_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
+- name: windows-security_powershell_aurora_json
+  path: /datasets_old/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security_powershell_aurora_json.log
+  sourcetype: _json
+  source: AuroraAgent
+- name: windows-security_service_control_manager_xml
+  path: /datasets_old/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security_service_control_manager_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:System
+- name: windows-security_kernel_process_aurora_json
+  path: /datasets_old/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security_kernel_process_aurora_json.log
+  sourcetype: _json
+  source: AuroraAgent
+- name: windows-security_activedirectory_domainservice_classic
+  path: /datasets_old/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security_activedirectory_domainservice_classic.log
+  sourcetype: WinEventLog
+  source: WinEventLog:Directory Service

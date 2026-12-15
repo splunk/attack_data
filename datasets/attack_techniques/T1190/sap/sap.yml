@@ -14,4 +14,4 @@ datasets:
 - name: suricata_sapnetweaver
   path: /datasets/attack_techniques/T1190/sap/suricata_sapnetweaver.log
   sourcetype: suricata
-  source: suricata
+  source: not_applicable

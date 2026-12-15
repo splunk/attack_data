@@ -1,0 +1,22 @@
+author: Mauricio Velazco
+id: abbde58c-ba91-477b-966c-5c76be9220c8
+date: '2023-04-21'
+description: Manually leverage PowerView to enumerate for active directory access
+  control lists.
+environment: attack_range
+directory: powerview_acl_enumeration
+mitre_technique:
+- T1078.002
+datasets:
+- name: windows-powershell_sysmon_xml
+  path: /datasets_old/attack_techniques/T1078.002/powerview_acl_enumeration/windows-powershell_sysmon_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: windows-powershell_security_auditing_xml
+  path: /datasets_old/attack_techniques/T1078.002/powerview_acl_enumeration/windows-powershell_security_auditing_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+- name: windows-powershell_auroraagent_xml
+  path: /datasets_old/attack_techniques/T1078.002/powerview_acl_enumeration/windows-powershell_auroraagent_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application

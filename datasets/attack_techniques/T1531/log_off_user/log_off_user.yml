@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: e2361596-b945-11ef-8789-acde48001122
+date: '2024-12-13'
+description: Generated datasets for log off user in attack range.
+environment: attack_range
+# references:
+# - https://devblogs.microsoft.com/scripting/automating-quser-through-powershell/
+directory: log_off_user
+datasets:
+- name: pwh_quser_logoff
+  path: /datasets/attack_techniques/T1531/log_off_user/pwh_quser_logoff.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational

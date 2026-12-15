@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: 34ed469f-1ce6-4bff-99ff-c1bc9d8f260d
+date: '2026-03-06'
+description: Generated datasets for mpcmdrun remove in attack range.
+environment: attack_range
+directory: mpcmdrun_remove
+mitre_technique:
+- T1562.001
+datasets:
+- name: mpcmdrun_remove_security_auditing_xml
+  path: /datasets_old/attack_techniques/T1562.001/mpcmdrun_remove/mpcmdrun_remove_security_auditing_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security

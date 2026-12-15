@@ -9,7 +9,7 @@ directory: special_logon_on_mulitple_hosts
 mitre_technique:
 - T1078
 datasets:
-- name: windows-security
-  path: /datasets/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security.log
+- name: windows-security_security_auditing_xml
+  path: "/datasets/attack_techniques/T1078/special_logon_on_mulitple_hosts/windows-security_security_auditing_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Security

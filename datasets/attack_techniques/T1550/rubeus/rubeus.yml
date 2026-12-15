@@ -7,6 +7,10 @@ directory: rubeus
 mitre_technique:
 - T1550
 datasets:
+- name: windows-security
+  path: /datasets/attack_techniques/T1550/rubeus/windows-security.log
+  sourcetype: WinEventLog
+  source: WinEventLog:Security
 - name: windows-sysmon
   path: /datasets/attack_techniques/T1550/rubeus/windows-sysmon.log
   sourcetype: XmlWinEventLog

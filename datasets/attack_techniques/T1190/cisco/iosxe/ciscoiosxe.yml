@@ -1,0 +1,14 @@
+author: Michael Haag, Splunk
+id: ba4d2281-c860-411d-b6cb-1b7cd6965a20
+date: '2023-10-17'
+description: Attack data related to CVE-2023-20198
+environment: attack_range
+# references:
+#   - https://attack.mitre.org/techniques/T1190
+#   - https://blog.talosintelligence.com/active-exploitation-of-cisco-ios-xe-software/
+directory: iosxe
+datasets:
+- name: ciscocve202320198
+  path: /datasets/attack_techniques/T1190/cisco/iosxe/ciscocve202320198.log
+  sourcetype: suricata
+  source: not_applicable

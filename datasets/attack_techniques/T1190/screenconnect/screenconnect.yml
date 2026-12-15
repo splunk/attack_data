@@ -8,15 +8,19 @@ directory: screenconnect
 mitre_technique:
 - T1190
 datasets:
+- name: 4663_connectwise_aspx_app_extensions
+  path: /datasets/attack_techniques/T1190/screenconnect/4663_connectwise_aspx_app_extensions.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
 - name: sysmon_app_extensions
   path: /datasets/attack_techniques/T1190/screenconnect/sysmon_app_extensions.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: nginx_screenconnect
   path: /datasets/attack_techniques/T1190/screenconnect/nginx_screenconnect.log
-  sourcetype: nginx:plus:access
-  source: nginx
+  sourcetype: nginx:plus:kv
+  source: nginx:plus:kv
 - name: connectwise_auth_suricata
   path: /datasets/attack_techniques/T1190/screenconnect/connectwise_auth_suricata.log
-  sourcetype: linux_secure
-  source: linux_secure
+  sourcetype: suricata
+  source: not_applicable

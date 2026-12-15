@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: tomcat_nginx_access
   path: /datasets/attack_techniques/T1190/tomcat/tomcat_nginx_access.log
-  sourcetype: nginx:plus:access
+  sourcetype: nginx:plus:kv
   source: nginx

@@ -12,4 +12,4 @@ datasets:
 - name: azuread
   path: /datasets/attack_techniques/T1110.001/azure_ad_successful_authentication_from_different_ips/azuread.log
   sourcetype: azure:monitor:aad
-  source: azure
+  source: Azure AD

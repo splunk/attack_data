@@ -1,0 +1,11 @@
+author: Splunk
+id: 67bce859-5a52-485e-b143-5d53d6c45154
+date: '2023-11-22'
+description: Generated dataset
+environment: custom
+directory: splunk
+datasets:
+- name: splunk_rce_via_user_xslt_splunkd_ui_access
+  path: /datasets/attack_techniques/T1210/splunk/splunk_rce_via_user_xslt_splunkd_ui_access.log
+  sourcetype: splunkd_ui_access
+  source: /opt/splunk/var/log/splunk/splunkd_ui_access.log

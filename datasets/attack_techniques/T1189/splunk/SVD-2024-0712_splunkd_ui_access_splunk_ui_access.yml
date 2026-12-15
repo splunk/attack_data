@@ -1,0 +1,11 @@
+author: Splunk
+id: 9bd1d1ef-d0f2-45f6-8018-9627384d7c32
+date: '2024-07-01'
+description: Generated dataset
+environment: custom
+directory: splunk
+datasets:
+- name: SVD-2024-0712_splunkd_ui_access_splunk_ui_access
+  path: /datasets/attack_techniques/T1189/splunk/SVD-2024-0712_splunkd_ui_access_splunk_ui_access.log
+  sourcetype: splunkd_ui_access
+  source: /opt/splunk/var/log/splunk/splunkd_ui_access.log

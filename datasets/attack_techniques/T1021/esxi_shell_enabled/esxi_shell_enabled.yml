@@ -10,4 +10,4 @@ datasets:
 - name: vmw-syslog
   path: /datasets/attack_techniques/T1021/esxi_shell_enabled/esxi_shell_enabled.log
   sourcetype: vmw-syslog
-  source: vmw-syslog
+  source: vmware:esxlog

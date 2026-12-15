@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: kubernetes_audit_cron_job_creation-json
   path: /datasets/attack_techniques/T1053.007/kubernetes_audit_cron_job_creation/kubernetes_audit_cron_job_creation.json
-  sourcetype: __json
+  sourcetype: _json
   source: kubernetes

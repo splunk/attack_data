@@ -1,0 +1,15 @@
+author: Steven Dick
+id: fcb9a608-5ccd-4106-a277-089d03277b0d
+date: '2025-02-10'
+description: 'Sample events for CompatTelRunner abuse.'
+environment: attack_range
+# references:
+# - https://attack.mitre.org/techniques/T1546/
+# - https://scythe.io/threat-thursday/windows-telemetry-persistence
+# - https://www.trustedsec.com/blog/abusing-windows-telemetry-for-persistence
+directory: compattelrunner_abuse
+datasets:
+- name: compattelrunner_abuse
+  path: /datasets/attack_techniques/T1546/compattelrunner_abuse/compattelrunner_abuse.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

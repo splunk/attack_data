@@ -9,6 +9,10 @@ directory: auditpol_tampering
 mitre_technique:
 - T1562.002
 datasets:
+- name: auditpol_tampering_security
+  path: /datasets/attack_techniques/T1562.002/auditpol_tampering/auditpol_tampering_security.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
 - name: auditpol_tampering_sysmon
   path: /datasets/attack_techniques/T1562.002/auditpol_tampering/auditpol_tampering_sysmon.log
   sourcetype: XmlWinEventLog

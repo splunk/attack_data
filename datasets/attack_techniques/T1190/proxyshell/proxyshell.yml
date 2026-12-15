@@ -7,6 +7,14 @@ directory: proxyshell
 mitre_technique:
 - T1190
 datasets:
+- name: proxyshell
+  path: /datasets/attack_techniques/T1190/proxyshell/proxyshell.log
+  sourcetype: ms:iis:splunk
+  source: ms:iis:splunk
+- name: proxyshell-risk
+  path: /datasets/attack_techniques/T1190/proxyshell/proxyshell-risk.log
+  sourcetype: stash
+  source: proxyshell
 - name: msexchangehmworker_windows-sysmon
   path: /datasets/attack_techniques/T1190/proxyshell/msexchangehmworker_windows-sysmon.log
   sourcetype: XmlWinEventLog

@@ -1,0 +1,37 @@
+author: Mauricio Velazco
+id: 3f33435e-cb87-4d9b-a089-6cfc27bfd6cf
+date: '2022-04-06'
+description: Added a new user to the DnsAdmins active directory group.
+environment: attack_range
+directory: dnsadmins_member_added
+mitre_technique:
+- T1098
+datasets:
+- name: windows-security_service_control_manager_xml
+  path: /datasets_old/attack_techniques/T1098/dnsadmins_member_added/windows-security_service_control_manager_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:System
+- name: windows-security_sysmon_xml
+  path: /datasets_old/attack_techniques/T1098/dnsadmins_member_added/windows-security_sysmon_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: windows-security_kernel_process_aurora_json
+  path: /datasets_old/attack_techniques/T1098/dnsadmins_member_added/windows-security_kernel_process_aurora_json.log
+  sourcetype: _json
+  source: AuroraAgent
+- name: windows-security_auroraagent_xml
+  path: /datasets_old/attack_techniques/T1098/dnsadmins_member_added/windows-security_auroraagent_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-security_activedirectory_admon
+  path: /datasets_old/attack_techniques/T1098/dnsadmins_member_added/windows-security_activedirectory_admon.log
+  sourcetype: ActiveDirectory
+  source: ActiveDirectory
+- name: windows-security_grouppolicy_xml
+  path: /datasets_old/attack_techniques/T1098/dnsadmins_member_added/windows-security_grouppolicy_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:System
+- name: windows-security_scecli_xml
+  path: /datasets_old/attack_techniques/T1098/dnsadmins_member_added/windows-security_scecli_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application

@@ -1,0 +1,13 @@
+author: Patrick Bareiss, Splunk
+id: cedfb08c-b322-4f9a-b84c-da905af05837
+date: '2021-12-14'
+description: Manual generation of attack data related to Log4j with network logs
+environment: attack_range
+# references:
+# - https://attack.mitre.org/techniques/T1190
+directory: log4j_network_logs
+datasets:
+- name: log4j_network_logs
+  path: /datasets/attack_techniques/T1190/log4j_network_logs/log4j_network_logs.log
+  sourcetype: stream:ip
+  source: stream:Splunk_IP

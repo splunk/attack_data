@@ -1,0 +1,15 @@
+author: Splunk
+id: eabd405a-6061-4af9-b6cc-8af9f3e565b7
+date: '2021-08-26'
+description: Generated dataset
+environment: custom
+directory: pwd_policy_discovery
+datasets:
+- name: windows-system_service_control_manager_classic
+  path: /datasets_old/attack_techniques/T1201/pwd_policy_discovery/windows-system_service_control_manager_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog
+- name: windows-system_lfsvc_classic
+  path: /datasets_old/attack_techniques/T1201/pwd_policy_discovery/windows-system_lfsvc_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog

@@ -1,0 +1,14 @@
+author: Raven Tait, Splunk
+id: 9bcef54d-c9c2-4fd8-b035-eef930a9d118
+date: '2026-04-01'
+description: Generated datasets for Windows Binary Executed within 7zip in attack
+  range.
+environment: attack_range
+directory: snapattack
+mitre_technique:
+- T1204.002
+datasets:
+- name: snapattack_security_auditing_xml
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+  path: /datasets_old/attack_techniques/T1204.002/snapattack/snapattack_security_auditing_xml.log

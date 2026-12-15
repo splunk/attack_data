@@ -1,0 +1,11 @@
+author: Splunk
+id: f1bf4578-b2e7-44cc-8e86-7585329eb92a
+date: '2025-01-20'
+description: Generated dataset
+environment: custom
+directory: github_created_self_hosted_runner
+datasets:
+- name: github
+  path: /datasets/attack_techniques/T1562.001/github_created_self_hosted_runner/github.json
+  sourcetype: httpevent
+  source: http:github

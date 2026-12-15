@@ -12,3 +12,11 @@ datasets:
   path: /datasets/attack_techniques/T1003.002/serioussam/windows-xml.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Security
+- name: windows-security
+  path: /datasets/attack_techniques/T1003.002/serioussam/windows-security.log
+  sourcetype: WinEventLog:Security
+  source: WinEventLog:Security
+- name: windows-powershell
+  path: /datasets/attack_techniques/T1003.002/serioussam/windows-powershell.log
+  sourcetype: WinEventLog:Microsoft-Windows-PowerShell/Operational
+  source: WinEventLog:Microsoft-Windows-PowerShell/Operational

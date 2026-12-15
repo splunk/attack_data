@@ -1,0 +1,11 @@
+author: Splunk
+id: 086ee8fa-115b-4ad2-aa67-bd41cc0e569e
+date: '2021-04-19'
+description: Generated dataset
+environment: custom
+directory: tasksched
+datasets:
+- name: windows-security
+  path: /datasets/attack_techniques/T1053.005/tasksched/windows-security.log
+  sourcetype: WinEventLog
+  source: WinEventLog:Security

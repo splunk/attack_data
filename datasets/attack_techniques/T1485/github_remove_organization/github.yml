@@ -1,0 +1,11 @@
+author: Splunk
+id: f9f55416-1e12-44e0-b94c-3481e8b291e4
+date: '2025-01-16'
+description: Generated dataset
+environment: custom
+directory: github_remove_organization
+datasets:
+- name: github
+  path: /datasets/attack_techniques/T1485/github_remove_organization/github.json
+  sourcetype: httpevent
+  source: http:github

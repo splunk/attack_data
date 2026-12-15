@@ -1,0 +1,11 @@
+author: Splunk
+id: c6135b99-ad9b-44e3-be5f-1de797bbe9a0
+date: '2024-10-07'
+description: Generated dataset
+environment: custom
+directory: pswa
+datasets:
+- name: 4648_4624_pswa_pool
+  path: /datasets/attack_techniques/T1190/pswa/4648_4624_pswa_pool.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security

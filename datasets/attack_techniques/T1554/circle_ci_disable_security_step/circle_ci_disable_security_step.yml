@@ -1,0 +1,13 @@
+author: Patrick Bareiss
+id: 2bcdcfa4-dbd2-41ee-b5ca-e6ec544bc85e
+date: '2021-09-01'
+description: Manual generation of attack data by disabling a security step in Circle CI.
+environment: attack_range
+# references:
+# - https://attack.mitre.org/techniques/T1554
+directory: circle_ci_disable_security_step
+datasets:
+- name: circle_ci_disable_security_step
+  path: /datasets/attack_techniques/T1554/circle_ci_disable_security_step/circle_ci_disable_security_step.json
+  sourcetype: circleci
+  source: not_applicable

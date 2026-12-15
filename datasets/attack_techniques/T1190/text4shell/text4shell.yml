@@ -10,5 +10,5 @@ mitre_technique:
 datasets:
 - name: text4shell_nginx
   path: /datasets/attack_techniques/T1190/text4shell/text4shell_nginx.log
-  sourcetype: nginx:plus:access
-  source: nginx
+  sourcetype: nginx:plus:kv
+  source: nginx:plus:kv

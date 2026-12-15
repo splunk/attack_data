@@ -10,4 +10,4 @@ datasets:
 - name: vmw-syslog
   path: /datasets/attack_techniques/T1078/esxi_stolen_root_account/esxi_stolen_root_account.log
   sourcetype: vmw-syslog
-  source: vmw-syslog
+  source: vmware:esxlog

@@ -7,7 +7,11 @@ directory: aws_new_mfa_method_registered_for_user
 mitre_technique:
 - T1556.006
 datasets:
+- name: cloudtrail
+  path: /datasets/attack_techniques/T1556.006/aws_new_mfa_method_registered_for_user/cloudtrail.json
+  sourcetype: aws:cloudtrail
+  source: aws_cloudtrail
 - name: asl_ocsf_cloudtrail-json
   path: /datasets/attack_techniques/T1556.006/aws_new_mfa_method_registered_for_user/asl_ocsf_cloudtrail.json
-  sourcetype: aws:cloudtrail:lake
+  sourcetype: aws:asl
   source: aws_asl

@@ -11,4 +11,4 @@ datasets:
 - name: suricata_junos_cvemegazord
   path: /datasets/attack_techniques/T1190/juniper/suricata_junos_cvemegazord.log
   sourcetype: suricata
-  source: suricata
+  source: not_applicable

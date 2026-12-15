@@ -1,0 +1,15 @@
+author: Mauricio Velazco
+id: cc9b2631-efc9-11eb-926b-550bf0943fbb
+date: '2021-04-20'
+description: 'Automated generation of attack data using PurpleSharp: Kerberos Password
+  Spraying with 20 random domain users'
+environment: attack_range + badblood
+# references:
+# - https://attack.mitre.org/techniques/T1110/003/
+# - https://github.com/mvelazc0/PurpleSharp
+directory: purplesharp_multiple_users_from_process
+datasets:
+- name: windows-security
+  path: /datasets/attack_techniques/T1110.003/purplesharp_multiple_users_from_process/windows-security.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable

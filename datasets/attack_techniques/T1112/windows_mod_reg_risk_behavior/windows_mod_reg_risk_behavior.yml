@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: 44f7093a-bab7-4cfa-96e1-996f186595e0
+date: '2023-06-15'
+description: Generated datasets for windows mod reg risk behavior in attack range.
+environment: attackrange
+# references:
+# - https://www.splunk.com/en_us/blog/security/-applocker-rules-as-defense-evasion-complete-analysis.html
+directory: windows_mod_reg_risk_behavior
+datasets:
+- name: modify_reg_risk
+  path: /datasets/attack_techniques/T1112/windows_mod_reg_risk_behavior/modify_reg_risk.log
+  sourcetype: stash
+  source: mod_reg

@@ -10,10 +10,14 @@ directory: headlessbrowser
 mitre_technique:
 - T1185
 datasets:
-- name: headless_mockbin
-  path: /datasets/attack_techniques/T1185/headlessbrowser/headless_mockbin.log
+- name: headless_mockbin_sysmon_xml
+  path: "/datasets/attack_techniques/T1185/headlessbrowser/headless_mockbin_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: headless_mockbin_security_auditing_xml
+  path: "/datasets/attack_techniques/T1185/headlessbrowser/headless_mockbin_security_auditing_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
 - name: cisco_evm
   path: /datasets/attack_techniques/T1185/headlessbrowser/cisco_evm.log
   sourcetype: cisco:evm:process_activity

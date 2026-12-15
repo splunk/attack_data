@@ -22,7 +22,6 @@ on:
 permissions:
   contents: read
   issues: write
-  pull-requests: write
 
 jobs:
   validate-attack-data:
@@ -51,47 +50,6 @@ jobs:
           python bin/validate.py
         env:
           PYTHONPATH: ${{ github.workspace }}/bin
-
-      # PR-specific success/failure handling
-      - name: Comment PR on validation failure
-        if: failure() && github.event_name == 'pull_request'
-        uses: actions/github-script@v9
-        with:
-          script: |
-            const { owner, repo, number } = context.issue;
-
-            const body = `❌ **Attack Data Validation Failed**
-
-            The YAML files in this PR do not pass validation. Please check the workflow logs for detailed error messages and fix the issues before merging.
-
-            [View workflow run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})`;
-
-            await github.rest.issues.createComment({
-              owner,
-              repo,
-              issue_number: number,
-              body: body
-            });
-
-      - name: Comment PR on validation success
-        if: success() && github.event_name == 'pull_request'
-        uses: actions/github-script@v9
-        with:
-          script: |
-            const { owner, repo, number } = context.issue;
-
-            const body = `✅ **Attack Data Validation Passed**
-
-            All YAML files in this PR have been successfully validated against the schema.
-
-            Ready for review and merge! 🚀`;
-
-            await github.rest.issues.createComment({
-              owner,
-              repo,
-              issue_number: number,
-              body: body
-            });
 
       # Push-specific failure handling (create issue)
       - name: Create issue on validation failure (Push)

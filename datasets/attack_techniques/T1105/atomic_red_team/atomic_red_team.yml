@@ -8,6 +8,14 @@ directory: atomic_red_team
 mitre_technique:
 - T1105
 datasets:
+- name: winrar
+  path: /datasets/attack_techniques/T1105/atomic_red_team/winrar.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: curl-linux-sysmon
+  path: /datasets/attack_techniques/T1105/atomic_red_team/curl-linux-sysmon.log
+  sourcetype: sysmon:linux
+  source: Syslog:Linux-Sysmon/Operational
 - name: T1105_explorer-windows-security
   path: /datasets/attack_techniques/T1105/atomic_red_team/T1105_explorer-windows-security.log
   sourcetype: XmlWinEventLog
@@ -20,10 +28,14 @@ datasets:
   path: /datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon_curl.log
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-- name: windows-sysmon
-  path: /datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon.log
+- name: windows-sysmon_sysmon_xml
+  path: "/datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: windows-sysmon_security_auditing_xml
+  path: "/datasets/attack_techniques/T1105/atomic_red_team/windows-sysmon_security_auditing_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
 - name: cisco_evm_windows_curl_download_to_suspicious_path
   path: /datasets/attack_techniques/T1105/atomic_red_team/cisco_evm_windows_curl_download_to_suspicious_path.log
   sourcetype: cisco:evm:process_activity

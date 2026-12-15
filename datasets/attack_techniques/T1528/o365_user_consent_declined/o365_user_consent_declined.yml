@@ -10,5 +10,5 @@ mitre_technique:
 datasets:
 - name: o365_user_consent_declined
   path: /datasets/attack_techniques/T1528/o365_user_consent_declined/o365_user_consent_declined.log
-  sourcetype: o365:management:activity
+  sourcetype: o365:graph:api
   source: o365

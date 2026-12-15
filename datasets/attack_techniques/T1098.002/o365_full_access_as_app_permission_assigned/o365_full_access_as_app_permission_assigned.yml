@@ -11,4 +11,4 @@ datasets:
 - name: o365_full_access_as_app_permission_assigned
   path: /datasets/attack_techniques/T1098.002/o365_full_access_as_app_permission_assigned/o365_full_access_as_app_permission_assigned.log
   sourcetype: o365:management:activity
-  source: o365
+  source: o365:management:activity

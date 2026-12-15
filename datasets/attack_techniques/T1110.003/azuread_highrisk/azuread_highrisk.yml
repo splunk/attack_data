@@ -13,4 +13,4 @@ datasets:
 - name: azure-audit
   path: /datasets/attack_techniques/T1110.003/azuread_highrisk/azure-audit.log
   sourcetype: azure:monitor:aad
-  source: azure
+  source: Azure AD

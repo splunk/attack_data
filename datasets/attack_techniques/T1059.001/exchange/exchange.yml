@@ -10,8 +10,8 @@ mitre_technique:
 datasets:
 - name: msexchangemanagement
   path: /datasets/attack_techniques/T1059.001/exchange/msexchangemanagement.log
-  sourcetype: MSExchange:Management
-  source: MSExchange:Management
+  sourcetype: MSExchange:management
+  source: WinEventLog:MSExchange Management
 - name: windows-powershell
   path: /datasets/attack_techniques/T1059.001/exchange/windows-powershell.log
   sourcetype: XmlWinEventLog

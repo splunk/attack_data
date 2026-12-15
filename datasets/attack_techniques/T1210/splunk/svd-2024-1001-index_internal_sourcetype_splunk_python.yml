@@ -1,0 +1,11 @@
+author: Splunk
+id: cc3a9113-de84-469a-8b8c-1a572d97ed1c
+date: '2025-01-29'
+description: Generated dataset
+environment: custom
+directory: splunk
+datasets:
+- name: svd-2024-1001-index_internal_sourcetype_splunk_python
+  path: /datasets/attack_techniques/T1210/splunk/svd-2024-1001-index_internal_sourcetype_splunk_python.log
+  sourcetype: splunk_python
+  source: D:\\Program Files\\Splunk\\var\\log\\splunk\\python.log

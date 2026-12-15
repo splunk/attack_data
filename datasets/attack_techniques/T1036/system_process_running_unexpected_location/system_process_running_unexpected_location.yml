@@ -1,0 +1,21 @@
+author: Jose Hernandez
+id: cc9b25f6-efc9-11eb-926b-550bf0943fbb
+date: '2022-10-13'
+description: Running sensative processes outside \windows\system32
+environment: attack_range
+# references:
+# - https://attack.mitre.org/techniques/T1036
+directory: system_process_running_unexpected_location
+datasets:
+- name: windows-security
+  path: /datasets/attack_techniques/T1036/system_process_running_unexpected_location/windows-security.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable
+- name: dotnet_lolbin-windows-security
+  path: /datasets/attack_techniques/T1036/system_process_running_unexpected_location/dotnet_lolbin-windows-security.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable
+- name: lolbas_dataset
+  path: /datasets/attack_techniques/T1036/system_process_running_unexpected_location/lolbas_dataset.log
+  sourcetype: WinEventLog:Security
+  source: not_applicable

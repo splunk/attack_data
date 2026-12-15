@@ -1,0 +1,21 @@
+author: Mauricio Velazco
+id: 30ca5b02-2a02-4a24-832d-316beea44cbd
+date: '2024-02-21'
+description: Disabled multiple users using a PowerShell script.
+environment: attack_range
+directory: windows_multiple_accounts_disabled
+mitre_technique:
+- T1098
+datasets:
+- name: windows_multiple_accounts_disabled_sysmon_xml
+  path: /datasets_old/attack_techniques/T1098/windows_multiple_accounts_disabled/windows_multiple_accounts_disabled_sysmon_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: windows_multiple_accounts_disabled_powershell_xml
+  path: /datasets_old/attack_techniques/T1098/windows_multiple_accounts_disabled/windows_multiple_accounts_disabled_powershell_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
+- name: windows_multiple_accounts_disabled_activedirectory_admon
+  path: /datasets_old/attack_techniques/T1098/windows_multiple_accounts_disabled/windows_multiple_accounts_disabled_activedirectory_admon.log
+  sourcetype: ActiveDirectory
+  source: ActiveDirectory

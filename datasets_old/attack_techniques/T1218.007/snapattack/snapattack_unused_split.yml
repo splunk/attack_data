@@ -1,0 +1,14 @@
+author: Raven Tait, Splunk
+id: d5abaefb-5ba7-4526-9330-948aaa709191
+date: '2026-04-01'
+description: Generated datasets for Windows Possible FileSystem Privilege Escalation
+  in attack range.
+environment: attack_range
+directory: snapattack
+mitre_technique:
+- T1218.007
+datasets:
+- name: snapattack_security_auditing_xml
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+  path: /datasets_old/attack_techniques/T1218.007/snapattack/snapattack_security_auditing_xml.log

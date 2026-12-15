@@ -9,8 +9,8 @@ mitre_technique:
 datasets:
 - name: authkey_linux-sysmon
   path: /datasets/attack_techniques/T1098.004/ssh_authorized_keys/authkey_linux-sysmon.log
-  sourcetype: linux_secure
-  source: linux_secure
+  sourcetype: sysmon:linux
+  source: Syslog:Linux-Sysmon/Operational
 - name: sysmon_linux
   path: /datasets/attack_techniques/T1098.004/ssh_authorized_keys/sysmon_linux.log
   sourcetype: sysmon:linux

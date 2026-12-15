@@ -10,6 +10,10 @@ directory: atomic_red_team
 mitre_technique:
 - T1053.005
 datasets:
+- name: pwsh_scheduledtask
+  path: /datasets/attack_techniques/T1053.005/atomic_red_team/pwsh_scheduledtask.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
 - name: 4698_windows-security
   path: /datasets/attack_techniques/T1053.005/atomic_red_team/4698_windows-security.log
   sourcetype: XmlWinEventLog

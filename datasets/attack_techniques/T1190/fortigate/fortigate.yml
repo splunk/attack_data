@@ -1,0 +1,17 @@
+author: Michael Haag, Splunk
+id: 6488cb0f-595d-4cdb-a2f7-d75885b96089
+date: '2022-10-15'
+description: Attack data related to Fortinet CVE-2022-40684
+environment: attack_range
+# references:
+#   - https://attack.mitre.org/techniques/T1190
+directory: fortigate
+datasets:
+- name: fortinetcve202240684
+  path: /datasets/attack_techniques/T1190/fortigate/fortinetcve202240684.log
+  sourcetype: pan:threat
+  source: not_applicable
+- name: web_fortinetnac
+  path: /datasets/attack_techniques/T1190/fortigate/web_fortinetnac.log
+  sourcetype: pan:threat
+  source: not_applicable

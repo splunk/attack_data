@@ -1,0 +1,11 @@
+author: Splunk
+id: 3750a55b-ee4a-479f-b81c-fa284919d1dc
+date: '2024-09-30'
+description: Generated dataset
+environment: custom
+directory: pswa
+datasets:
+- name: iis_pswaaccess
+  path: /datasets/attack_techniques/T1190/pswa/iis_pswaaccess.log
+  sourcetype: ms:iis:splunk
+  source: ms:iis:splunk

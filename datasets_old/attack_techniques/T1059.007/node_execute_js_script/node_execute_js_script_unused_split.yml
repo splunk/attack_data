@@ -1,0 +1,14 @@
+author: Onur Mustafa Erdogan, Splunk
+id: 8dd91b9d-f346-4344-b233-5ddd50e9e945
+date: '2026-09-16'
+description: Dataset generated in attack range for the attack technique of executing
+  JavaScript scripts using Node.js.
+environment: attack_range
+directory: node_execute_js_script
+mitre_technique:
+- T1059.007
+datasets:
+- name: node_execute_js_script_security_auditing_xml
+  path: /datasets_old/attack_techniques/T1059.007/node_execute_js_script/node_execute_js_script_security_auditing_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security

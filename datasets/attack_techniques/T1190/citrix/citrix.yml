@@ -7,10 +7,22 @@ directory: citrix
 mitre_technique:
 - T1190
 datasets:
+- name: cve-2023-4966-citrix
+  path: /datasets/attack_techniques/T1190/citrix/cve-2023-4966-citrix.log
+  sourcetype: suricata
+  source: not_applicable
+- name: citrix-cve_2023_24489
+  path: /datasets/attack_techniques/T1190/citrix/citrix-cve_2023_24489.log
+  sourcetype: suricata
+  source: not_applicable
+- name: citrix-cve20233519
+  path: /datasets/attack_techniques/T1190/citrix/citrix-cve20233519.log
+  sourcetype: pan:threat
+  source: not_applicable
 - name: suricata_citrixbleed2
   path: /datasets/attack_techniques/T1190/citrix/suricata_citrixbleed2.log
   sourcetype: suricata
-  source: suricata
+  source: not_applicable
 - name: nginx_kv_citrixbleed2_startwebview
   path: /datasets/attack_techniques/T1190/citrix/nginx_kv_citrixbleed2_startwebview.log
   sourcetype: nginx:plus:access

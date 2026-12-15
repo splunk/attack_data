@@ -8,7 +8,7 @@ directory: rapid_authentication_multiple_hosts
 mitre_technique:
 - T1135
 datasets:
-- name: windows-security
-  path: /datasets/attack_techniques/T1135/rapid_authentication_multiple_hosts/windows-security.log
+- name: windows-security_security_auditing_xml
+  path: "/datasets/attack_techniques/T1135/rapid_authentication_multiple_hosts/windows-security_security_auditing_xml.log"
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  source: XmlWinEventLog:Security

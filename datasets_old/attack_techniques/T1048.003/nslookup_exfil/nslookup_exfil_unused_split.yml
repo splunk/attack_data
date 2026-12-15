@@ -1,0 +1,17 @@
+author: Teoderick Contreras
+id: e350ac26-23af-4a9c-87af-4628218824fa
+date: '2022-06-03'
+description: Generated datasets for nslookup exfil in attack range.
+environment: attack_range
+directory: nslookup_exfil
+mitre_technique:
+- T1048.003
+datasets:
+- name: windows-sysmon_kernel_general_classic
+  path: /datasets_old/attack_techniques/T1048.003/nslookup_exfil/windows-sysmon_kernel_general_classic.log
+  sourcetype: WinEventLog
+  source: WinEventLog:System
+- name: windows-sysmon_configureremotingforansible_ps1_classic
+  path: /datasets_old/attack_techniques/T1048.003/nslookup_exfil/windows-sysmon_configureremotingforansible_ps1_classic.log
+  sourcetype: WinEventLog
+  source: WinEventLog:Application

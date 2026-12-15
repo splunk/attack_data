@@ -10,4 +10,4 @@ datasets:
 - name: windows-xml
   path: /datasets/attack_techniques/T1070.001/suspicious_event_log_service_behavior/windows-xml.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:Microsoft-Windows-Eventlog
+  source: XmlWinEventLog:Security

@@ -10,4 +10,4 @@ datasets:
 - name: microsoft_intune_bulk_wipe
   path: /datasets/attack_techniques/T1561.001/microsoft_intune_bulk_wipe/microsoft_intune_bulk_wipe.log
   sourcetype: azure:monitor:activity
-  source: not_applicable
+  source: Azure AD

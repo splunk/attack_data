@@ -1,0 +1,13 @@
+author: Raven Tait, Splunk
+id: d82f0903-47a0-476f-a4fe-4eed4723db40
+date: '2026-04-01'
+description: Generated datasets for Windows Level Powershell Installer in attack range.
+environment: attack_range
+directory: snapattack
+mitre_technique:
+- T1219
+datasets:
+- name: snapattack_security_auditing_xml
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+  path: /datasets_old/attack_techniques/T1219/snapattack/snapattack_security_auditing_xml.log

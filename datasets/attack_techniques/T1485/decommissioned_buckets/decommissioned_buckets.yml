@@ -11,6 +11,14 @@ directory: decommissioned_buckets
 mitre_technique:
 - T1485
 datasets:
+- name: dns
+  path: /datasets/attack_techniques/T1485/decommissioned_buckets/dns.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: cloudtrail
+  path: /datasets/attack_techniques/T1485/decommissioned_buckets/cloudtrail.json
+  sourcetype: aws:cloudtrail
+  source: cloudtrail
 - name: web_cloudfront_access
   path: /datasets/attack_techniques/T1485/decommissioned_buckets/web_cloudfront_access.log
   source: aws_cloudfront_accesslogs

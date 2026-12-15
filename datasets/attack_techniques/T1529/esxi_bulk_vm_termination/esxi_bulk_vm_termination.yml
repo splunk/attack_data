@@ -10,4 +10,4 @@ datasets:
 - name: vmw-syslog
   path: /datasets/attack_techniques/T1529/esxi_bulk_vm_termination/esxi_bulk_vm_termination.log
   sourcetype: vmw-syslog
-  source: vmw-syslog
+  source: vmware:esxlog

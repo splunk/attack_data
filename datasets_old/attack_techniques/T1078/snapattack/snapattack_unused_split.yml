@@ -1,0 +1,18 @@
+author: Raven Tait, Splunk
+id: 323d5e1f-6071-48b4-8bd2-fcad22e4bf19
+date: '2026-04-01'
+description: Generated datasets for Windows Azure Powershell Modules Installed in
+  attack range.
+environment: attack_range
+directory: snapattack
+mitre_technique:
+- T1078
+datasets:
+- name: snapattack_security_auditing_xml
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+  path: /datasets_old/attack_techniques/T1078/snapattack/snapattack_security_auditing_xml.log
+- name: snapattack_sysmon_xml
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+  path: /datasets_old/attack_techniques/T1078/snapattack/snapattack_sysmon_xml.log

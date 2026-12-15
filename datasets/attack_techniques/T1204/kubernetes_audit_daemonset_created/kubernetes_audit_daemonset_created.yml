@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: kubernetes_audit_daemonset_created-json
   path: /datasets/attack_techniques/T1204/kubernetes_audit_daemonset_created/kubernetes_audit_daemonset_created.json
-  sourcetype: __json
+  sourcetype: _json
   source: kubernetes

@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: o365_multiple_appids_and_useragents_auth
   path: /datasets/attack_techniques/T1078/o365_multiple_appids_and_useragents_auth/o365_multiple_appids_and_useragents_auth.log
-  sourcetype: linux_secure
-  source: linux_secure
+  sourcetype: o365:management:activity
+  source: o365

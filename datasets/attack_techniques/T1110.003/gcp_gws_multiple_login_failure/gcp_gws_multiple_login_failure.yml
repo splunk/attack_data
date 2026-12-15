@@ -10,4 +10,4 @@ datasets:
 - name: gws_login-json
   path: /datasets/attack_techniques/T1110.003/gcp_gws_multiple_login_failure/gws_login.json
   sourcetype: gws:reports:login
-  source: gws:reports:login
+  source: gws_login

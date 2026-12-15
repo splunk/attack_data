@@ -10,5 +10,5 @@ mitre_technique:
 datasets:
 - name: cisco_isovalent
   path: /datasets/attack_techniques/T1611/cisco_isovalent_k8_escape/cisco_isovalent.log
-  sourcetype: cisco:isovalent
-  source: cisco_isovalent
+  sourcetype: cisco:isovalent:processExec
+  source: not_applicable

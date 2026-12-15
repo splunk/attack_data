@@ -8,7 +8,7 @@ directory: snapattack
 mitre_technique:
 - T1218.007
 datasets:
--   name: snapattack
+-   name: snapattack_sysmon_xml
     sourcetype: XmlWinEventLog
     source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-    path: /datasets/attack_techniques/T1218.007/snapattack/snapattack.log
+    path: "/datasets/attack_techniques/T1218.007/snapattack/snapattack_sysmon_xml.log"

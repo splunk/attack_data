@@ -164,6 +164,7 @@ def find_yaml_files(input_dir: Path) -> List[Path]:
     yaml_files = [
         f for f in yaml_files 
         if not f.name.startswith('TEMPLATE') and 'old' not in f.name.lower()
+        and f.name.lower() not in {'replay.yml', 'replay.yaml'}
     ]
     
     return sorted(yaml_files)

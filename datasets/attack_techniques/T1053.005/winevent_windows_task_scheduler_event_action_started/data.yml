@@ -10,4 +10,4 @@ datasets:
 - name: windows-xml
   path: /datasets/attack_techniques/T1053.005/winevent_windows_task_scheduler_event_action_started/windows-xml.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:Microsoft-Windows-TaskScheduler
+  source: XmlWinEventLog:Microsoft-Windows-TaskScheduler/Operational

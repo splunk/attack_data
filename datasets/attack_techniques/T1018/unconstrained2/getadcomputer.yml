@@ -1,0 +1,11 @@
+author: Mauricio Velazco
+id: f8cef2ec-3a8c-432f-97e7-2e98acf3020a
+date: '2022-03-28'
+description: 'Using Get-ADComputer manually to discover systems with unconstrained delegation'
+environment: attack_range
+directory: unconstrained2
+datasets:
+- name: windows-powershell
+  path: /datasets/attack_techniques/T1018/unconstrained2/windows-powershell.log
+  sourcetype: WinEventLog:Microsoft-Windows-PowerShell/Operational
+  source: not_applicable

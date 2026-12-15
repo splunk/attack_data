@@ -1,0 +1,13 @@
+author: Patrick Bareiss
+id: 0a180381-2108-425a-930d-722af16da2e1
+date: '2021-09-02'
+description: Manual generation of attack data by disabling a security job in Circle CI.
+environment: attack_range
+# references:
+# - https://attack.mitre.org/techniques/T1554
+directory: circle_ci_disable_security_job
+datasets:
+- name: circle_ci_disable_security_job
+  path: /datasets/attack_techniques/T1554/circle_ci_disable_security_job/circle_ci_disable_security_job.json
+  sourcetype: circleci
+  source: not_applicable

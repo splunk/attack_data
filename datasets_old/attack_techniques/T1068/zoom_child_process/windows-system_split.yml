@@ -1,0 +1,15 @@
+author: Splunk
+id: f21e8327-86aa-47bb-ad35-14a77095fee1
+date: '2020-12-01'
+description: Generated dataset
+environment: custom
+directory: zoom_child_process
+datasets:
+- name: windows-system_service_control_manager_classic
+  path: /datasets_old/attack_techniques/T1068/zoom_child_process/windows-system_service_control_manager_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog
+- name: windows-system_dns_client_events_classic
+  path: /datasets_old/attack_techniques/T1068/zoom_child_process/windows-system_dns_client_events_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog

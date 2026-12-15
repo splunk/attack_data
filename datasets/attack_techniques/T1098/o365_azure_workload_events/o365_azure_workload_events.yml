@@ -11,5 +11,5 @@ mitre_technique:
 datasets:
 - name: o365_azure_workload_events
   path: /datasets/attack_techniques/T1098/o365_azure_workload_events/o365_azure_workload_events.log
-  sourcetype: azure:monitor:aad
-  source: azure
+  sourcetype: o365:management:activity
+  source: o365

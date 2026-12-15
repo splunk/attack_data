@@ -1,0 +1,11 @@
+author: Splunk
+id: 9a0c8e8a-12bc-444c-870d-a7d3ec36c7bb
+date: '2024-07-01'
+description: Generated dataset
+environment: custom
+directory: splunk
+datasets:
+- name: SVD-2024-0712_audittrail_audittrail
+  path: /datasets/attack_techniques/T1189/splunk/SVD-2024-0712_audittrail_audittrail.log
+  sourcetype: audittrail
+  source: /opt/splunk/var/log/splunk/audittrail

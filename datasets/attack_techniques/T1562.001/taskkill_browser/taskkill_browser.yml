@@ -9,10 +9,14 @@ directory: taskkill_browser
 mitre_technique:
 - T1562.001
 datasets:
-- name: braodo_taskkill
-  path: /datasets/attack_techniques/T1562.001/taskkill_browser/braodo_taskkill.log
+- name: braodo_taskkill_sysmon_xml
+  path: "/datasets/attack_techniques/T1562.001/taskkill_browser/braodo_taskkill_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: braodo_taskkill_security_auditing_xml
+  path: "/datasets/attack_techniques/T1562.001/taskkill_browser/braodo_taskkill_security_auditing_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
 - name: cisco_evm
   path: /datasets/attack_techniques/T1562.001/taskkill_browser/cisco_evm.log
   sourcetype: cisco:evm:process_activity

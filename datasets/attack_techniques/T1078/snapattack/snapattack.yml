@@ -8,7 +8,7 @@ directory: snapattack
 mitre_technique:
 - T1078
 datasets:
--   name: snapattack
+-   name: snapattack_powershell_xml
     sourcetype: XmlWinEventLog
     source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
-    path: /datasets/attack_techniques/T1078/snapattack/snapattack.log
+    path: "/datasets/attack_techniques/T1078/snapattack/snapattack_powershell_xml.log"

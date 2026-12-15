@@ -8,5 +8,5 @@ mitre_technique:
 datasets:
 - name: osquery:results
   sourcetype: osquery:results
-  source: osquery:results
+  source: osquery
   path: /datasets/attack_techniques/T1070/osquery_log_removal/osquery.log

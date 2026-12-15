@@ -1,0 +1,13 @@
+author: Lou Stella
+id: ac4b25d4-afb7-11eb-9f6b-550bf0943fbb
+date: '2022-05-26'
+description: Manual generation of attack data using Splunk 
+environment: attack_range
+# references:
+# - https://attack.mitre.org/techniques/T1587/003
+directory: splunk_fwder
+datasets:
+- name: splunkd
+  path: /datasets/attack_techniques/T1587.003/splunk_fwder/splunkd.log
+  sourcetype: splunkd
+  source: not_applicable

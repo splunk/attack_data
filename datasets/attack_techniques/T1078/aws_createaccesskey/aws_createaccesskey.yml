@@ -16,5 +16,5 @@ datasets:
   source: aws_cloudtrail
 - name: asl_ocsf_cloudtrail-json
   path: /datasets/attack_techniques/T1078/aws_createaccesskey/asl_ocsf_cloudtrail.json
-  sourcetype: aws:cloudtrail:lake
+  sourcetype: aws:asl
   source: aws_asl

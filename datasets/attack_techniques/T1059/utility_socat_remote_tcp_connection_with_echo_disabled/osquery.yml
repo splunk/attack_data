@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
     - name: osquery.log
       sourcetype: osquery:results
-      source: osqueryd.results.log
+      source: osquery
       path: /datasets/attack_techniques/T1059/utility_socat_remote_tcp_connection_with_echo_disabled/osquery.log

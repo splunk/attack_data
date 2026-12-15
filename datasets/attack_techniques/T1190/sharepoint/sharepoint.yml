@@ -7,11 +7,15 @@ directory: sharepoint
 mitre_technique:
 - T1190
 datasets:
+- name: toolpane
+  path: /datasets/attack_techniques/T1190/sharepoint/toolpane.log
+  sourcetype: suricata
+  source: not_applicable
 - name: sharepointeop
   path: /datasets/attack_techniques/T1190/sharepoint/sharepointeop.log
-  source: suricata
+  source: not_applicable
   sourcetype: suricata
 - name: spinstall0
   path: /datasets/attack_techniques/T1190/sharepoint/spinstall0.log
-  source: suricata
+  source: not_applicable
   sourcetype: suricata

@@ -8,7 +8,15 @@ directory: default_domain_policy_modified
 mitre_technique:
 - T1484.001
 datasets:
-- name: windows-security
-  path: /datasets/attack_techniques/T1484.001/default_domain_policy_modified/windows-security.log
+- name: windows-security_security_auditing_xml
+  path: "/datasets/attack_techniques/T1484.001/default_domain_policy_modified/windows-security_security_auditing_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Security
+- name: windows-security_sysmon_xml
+  path: "/datasets/attack_techniques/T1484.001/default_domain_policy_modified/windows-security_sysmon_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: windows-security_activedirectory_admon
+  path: "/datasets/attack_techniques/T1484.001/default_domain_policy_modified/windows-security_activedirectory_admon.log"
+  sourcetype: ActiveDirectory
+  source: ActiveDirectory

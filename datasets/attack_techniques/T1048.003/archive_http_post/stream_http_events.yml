@@ -1,0 +1,11 @@
+author: Splunk
+id: 96e1f499-d1e5-4f75-8282-2756883c50a8
+date: '2020-11-27'
+description: Generated dataset
+environment: custom
+directory: archive_http_post
+datasets:
+- name: stream_http_events
+  path: /datasets/attack_techniques/T1048.003/archive_http_post/stream_http_events.log
+  sourcetype: stream:http
+  source: stream

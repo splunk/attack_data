@@ -10,4 +10,4 @@ datasets:
 - name: vmw-syslog
   path: /datasets/attack_techniques/T1110/esxi_ssh_brute_force/esxi_ssh_brute_force.log
   sourcetype: vmw-syslog
-  source: vmw-syslog
+  source: vmware:esxlog

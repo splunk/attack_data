@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: kubernetes_scanning-json
   path: /datasets/attack_techniques/T1046/kubernetes_scanning/kubernetes_scanning.json
-  sourcetype: __json
+  sourcetype: _json
   source: kubernetes

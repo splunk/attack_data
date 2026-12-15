@@ -1,0 +1,15 @@
+author: Splunk
+id: 65bf0bdf-5255-45bd-aca8-4c5ac1e1cc48
+date: '2020-12-08'
+description: Generated dataset
+environment: custom
+directory: lnk_file_temp_folder
+datasets:
+- name: windows-security_windows_security_auditing_classic
+  path: /datasets_old/attack_techniques/T1566.002/lnk_file_temp_folder/windows-security_windows_security_auditing_classic.log
+  source: WinEventLog:Security
+  sourcetype: WinEventLog
+- name: windows-security_eventlog_classic
+  path: /datasets_old/attack_techniques/T1566.002/lnk_file_temp_folder/windows-security_eventlog_classic.log
+  source: WinEventLog:Security
+  sourcetype: WinEventLog

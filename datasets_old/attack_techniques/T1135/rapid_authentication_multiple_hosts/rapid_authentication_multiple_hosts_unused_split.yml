@@ -1,0 +1,30 @@
+author: Mauricio Velazco
+id: 8c3f9ef2-b1f1-4faa-aafe-e16a9b2c0cce
+date: '2023-03-23'
+description: Manually executed PowerSploit's commandlet Invoke-ShareFinder to discover
+  network file shares in an Active Directory network that has more than 50 hosts.
+environment: attack_range
+directory: rapid_authentication_multiple_hosts
+mitre_technique:
+- T1135
+datasets:
+- name: windows-security_sysmon_xml
+  path: /datasets_old/attack_techniques/T1135/rapid_authentication_multiple_hosts/windows-security_sysmon_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: windows-security_service_control_manager_xml
+  path: /datasets_old/attack_techniques/T1135/rapid_authentication_multiple_hosts/windows-security_service_control_manager_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:System
+- name: windows-security_auroraagent_xml
+  path: /datasets_old/attack_techniques/T1135/rapid_authentication_multiple_hosts/windows-security_auroraagent_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Application
+- name: windows-security_powershell_xml
+  path: /datasets_old/attack_techniques/T1135/rapid_authentication_multiple_hosts/windows-security_powershell_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
+- name: windows-security_time_service_xml
+  path: /datasets_old/attack_techniques/T1135/rapid_authentication_multiple_hosts/windows-security_time_service_xml.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:System

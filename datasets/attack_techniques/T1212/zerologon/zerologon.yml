@@ -6,7 +6,7 @@ environment: custom
 mitre_technique:
 - T1212
 datasets:
-- name: zerologon-logs
+- name: zerologon_security_auditing_xml
   source: XmlWinEventLog:Security
   sourcetype: XmlWinEventLog
-  path: /datasets/attack_techniques/T1212/zerologon/zerologon.log
+  path: "/datasets/attack_techniques/T1212/zerologon/zerologon_security_auditing_xml.log"

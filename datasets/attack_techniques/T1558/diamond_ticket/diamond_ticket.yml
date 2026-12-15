@@ -7,6 +7,10 @@ directory: diamond_ticket
 mitre_technique:
 - T1558
 datasets:
+- name: security
+  path: /datasets/attack_techniques/T1558/diamond_ticket/security.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
 - name: sysmon
   path: /datasets/attack_techniques/T1558/diamond_ticket/sysmon.log
   sourcetype: XmlWinEventLog

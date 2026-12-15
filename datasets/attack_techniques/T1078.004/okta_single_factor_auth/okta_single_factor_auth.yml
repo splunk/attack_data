@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: okta_single_factor_auth
   path: /datasets/attack_techniques/T1078.004/okta_single_factor_auth/okta_single_factor_auth.log
-  sourcetype: linux_secure
-  source: linux_secure
+  sourcetype: OktaIM2:log
+  source: okta_log

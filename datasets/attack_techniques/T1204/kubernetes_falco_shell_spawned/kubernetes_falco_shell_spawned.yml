@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: kubernetes_falco_shell_spawned
   path: /datasets/attack_techniques/T1204/kubernetes_falco_shell_spawned/kubernetes_falco_shell_spawned.log
-  sourcetype: __json
+  sourcetype: kube:container:falco
   source: kubernetes

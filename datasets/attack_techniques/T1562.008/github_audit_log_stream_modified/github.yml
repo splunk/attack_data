@@ -1,0 +1,11 @@
+author: Splunk
+id: 22a6f1be-540e-433e-bc1c-27840494655c
+date: '2025-01-16'
+description: Generated dataset
+environment: custom
+directory: github_audit_log_stream_modified
+datasets:
+- name: github
+  path: /datasets/attack_techniques/T1562.008/github_audit_log_stream_modified/github.json
+  sourcetype: httpevent
+  source: http:github

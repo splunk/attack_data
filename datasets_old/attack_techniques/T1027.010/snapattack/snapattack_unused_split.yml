@@ -1,0 +1,14 @@
+author: Raven Tait, Splunk
+id: 6654548e-7075-4bd5-a21f-0252306afdd0
+date: '2026-04-01'
+description: Generated datasets for Windows Command Obfuscation with Environment Variable
+  Substrings in attack range.
+environment: attack_range
+directory: snapattack
+mitre_technique:
+- T1027.010
+datasets:
+- name: snapattack_powershell_xml
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-PowerShell/Operational
+  path: /datasets_old/attack_techniques/T1027.010/snapattack/snapattack_powershell_xml.log

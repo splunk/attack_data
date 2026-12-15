@@ -9,5 +9,5 @@ mitre_technique:
 datasets:
 - name: azure_ad_multiple_appids_and_useragents_auth
   path: /datasets/attack_techniques/T1078/azure_ad_multiple_appids_and_useragents_auth/azure_ad_multiple_appids_and_useragents_auth.log
-  sourcetype: linux_secure
-  source: linux_secure
+  sourcetype: azure:monitor:aad
+  source: Azure AD

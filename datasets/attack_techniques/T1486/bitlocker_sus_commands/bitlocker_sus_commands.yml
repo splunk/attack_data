@@ -1,0 +1,22 @@
+author: Steven Dick
+id: 2cf75567-0739-4cd2-8d83-fd5c0177045e
+date: '2025-02-10'
+description: A sample event with a known abusedd manage-bde command.
+environment: attack_range
+# references:
+# - https://attack.mitre.org/techniques/T1486/
+# - https://www.nccgroup.com/us/research-blog/nameless-and-shameless-ransomware-encryption-via-bitlocker/
+# - https://www.bitdefender.com/en-us/blog/businessinsights/shrinklocker-decryptor-from-friend-to-foe-and-back-again
+# - https://www.bleepingcomputer.com/news/security/new-shrinklocker-ransomware-uses-bitlocker-to-encrypt-your-files/
+directory: bitlocker_sus_commands
+mitre_technique:
+- T1486
+datasets:
+- name: bitlocker_sus_commands
+  path: /datasets/attack_techniques/T1486/bitlocker_sus_commands/bitlocker_sus_commands.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+- name: cisco_evm
+  path: /datasets/attack_techniques/T1486/bitlocker_sus_commands/cisco_evm.log
+  sourcetype: cisco:evm:process_activity
+  source: not_applicable

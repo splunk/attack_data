@@ -10,4 +10,4 @@ datasets:
 - name: windows-xml
   path: /datasets/attack_techniques/T1563.002/windows_rdp_connection_successful/windows-xml.log
   sourcetype: XmlWinEventLog
-  source: XmlWinEventLog:Microsoft-Windows-TerminalServices-RemoteConnectionManager
+  source: WinEventLog:Microsoft-Windows-TerminalServices-RemoteConnectionManager/Operational

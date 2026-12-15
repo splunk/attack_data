@@ -9,8 +9,12 @@ directory: update_per_user_system
 mitre_technique:
 - T1218.011
 datasets:
-- name: rundll32_updateperusersystem
-  path: /datasets/attack_techniques/T1218.011/update_per_user_system/rundll32_updateperusersystem.log
+- name: rundll32_updateperusersystem_security_auditing_xml
+  path: "/datasets/attack_techniques/T1218.011/update_per_user_system/rundll32_updateperusersystem_security_auditing_xml.log"
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Security
+- name: rundll32_updateperusersystem_sysmon_xml
+  path: "/datasets/attack_techniques/T1218.011/update_per_user_system/rundll32_updateperusersystem_sysmon_xml.log"
   sourcetype: XmlWinEventLog
   source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
 - name: cisco_evm

@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: fc67cdb6-f351-11ee-b637-acde48001122
+date: '2024-04-05'
+description: Generated datasets for unsigned dll load in attack range.
+environment: attack_range
+# references:
+# - https://www.zscaler.com/blogs/security-research/european-diplomats-targeted-spikedwine-wineloader
+directory: unsigned_dll_load
+datasets:
+- name: wineloader_dll_sideload
+  path: /datasets/attack_techniques/T1574.002/unsigned_dll_load/wineloader_dll_sideload.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

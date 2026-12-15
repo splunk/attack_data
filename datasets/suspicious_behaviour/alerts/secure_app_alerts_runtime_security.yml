@@ -1,0 +1,11 @@
+author: Splunk
+id: 34f3b8ce-e457-4013-b781-b6ed463136b6
+date: '2026-06-03'
+description: Generated dataset
+environment: custom
+directory: alerts
+datasets:
+- name: secure_app_alerts_runtime_security
+  path: /datasets/suspicious_behaviour/alerts/secure_app_alerts_runtime_security.log
+  sourcetype: secureapp_attack
+  source: not_applicable

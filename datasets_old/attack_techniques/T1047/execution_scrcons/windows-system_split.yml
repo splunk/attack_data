@@ -1,0 +1,27 @@
+author: Splunk
+id: a97406c9-a546-4ee2-b8ad-67d70d6a9b5e
+date: '2020-12-07'
+description: Generated dataset
+environment: custom
+directory: execution_scrcons
+datasets:
+- name: windows-system_service_control_manager_classic
+  path: /datasets_old/attack_techniques/T1047/execution_scrcons/windows-system_service_control_manager_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog
+- name: windows-system_grouppolicy_classic
+  path: /datasets_old/attack_techniques/T1047/execution_scrcons/windows-system_grouppolicy_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog
+- name: windows-system_winlogon_classic
+  path: /datasets_old/attack_techniques/T1047/execution_scrcons/windows-system_winlogon_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog
+- name: windows-system_lfsvc_classic
+  path: /datasets_old/attack_techniques/T1047/execution_scrcons/windows-system_lfsvc_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog
+- name: windows-system_kernel_general_classic
+  path: /datasets_old/attack_techniques/T1047/execution_scrcons/windows-system_kernel_general_classic.log
+  source: WinEventLog:System
+  sourcetype: WinEventLog

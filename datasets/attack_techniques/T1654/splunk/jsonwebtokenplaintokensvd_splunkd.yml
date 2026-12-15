@@ -1,0 +1,11 @@
+author: Splunk
+id: c8a7bf71-78f4-45da-87e3-c95830453bbf
+date: '2024-03-27'
+description: Generated dataset
+environment: custom
+directory: splunk
+datasets:
+- name: jsonwebtokenplaintokensvd_splunkd
+  path: /datasets/attack_techniques/T1654/splunk/jsonwebtokenplaintokensvd_splunkd.log
+  sourcetype: splunkd
+  source: /opt/splunk/var/log/splunk/splunkd.log

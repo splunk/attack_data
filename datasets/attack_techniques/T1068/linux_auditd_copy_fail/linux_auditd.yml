@@ -18,5 +18,5 @@ datasets:
     path: /datasets/attack_techniques/T1068/linux_auditd_copy_fail/kern.log
 -   name: auth
     sourcetype: linux_secure
-    source: /var/log/auth
+    source: /var/log/secure
     path: /datasets/attack_techniques/T1068/linux_auditd_copy_fail/auth.log
