@@ -1,27 +1,16 @@
-# Windows Sysmon ImageLoad fixtures for the Print Spooler lab.
 author: Radka Viskova, Splunk
 id: 060caead-07ec-4d8e-8f6b-a77738e1794a
 date: '2026-12-15'
 description: >-
-  Original Sysmon Event ID 7 records from a Windows x64 lab. The positive
-  case maps an unsigned resource-only DLL into the running Print Spooler from
-  the active x64 driver directory. The negative cases capture a signed lab
-  control from the same x64 driver tree and a
-  signed module loaded during normal Microsoft Print to PDF activity. The
-  cases exercise shared-module telemetry through controlled image mapping and
-  printing. They supplement the historical PrintNightmare capture referenced
-  by Spoolsv Suspicious Loaded Modules. The public export normalizes the
-  computer name and RuleName.
-environment: aws_ec2_windows_lab
+  The log contains one Sysmon Event ID 7 for an unsigned DLL mapped into
+  spoolsv.exe from the x64 printer driver directory. The lab test is based
+  on the DLL loads seen in the original PrintNightmare capture.
+environment: attack_range
 directory: spooler_driver_dll_lab
 mitre_technique:
   - T1129
 datasets:
   - name: windows-sysmon_spooler_driver_dll_positive
     path: /datasets/attack_techniques/T1129/spooler_driver_dll_lab/windows-sysmon_spooler_driver_dll_positive.log
-    source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
-    sourcetype: XmlWinEventLog
-  - name: windows-sysmon_spooler_driver_dll_negative
-    path: /datasets/attack_techniques/T1129/spooler_driver_dll_lab/windows-sysmon_spooler_driver_dll_negative.log
     source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
     sourcetype: XmlWinEventLog
