@@ -1,0 +1,16 @@
+author: Radka Viskova, Splunk
+id: 060caead-07ec-4d8e-8f6b-a77738e1794a
+date: '2026-12-15'
+description: >-
+  The log contains one Sysmon Event ID 7 for an unsigned DLL mapped into
+  spoolsv.exe from the x64 printer driver directory. The lab test is based
+  on the DLL loads seen in the original PrintNightmare capture.
+environment: attack_range
+directory: spooler_driver_dll_lab
+mitre_technique:
+  - T1129
+datasets:
+  - name: windows-sysmon_spooler_driver_dll_positive
+    path: /datasets/attack_techniques/T1129/spooler_driver_dll_lab/windows-sysmon_spooler_driver_dll_positive.log
+    source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
+    sourcetype: XmlWinEventLog
