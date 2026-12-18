@@ -1,0 +1,13 @@
+author: Vahid Malekmohammadi
+id: e8e6a4c3-004b-4eb9-8bf7-0e426fe495d5
+date: '2026-12-18'
+description: Linux auditd SYSCALL and PATH records captured while a running process was hidden by bind-mounting an empty directory over its /proc/<pid> entry on a lab host. Contains two mount events, one via the mount command and one via a direct mount(2) syscall, each with a PATH record whose target is a numeric /proc directory. Supports the Linux Auditd Process Hiding Via Proc Bind Mount detection.
+environment: attack_range
+directory: linux_auditd_process_hiding_via_proc_bind_mount
+mitre_technique:
+- T1564
+datasets:
+- name: linux_auditd_process_hiding_via_proc_bind_mount
+  path: /datasets/attack_techniques/T1564/linux_auditd_process_hiding_via_proc_bind_mount/linux_auditd_process_hiding_via_proc_bind_mount.log
+  sourcetype: auditd
+  source: auditd

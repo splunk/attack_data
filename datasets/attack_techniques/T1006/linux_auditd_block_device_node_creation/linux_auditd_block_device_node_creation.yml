@@ -1,0 +1,13 @@
+author: Vahid Malekmohammadi
+id: 53e1af03-cfc5-4f6b-9658-c9a1e9eb9043
+date: '2026-12-18'
+description: Linux auditd SYSCALL and PATH records captured while block and character device nodes were created with mknod outside the /dev directory on a lab host. The block device event (mknod /tmp/t_block b 8 99) represents the direct volume access technique, where an attacker creates a block device node for a disk partition to read or write the filesystem while bypassing path based file monitoring. Supports the Linux Auditd Block Device Node Creation detection.
+environment: attack_range
+directory: linux_auditd_block_device_node_creation
+mitre_technique:
+- T1006
+datasets:
+- name: linux_auditd_block_device_node_creation
+  path: /datasets/attack_techniques/T1006/linux_auditd_block_device_node_creation/linux_auditd_block_device_node_creation.log
+  sourcetype: auditd
+  source: auditd
