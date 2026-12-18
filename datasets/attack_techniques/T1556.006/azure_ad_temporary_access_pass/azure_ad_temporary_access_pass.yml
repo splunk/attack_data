@@ -1,10 +1,13 @@
 author: descambiado
 id: 7f1a9c3e-5b2d-4f8a-b6e1-3c9d5a7f2b48
-date: '2026-06-12'
-description: Created a Temporary Access Pass for a Global Administrator account
-  outside of business hours, granting an MFA/FIDO2-bypassing authentication path
-  into the account. Tenant specific details have been replaced in the dataset including
-  tenant id, user names, ips, etc.
+date: '2026-12-08'
+description: Real Entra ID audit events captured in a lab tenant. An administrator
+  created a Temporary Access Pass for a test user (Admin registered security info,
+  result reason Admin registered temporary access pass method for user). Two benign
+  Authentication Methods events are included to validate filter specificity, the
+  same TAP being deleted and a user registering an authenticator app. Tenant specific
+  details have been replaced in the dataset including tenant id, object ids, user
+  names, ips, etc.
 environment: attack_range
 directory: azure_ad_temporary_access_pass
 mitre_technique:
