@@ -1,0 +1,13 @@
+author: Vahid Malekmohammadi
+id: 07bd52bb-28dc-4298-a3a0-538c3d1a7f67
+date: '2026-12-18'
+description: Linux auditd SYSCALL, EXECVE and PATH records captured while binaries were executed by invoking the dynamic linker directly (for example "/lib64/ld-linux-x86-64.so.2 /usr/bin/id") on a lab host. In each event the executed program is the dynamic linker itself (comm=ld-linux-x86-64, exe ends with ld-linux-x86-64.so.2). Supports the Linux Auditd Binary Execution Via Dynamic Linker detection.
+environment: attack_range
+directory: linux_auditd_binary_execution_via_dynamic_linker
+mitre_technique:
+- T1218
+datasets:
+- name: linux_auditd_binary_execution_via_dynamic_linker
+  path: /datasets/attack_techniques/T1218/linux_auditd_binary_execution_via_dynamic_linker/linux_auditd_binary_execution_via_dynamic_linker.log
+  sourcetype: auditd
+  source: auditd
