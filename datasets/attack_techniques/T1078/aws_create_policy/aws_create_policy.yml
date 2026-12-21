@@ -1,0 +1,13 @@
+author: Maria Jose Erquiaga
+id: 33be3249-a7d5-4eb2-8fa4-dc501401cbff
+date: '2026-12-17'
+description: Anonymized customer AWS IAM CreatePolicy events in OCSF format.
+environment: attack_range
+directory: aws_create_policy
+mitre_technique:
+- T1078
+datasets:
+- name: asl_ocsf_cloudtrail-json
+  path: /datasets/attack_techniques/T1078/aws_create_policy/asl_ocsf_cloudtrail.json
+  sourcetype: aws:asl
+  source: aws_asl
