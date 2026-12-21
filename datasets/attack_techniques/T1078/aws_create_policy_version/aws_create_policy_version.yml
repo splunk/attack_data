@@ -1,8 +1,7 @@
 author: Bhavin Patel
 id: cc9b2645-efc9-11eb-926b-550bf0943fbb
-date: '2021-02-22'
-description: This search looks for CloudTrail events where a user created a policy
-  version that allows them to access any resource in their account
+date: '2026-12-18'
+description: AWS IAM CreatePolicyVersion events in CloudTrail and ASL OCSF formats. The ASL dataset contains four unchanged obfuscated OCSF events and one positive OCSF 1.1 mapping of the bundled CloudTrail test event. The mapped positive is derived test data, not customer telemetry.
 environment: attack_range
 directory: aws_create_policy_version
 mitre_technique:
@@ -14,5 +13,5 @@ datasets:
   source: aws_cloudtrail
 - name: asl_ocsf_cloudtrail-json
   path: /datasets/attack_techniques/T1078/aws_create_policy_version/asl_ocsf_cloudtrail.json
-  sourcetype: aws:cloudtrail:lake
+  sourcetype: aws:asl
   source: aws_asl
