@@ -1,0 +1,17 @@
+author: Damian Villarreal, VISI
+id: fd46ffdb-aeb9-5022-b602-19e790c90056
+date: '2026-12-15'
+description: 'Linux XMRig-Style Miner Execution: renamed miner with an IP:port pool and wallet user; miner flags under nohup; stratum over TLS pool; xmrig run from a JSON config; MSR modprobe child; ssh process-name masquerade; miner as an unprivileged user from shared memory. Recorded on Debian 13, Sysmon for Linux, auditd, with harmless stand-ins and no internet access.'
+environment: visi_range
+directory: linux_xmrig_style_miner_execution
+mitre_technique:
+    - T1496.001
+datasets:
+    -   name: sysmon_linux
+        path: /datasets/attack_techniques/T1496.001/linux_xmrig_style_miner_execution/sysmon_linux.log
+        sourcetype: sysmon:linux
+        source: Syslog:Linux-Sysmon/Operational
+    -   name: linux_auditd
+        path: /datasets/attack_techniques/T1496.001/linux_xmrig_style_miner_execution/linux_auditd.log
+        sourcetype: auditd
+        source: auditd
