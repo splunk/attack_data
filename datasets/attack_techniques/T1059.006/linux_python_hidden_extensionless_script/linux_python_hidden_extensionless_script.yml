@@ -1,0 +1,17 @@
+author: Damian Villarreal, VISI
+id: ac4bbbc2-d6d7-5eb7-abcd-68057b61f089
+date: '2026-12-15'
+description: 'Python Running an Extensionless Hidden Script From a Home Directory: system python3 runs ~/.sysinfo as a normal user; python3 -u runs a module in the hidden ~/.n2 folder; bundled interpreter under ~/.pyp runs ~/.sysinfo; node parent spawns python3 on ~/.sysinfo, directly and through sh -c; root runs a hidden extensionless script in /root. Recorded on Debian 13, Sysmon for Linux, auditd, with harmless stand-ins and no internet access.'
+environment: visi_range
+directory: linux_python_hidden_extensionless_script
+mitre_technique:
+    - T1059.006
+datasets:
+    -   name: sysmon_linux
+        path: /datasets/attack_techniques/T1059.006/linux_python_hidden_extensionless_script/sysmon_linux.log
+        sourcetype: sysmon:linux
+        source: Syslog:Linux-Sysmon/Operational
+    -   name: linux_auditd
+        path: /datasets/attack_techniques/T1059.006/linux_python_hidden_extensionless_script/linux_auditd.log
+        sourcetype: auditd
+        source: auditd
