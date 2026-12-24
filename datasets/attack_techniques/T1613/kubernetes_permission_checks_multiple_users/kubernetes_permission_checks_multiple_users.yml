@@ -1,0 +1,13 @@
+author: Vahid Malekmohammadi
+id: eeab8f70-dc95-4a5b-b392-32470798508f
+date: '2026-12-24'
+description: Kubernetes audit logs from a lab cluster captured while three service account tokens were used from one source IP to run kubectl auth whoami and kubectl auth can-i. Source IP addresses were replaced with documentation addresses.
+environment: attack_range
+directory: kubernetes_permission_checks_multiple_users
+mitre_technique:
+- T1613
+datasets:
+- name: kubernetes_permission_checks_multiple_users
+  path: /datasets/attack_techniques/T1613/kubernetes_permission_checks_multiple_users/kubernetes_permission_checks_multiple_users.json
+  sourcetype: _json
+  source: kubernetes
