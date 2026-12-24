@@ -1,0 +1,17 @@
+author: Damian Villarreal, VISI
+id: c6d60523-f2ce-5c3c-9116-61fbf0a712fa
+date: '2026-12-24'
+description: 'Linux VMware ESXi Version Check Through a Shell (Akira-Style Host Discovery): locker stand-in runs sh -c vmware -v and lsb_release; shell runs a vmware binary with -v. Recorded on Debian 13, Sysmon for Linux, auditd, with harmless stand-ins and no internet access.'
+environment: visi_range
+directory: linux_shell_vmware_esxi_version_check
+mitre_technique:
+    - T1082
+datasets:
+    -   name: sysmon_linux
+        path: /datasets/attack_techniques/T1082/linux_shell_vmware_esxi_version_check/sysmon_linux.log
+        sourcetype: sysmon:linux
+        source: Syslog:Linux-Sysmon/Operational
+    -   name: linux_auditd
+        path: /datasets/attack_techniques/T1082/linux_shell_vmware_esxi_version_check/linux_auditd.log
+        sourcetype: auditd
+        source: auditd
