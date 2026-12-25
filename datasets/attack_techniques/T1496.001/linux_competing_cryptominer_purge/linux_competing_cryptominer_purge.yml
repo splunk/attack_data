@@ -6,6 +6,7 @@ environment: visi_range
 directory: linux_competing_cryptominer_purge
 mitre_technique:
     - T1496.001
+    - T1489
 datasets:
     -   name: sysmon_linux
         path: /datasets/attack_techniques/T1496.001/linux_competing_cryptominer_purge/sysmon_linux.log
