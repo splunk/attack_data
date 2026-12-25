@@ -1,0 +1,18 @@
+author: Damian Villarreal, VISI
+id: d99efc4f-906e-5773-8e99-2b46a804dfc6
+date: '2026-12-15'
+description: 'Competing Cryptominer Purge on Linux: Langflow-style purge, one sh -c pkill per rival miner; killall over several rival miner names; Purge run as the unprivileged web user; pkill -f on a stratum pool URL from bash -c; Stop and disable c3pool_miner.service. Recorded on Debian 13, Sysmon for Linux, auditd, with harmless stand-ins and no internet access.'
+environment: visi_range
+directory: linux_competing_cryptominer_purge
+mitre_technique:
+    - T1496.001
+    - T1489
+datasets:
+    -   name: sysmon_linux
+        path: /datasets/attack_techniques/T1496.001/linux_competing_cryptominer_purge/sysmon_linux.log
+        sourcetype: sysmon:linux
+        source: Syslog:Linux-Sysmon/Operational
+    -   name: linux_auditd
+        path: /datasets/attack_techniques/T1496.001/linux_competing_cryptominer_purge/linux_auditd.log
+        sourcetype: auditd
+        source: auditd

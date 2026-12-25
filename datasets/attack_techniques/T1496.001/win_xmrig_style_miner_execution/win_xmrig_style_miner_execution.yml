@@ -1,0 +1,13 @@
+author: Damian Villarreal, VISI
+id: 46d33028-9ed5-5464-9d14-215c7c7adacc
+date: '2026-12-17'
+description: 'Windows XMRig-Style Miner Execution: renamed miner with an IP:port pool and wallet user; miner flags on a masquerading svchost.exe; stratum over TLS pool; xmrig.exe run from a JSON config; renamed miner in C:\Users\Public on an ordinary port; renamed miner in the user''s TEMP folder with --url and --user; miner in C:\ProgramData through cmd /c; hidden Start-Process launch on 7777. Recorded on Windows Server 2025 Standard Evaluation (Server Core), Sysmon 15.31, with harmless stand-ins and no internet access.'
+environment: visi_range_windows
+directory: win_xmrig_style_miner_execution
+mitre_technique:
+    - T1496.001
+datasets:
+    -   name: sysmon_windows
+        path: /datasets/attack_techniques/T1496.001/win_xmrig_style_miner_execution/sysmon_windows.log
+        sourcetype: XmlWinEventLog
+        source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
